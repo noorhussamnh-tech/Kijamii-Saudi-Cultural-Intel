@@ -23,7 +23,7 @@ NEWS_DATE = NOW.strftime("%d %b %Y")
 
 # Keys that change on their own and must not count as "the content changed".
 # lastUpdated is the stamp itself; _apify is scheduling bookkeeping.
-VOLATILE_KEYS = ("lastUpdated", "_apify")
+VOLATILE_KEYS = ("lastUpdated", "lastUpdatedISO", "_apify")
 
 
 def content_fingerprint(data):
@@ -1642,6 +1642,7 @@ def main():
         # Only a real change moves the stamp, so "Last updated" on the site means
         # "the numbers changed then", not "a cron job ran then".
         data["lastUpdated"] = BANNER
+        data["lastUpdatedISO"] = NOW.isoformat()
 
     if content_changed or apify_changed:
         json.dump(data, open("data.json", "w", encoding="utf-8"),

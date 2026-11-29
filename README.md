@@ -48,16 +48,27 @@ historically been delayed by **2–5 hours** past their cron time, and GitHub dr
 ticks entirely under load. Hourly cron therefore means *up to* 24 refreshes a day,
 not one exactly on the hour.
 
-The banner on the site shows the real last-change time in KSA, so freshness is
-always visible rather than assumed. For punctual updates, point an external
-scheduler at the `repository_dispatch` trigger:
+The banner on the site shows the last-change time in KSA **and how long ago that
+was**, turning amber after 3 hours, so freshness is visible rather than assumed.
 
-```
-curl -X POST https://api.github.com/repos/noorhussamnh-tech/Kijamii-Saudi-Cultural-Intel/dispatches \
-  -H "Authorization: Bearer $GITHUB_PAT" \
-  -H "Accept: application/vnd.github+json" \
-  -d '{"event_type":"refresh"}'
-```
+### Making it truly hourly (free, ~5 min, one-off)
+
+Have an outside timer ask GitHub to run the workflow every hour:
+
+1. GitHub → your avatar → **Settings → Developer settings → Personal access
+   tokens → Fine-grained tokens → Generate new token**.
+   Repository access: *Only select repositories* → this repo.
+   Permissions → Repository → **Actions: Read and write**. Nothing else.
+   Expiration: 1 year (put a reminder in the calendar). Copy the token.
+2. **cron-job.org** → free account → **Create cronjob**:
+   - URL: `https://api.github.com/repos/noorhussamnh-tech/Kijamii-Saudi-Cultural-Intel/actions/workflows/update.yml/dispatches`
+   - Schedule: every hour
+   - Advanced → Request method **POST**, body `{"ref":"main"}`
+   - Headers: `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`,
+     `Content-Type: application/json`
+3. Save. A successful call returns **204**. Runs show as *workflow_dispatch* in Actions.
+
+GitHub's own cron stays on as a backup.
 
 ## Weekly TikTok upload (owner: ________ · every Sunday · ~5 min)
 

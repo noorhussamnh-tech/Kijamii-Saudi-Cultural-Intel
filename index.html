@@ -321,7 +321,7 @@ tr.hidden{display:none}
 <div class="header">
   <div class="flag">🇸🇦</div>
   <div class="title-block">
-    <h1>Saudi Digital Trends Tracker <span class="badge">Hourly</span></h1>
+    <h1>Saudi Digital Trends Tracker <span class="badge">Auto-updating</span></h1>
   </div>
 </div>
 <div class="date-banner" id="last-updated">Last updated: <strong>Wednesday, 26 August 2026</strong> · Sources: getdaytrends.com · Arab News · Al Jazeera</div>
@@ -447,7 +447,7 @@ tr.hidden{display:none}
   <div class="brief-grid" id="brief-grid"></div>
 </div><!-- /panel-brief -->
 
-<div class="footer">🇸🇦 Saudi Digital Trends · Hourly automated tracker</div>
+<div class="footer">🇸🇦 Saudi Digital Trends · Automated tracker</div>
 </div><!-- /main -->
 
 <script>
@@ -499,6 +499,36 @@ function isLocalPub(src) {
   }
   return false;
 }
+
+// ── FRESHNESS ─────────────────────────────────────────────────────────────────
+// Show how old the data is, not just when it was written. GitHub runs the
+// updater on a best-effort schedule (often only every 6–10h), so readers need
+// to see the age at a glance instead of assuming "hourly".
+var LAST_UPDATED = {};
+function lastUpdatedMs() {
+  var t = Date.parse(LAST_UPDATED.iso || "");
+  if (!isNaN(t)) return t;
+  // Older data.json: "Sunday, 29 November 2026 · 11:52 KSA"
+  var m = /(\d{1,2}) (\w+) (\d{4}) · (\d{2}):(\d{2})/.exec(LAST_UPDATED.text || "");
+  if (!m) return NaN;
+  return Date.parse(m[1] + " " + m[2] + " " + m[3] + " " + m[4] + ":" + m[5] + ":00 GMT+0300");
+}
+function renderLastUpdated() {
+  var el = document.getElementById("last-updated");
+  if (!el || !LAST_UPDATED.text) return;
+  var t = lastUpdatedMs(), age = "";
+  if (!isNaN(t)) {
+    var mins = Math.max(0, Math.round((Date.now() - t) / 60000));
+    var h = Math.floor(mins / 60);
+    var txt = mins < 60 ? mins + " min ago" : h < 48 ? h + "h " + (mins % 60) + "m ago" : Math.floor(h / 24) + " days ago";
+    age = h >= 3
+      ? ' <span class="stale-warn">⚠ ' + txt + '</span>'
+      : ' <span style="color:var(--muted)">(' + txt + ')</span>';
+  }
+  el.innerHTML = "Last updated: <strong>" + tkEsc(LAST_UPDATED.text) + "</strong>" + age
+    + " · Sources: getdaytrends.com · Arab News · Al Arabiya";
+}
+setInterval(renderLastUpdated, 60000);
 
 // ── PASSWORD ─────────────────────────────────────────────────────────────────
 document.getElementById("gbtn").addEventListener("click", function() {
@@ -639,9 +669,8 @@ function loadData(keepView) {
         activeDay = keptDay;
       }
 
-      document.getElementById("last-updated").innerHTML =
-        "Last updated: <strong>" + d.lastUpdated +
-        "</strong> · Sources: getdaytrends.com · Arab News · Al Arabiya";
+      LAST_UPDATED = {text: d.lastUpdated, iso: d.lastUpdatedISO};
+      renderLastUpdated();
       renderAll();
     })
     .catch(function(err) {
