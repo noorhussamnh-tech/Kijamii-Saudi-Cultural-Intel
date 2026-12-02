@@ -1,5 +1,5 @@
 {
- "lastUpdated": "Wednesday, 02 December 2026 · 21:00 KSA",
+ "lastUpdated": "Wednesday, 02 December 2026 · 22:00 KSA",
  "days": {
   "2026-11-19": {
    "label": "Thu 19 Nov",
@@ -2139,25 +2139,25 @@
     },
     {
      "rank": 2,
-     "text": "#حب_لا_ينتهي",
+     "text": "#ربوعيه_جاهز",
      "cat": "General",
      "pts": 12
     },
     {
      "rank": 3,
-     "text": "#هاشتاق_بلا_نقاب_هاشتاق_خارجي",
+     "text": "#الوسم28",
      "cat": "General",
      "pts": 10
     },
     {
      "rank": 4,
-     "text": "#SpotifyWrapped",
+     "text": "#عنوان_القهوه",
      "cat": "General",
      "pts": 8
     },
     {
      "rank": 5,
-     "text": "#عنوان_القهوه",
+     "text": "#SpotifyWrapped",
      "cat": "General",
      "pts": 7
     },
@@ -2169,86 +2169,86 @@
     },
     {
      "rank": 7,
-     "text": "ياسين بونو",
+     "text": "سوسيداد",
      "cat": "General",
      "pts": 6
     },
     {
      "rank": 8,
-     "text": "ديما بونو",
+     "text": "ياسين بونو",
      "cat": "General",
      "pts": 6
     },
     {
      "rank": 9,
-     "text": "ابو اسحاق",
+     "text": "ديما بونو",
      "cat": "General",
      "pts": 6
     },
     {
      "rank": 10,
-     "text": "درع الوطن",
+     "text": "فخر الوطن",
      "cat": "General",
      "pts": 6
     },
     {
      "rank": 11,
-     "text": "فخر الوطن",
+     "text": "ابو اسحاق",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 12,
-     "text": "سوسيداد",
+     "text": "درع الوطن",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 13,
-     "text": "الاتحاد الافريقي",
-     "cat": "Football",
-     "pts": 4
-    },
-    {
-     "rank": 14,
      "text": "اتلتيكو",
      "cat": "General",
      "pts": 4
     },
     {
-     "rank": 15,
-     "text": "الكفاءه الماليه",
-     "cat": "General",
-     "pts": 4
-    },
-    {
-     "rank": 16,
-     "text": "سيميوني",
-     "cat": "General",
-     "pts": 4
-    },
-    {
-     "rank": 17,
+     "rank": 14,
      "text": "المكون الاساسي",
      "cat": "General",
      "pts": 4
     },
     {
-     "rank": 18,
-     "text": "الدعم السريع",
+     "rank": 15,
+     "text": "الخزانه الامريكيه",
      "cat": "General",
      "pts": 4
     },
     {
+     "rank": 16,
+     "text": "جنود الوطن",
+     "cat": "General",
+     "pts": 4
+    },
+    {
+     "rank": 17,
+     "text": "سيميوني",
+     "cat": "General",
+     "pts": 4
+    },
+    {
+     "rank": 18,
+     "text": "الاتحاد الافريقي",
+     "cat": "Football",
+     "pts": 4
+    },
+    {
      "rank": 19,
-     "text": "نظام فارس",
+     "text": "الكفاءه الماليه",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 20,
-     "text": "جنود الوطن",
-     "cat": "General",
+     "text": "مجلس الامن",
+     "cat": "Security",
      "pts": 4
     }
    ],
@@ -2258,32 +2258,37 @@
      "score": 100
     },
     {
-     "text": "#حب_لا_ينتهي",
+     "text": "#ربوعيه_جاهز",
      "score": 88
     },
     {
-     "text": "#هاشتاق_بلا_نقاب_هاشتاق_خارجي",
+     "text": "#الوسم28",
      "score": 76
     },
     {
-     "text": "#SpotifyWrapped",
+     "text": "#عنوان_القهوه",
      "score": 64
     },
     {
-     "text": "#عنوان_القهوه",
+     "text": "#SpotifyWrapped",
      "score": 52
     }
    ],
    "signals": [
     {
      "icon": "📌",
-     "label": "General (19)",
-     "items": "#يامال_العز · #حب_لا_ينتهي · #هاشتاق_بلا_نقاب_هاشتاق_خارجي · #SpotifyWrapped · #عنوان_القهوه · السودان · ياسين بونو · ديما بونو · ابو اسحاق · درع الوطن"
+     "label": "General (18)",
+     "items": "#يامال_العز · #ربوعيه_جاهز · #الوسم28 · #عنوان_القهوه · #SpotifyWrapped · السودان · سوسيداد · ياسين بونو · ديما بونو · فخر الوطن"
     },
     {
      "icon": "⚽",
      "label": "Football (1)",
      "items": "الاتحاد الافريقي"
+    },
+    {
+     "icon": "🌊",
+     "label": "Security (1)",
+     "items": "مجلس الامن"
     }
    ]
   }
@@ -2538,23 +2543,23 @@
   "ديربي الرياض": 4,
   "ديربي القصيم": 4,
   "#يامال_العز": 14,
-  "#حب_لا_ينتهي": 12,
-  "#هاشتاق_بلا_نقاب_هاشتاق_خارجي": 10,
-  "#SpotifyWrapped": 8,
-  "#عنوان_القهوه": 7,
+  "#ربوعيه_جاهز": 12,
+  "#الوسم28": 10,
+  "#عنوان_القهوه": 8,
+  "#SpotifyWrapped": 7,
   "السودان": 6,
+  "سوسيداد": 6,
   "ياسين بونو": 6,
   "ديما بونو": 6,
-  "ابو اسحاق": 6,
-  "درع الوطن": 6,
-  "فخر الوطن": 4,
-  "سوسيداد": 4,
+  "فخر الوطن": 6,
+  "ابو اسحاق": 4,
+  "درع الوطن": 4,
   "اتلتيكو": 4,
-  "الكفاءه الماليه": 4,
+  "الخزانه الامريكيه": 4,
+  "جنود الوطن": 4,
   "سيميوني": 4,
-  "الدعم السريع": 4,
-  "نظام فارس": 4,
-  "جنود الوطن": 4
+  "الكفاءه الماليه": 4,
+  "مجلس الامن": 4
  },
  "news": {
   "date": "02 Dec 2026",
@@ -2587,13 +2592,31 @@
     "rank": 3
    },
    {
+    "headline": "Saudi Arabia, Qatar sign defence cooperation agreement - Al Jazeera",
+    "summary": "Saudi Arabia, Qatar sign defence cooperation agreement Al Jazeera",
+    "source": "Al Jazeera",
+    "date": "02 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMXR3TnZiODBXa1luVENwR1NkMWhqc2xldlR3VkVCdlp5WGdqdXgyZU1IdjlEMVRONDJxVGVzZzZaVVo1QmY4bllCcEhULWZERWpPZHBUbU44QmtJRVl6Ym55M2RTV2FWTXB2X2NCSFFGS0xVeGp1VXU2RHdpQ2dDUDhKVHZOVjRvb0dXemRZdGllbTdMWk9WOUVn0gGfAUFVX3lxTE1Kb3JCa1Q3Y01QQlZ5dU1tWkVBemZwWENXWDlCLTRsM0ZuOW1aTE1QbjZvSlYzMGh1eWtKdTVXMTFQcXJIcVA0bl9RRTk2ZWJDSzRuam1vYjRiZWdEYVI1elZzalZKR2ZCOUg3bGdqQUdfeGZiY2ZvMENmeEVBelVCZUpkeHl3ZWJ6RXg0S1VrZC13MHpWMFNtNHV5RXhGRQ?oc=5",
+    "rank": 4
+   },
+   {
+    "headline": "A Narrative Review on Pediatric Exogenous Lipoid Pneumonia in Saudi Arabia: Diagnostic Challenges, Therapeutic Strategies, and Prevention - Cureus",
+    "summary": "A Narrative Review on Pediatric Exogenous Lipoid Pneumonia in Saudi Arabia: Diagnostic Challenges, Therapeutic Strategies, and Prevention Cureus",
+    "source": "Cureus",
+    "date": "02 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNT1R1eXBBX2JXWmtLSEdmeGM3MjJmbURBM2dKMHZvLWZUdllvMFlXWXo0WXY3bWVkSVVhQ0xtT3Bub3BYRU9SY0Z6NC1nTE5nWVRjUWpReXEwT2tPMEUwV2pMR1BVZVFtQ2NDTTVJd29BQ1QxMTU5WWZDTVVvRGVXRG1sS3dHVVBaczRsbElGM0R5QU4xT3gtanFLVEdnNjhrd3RxX2JadXdPb3ZpcFBGc3Nic0tpcUdxSDNFMEZ2ajVGZnNrRi1iSVVNcV95LVlkVnpoRlVOZndJMHZ1MmlJaXE0YzdpMlpzc0ZCRnJCa21mckRtRUs1cWFJcUJIM1p0SWZv?oc=5",
+    "rank": 5
+   },
+   {
     "headline": "Sirens sound in southern Saudi Arabia - Middle East Eye",
     "summary": "Sirens sound in southern Saudi Arabia Middle East Eye",
     "source": "Middle East Eye",
     "date": "02 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWW1hU2J1SnZhbF9UNVB3ejZhLXMxNlVXNW9UQmF6Yy1MWkVRRHJhSEpJOHF4X1lNSzk4SFFLTWRuRU1Ddkp0MEpaQUltODBCUEgyQ08tY0pjOGRjLVpnWHFYR3JFYjhsM1JlZjI5RW4ydGtWbnZkVHJSaU9ESEJoUjZYVEdKXzlRZHdkOHhGRjgyMVNnelE?oc=5",
-    "rank": 4
+    "rank": 6
    },
    {
     "headline": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers - The Guardian",
@@ -2602,51 +2625,33 @@
     "date": "02 Dec 2026",
     "tag": "security",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUEdoMjRHSVVfalJ5UUNlQjkzaE41Y0ZxemcyLWk1R3J3OGVMakpUQV9rYVpvTU5BSF9kUENXLVgweVNsMXYtLVNEbk9rdHh1U2JtbHJ0MlpXZDY4Y0NsTVN3SmYxYmdNZmFVekNnYTZlODVaS29RRDFabnhTMEFuLW1LU0dvaUR6RUIwUXRBQVdQM2lLYjM2N0ExZHVsbXJacEphRWs3bDg?oc=5",
-    "rank": 5
-   },
-   {
-    "headline": "Saudi Arabia holds rare convening to auction carbon - Semafor",
-    "summary": "Saudi Arabia holds rare convening to auction carbon Semafor",
-    "source": "Semafor",
-    "date": "02 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd2N4M2c3UEtZOS1UVTdsdWxsaS1yd0ZWZWItQ0NsYVY4ejNFSEVBdlZVQmNSWGNUdDFGTWh6UWFKRF9iLThIeEFUUG1oQ1JHQkZWbERkcjBLLVBBbUZIX3A4MlRsQ1dhRFJjMC0xM0t2Rk5CRDVnM28xSTFCNElhcjllUU1reXlDVmJHSDh4UGJEOFJESUVGZkxB?oc=5",
-    "rank": 6
-   },
-   {
-    "headline": "How Djibouti became Saudi Arabia's anchor at Bab al-Mandab - The New Arab",
-    "summary": "How Djibouti became Saudi Arabia's anchor at Bab al-Mandab The New Arab",
-    "source": "The New Arab",
-    "date": "02 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY3RVYTZxZ1J6Y0VnNFE4Y3puVF9lNG8xNFl0OWpyZEt5cFg5ckt1RmFkM2RzZ3AtX00yb21idzdZU243SUJZWnd0LTA3bzJ3WjFZbW9FYUtGOElIVkdBeGF0YXctTkFUYUhfZHZKWHBGRjlxeW5aRHBXWm55RWNmQVRWWGpWSGZnUFA4MHhFOE7SAZYBQVVfeXFMTXVzbjE4aEc3RFFxUjlsU1Z0aUtPbzNkcjdvazVVeksxUEFLSll6N1MxVm4zUnVyYnlrS25MSmRhajdsX003V2t1YjVKSXBNcWV3VDNnYkZFNTl0YnY2NG5NcEVpblFuMUVodGZFcFB6bkZGQzNvY0NDU0pQUF9yTVM2TnpfSGJDTjNlUE5fOGhtZkRXamdB?oc=5",
     "rank": 7
    },
    {
-    "headline": "OPINION - Why Saudi Arabia can weather the Houthi attacks - Anadolu Ajansı",
-    "summary": "OPINION - Why Saudi Arabia can weather the Houthi attacks Anadolu Ajansı",
-    "source": "Anadolu Ajansı",
-    "date": "02 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTGJSR2x2dnlOX2dSUjJ2VzVBb05OcXhMRFpPZnV3ZUVNV3NwNi10SFNlVF96X1RRREd1Y0hhazRxZWpoQllVZW5ORUQ2SlRzVUthUENGZlFoZmJoWmFQM3ZwelhISDl5MEdlVlNEdWVzLWlEQnJ1eEhDdjJrblJoOEJORXNlcjg3WjlRYWJkWEIwcl9ENFVpdFpuaWE?oc=5",
-    "rank": 8
-   },
-   {
-    "headline": "Israel Adesanya: ‘I Know I’m Going To Perform' | UFC Saudi Arabia - UFC.com",
-    "summary": "Israel Adesanya: ‘I Know I’m Going To Perform' | UFC Saudi Arabia UFC.com",
+    "headline": "Levan Chokheli: 'I'm Gonna Teach Him A Lesson' | UFC Saudi Arabia - UFC.com",
+    "summary": "Levan Chokheli: 'I'm Gonna Teach Him A Lesson' | UFC Saudi Arabia UFC.com",
     "source": "UFC.com",
     "date": "02 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE01TG9wd29rUjVKTzhYcEYwTWVkdHVOeGdJaWVLT3dtT1NEM3Vhb1dtYjdnVFVDRXp5bGdtRi1lX2hGV3ZydW9r?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBVWkFHcEg1SWZUYlZ0endoa3ZlVE1aR2lNRUstTW9HSnRLV0lqd2ROS0tYeDZsVHYxeF9nRVpJMkpGck1reW04?oc=5",
+    "rank": 8
+   },
+   {
+    "headline": "Michael Bisping: UFC Saudi Arabia might be last time Israel Adesanya fights - MMA Junkie",
+    "summary": "Michael Bisping: UFC Saudi Arabia might be last time Israel Adesanya fights MMA Junkie",
+    "source": "MMA Junkie",
+    "date": "02 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYUZua3VOcTYtSHphNmY2VDYtOVozN3d2X2p5MlZabXZrczBLbkN0TVVpN1VoZkVNN2xQaVQwRjE0dGsxZHBHVktUZkNSeGRRcEFrMDItdm5ma1hUblhsNWw0MTFid3Qxd0RILUZHTmZjcWhCVzVoU1A4LWQ0WHdFOGJ4d01tdWIzTUVZeUJNS0E2VVA3RlJkWm5oLVFYTHczdzU1czJjcmY4bFZhX0otald4QjRDUG5EY3FNS2o3elJuREx5cjJJdnlTc2p4cF93S3lyaVNQY2oxdw?oc=5",
     "rank": 9
    },
    {
-    "headline": "Saudi Arabia aluminium plan moves closer - Aluminium International Today",
-    "summary": "Saudi Arabia aluminium plan moves closer Aluminium International Today",
-    "source": "Aluminium International ",
+    "headline": "Saudi Arabia intercepts cruise missiles headed for Riyadh — where UFC is holding Saturday’s event - MMA Mania",
+    "summary": "Saudi Arabia intercepts cruise missiles headed for Riyadh — where UFC is holding Saturday’s event MMA Mania",
+    "source": "MMA Mania",
     "date": "02 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVa2ZJX2UzZTRUc0RQSW5Yek5ad0lGZy1NYjZwdEtwSjJhYUdfUzNMbEFUQjNmV1E5RmJSLXNFd3ByUFlrN0Jra3o5ejNSWTM0N1VzTHR3TGMxMWFidDNHaUdTN1VUVTNVMmlwUjFCWFY1OHYzMzhKVkgtRHE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGtvTFlZV3pBajNZdTVYQVFNTExlY1JNdDA0RklnSEMyUHppcTlvNTNkRHEzOHRvdXRlMGUyc3N0Q3NmWWNaX2l6SnFrM1U5R0VndVRkSms5aEllUjRtLUkyRVZIVTJPQ1E5QV9BVDVIVEp2R2pWUjF0eU9iV29kakd4RWI3NFdQc2EyWDJqYWZqMlg2Zms4ajdrZC1uOEx1dWRlMjVtYkVBclUwbm5LTGx1cG9HZ0N4MGM2c3h6OHBuRDlLUkdn?oc=5",
     "rank": 10
    },
    {
@@ -2659,114 +2664,105 @@
     "rank": 11
    },
    {
-    "headline": "العراق يعلق بعد تقرير عن خلاف مع السعودية والانسحاب من \"أوبك\" - CNN Arabic",
-    "summary": "العراق يعلق بعد تقرير عن خلاف مع السعودية والانسحاب من \"أوبك\" CNN Arabic",
-    "source": "CNN Arabic",
-    "date": "30 Nov 2026",
+    "headline": "العود يوحِّد 16 دولة عربية في إنجاز جديد بقائمة اليونسكو - عكاظ",
+    "summary": "العود يوحِّد 16 دولة عربية في إنجاز جديد بقائمة اليونسكو عكاظ",
+    "source": "عكاظ",
+    "date": "02 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc1JGcy0zcVpCamw5YlhfbHJzczY5ODVGeFNZcC1QT3Q2RjU2NmFkUXhncEJ6aHFwcGhCYmk5YlM3cVZfZ2UzY094QTZzNjNXVUVfcmhpX1dHd0RrdVVRQWJ0LVBQZDFYaWV1SlQwcDYtVk9CbVRFWjJBUTItWTFHSG1CeEdfYnZMeUdXWHhMSnVZa0o1RkZMYk1tclpENlo3T0pranZQOW5mTGlyMWxXRmcwUkVsUUdaRE1nNQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4UUNnQUwtaVZNem9uWldScnd6Nm15WF9NekEtVnQwemx3VkJtNGtmMWJ6akFDeVl1VUJzamF2dGpoR0ZXOWMwMzVMRGdjMjI2eF9KTw?oc=5",
     "rank": 12
    },
    {
-    "headline": "السفارة السعودية في الأردن: محتالون يزيّفون رقمنا لاستدراج مواطنين ومقيمين - عكاظ",
-    "summary": "السفارة السعودية في الأردن: محتالون يزيّفون رقمنا لاستدراج مواطنين ومقيمين عكاظ",
-    "source": "عكاظ",
-    "date": "30 Nov 2026",
+    "headline": "علوم وتقنيات / المملكة تتصدر أولمبياد الرياضيات العربي 2026 بخمس ذهبيات وفضية - وكالة الأنباء السعودية",
+    "summary": "علوم وتقنيات / المملكة تتصدر أولمبياد الرياضيات العربي 2026 بخمس ذهبيات وفضية وكالة الأنباء السعودية",
+    "source": "وكالة الأنباء السعودية",
+    "date": "02 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1eVBMNzhVUUdfMDNPM1JOeHF4QkhieUV3cThZVXVfZ21wRy1fWV9ScmhMLXlldDR5TWg0MGx1bFlWbjNFSWE2NXh3cVdnRWtLMVE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1iLWswbkl3LXI2bGVya1prSFlmUGh5SWhYaDlYUmpiV2RyaFhiVm5nekJUejFTTGFPb0dlcldOc3hHRzAyclE?oc=5",
     "rank": 13
    },
    {
-    "headline": "مقتل 60 من القوات الحكومية اليمنية في هجوم حوثي داخل السعودية وسط تصاعد المواجهات - BBC",
-    "summary": "مقتل 60 من القوات الحكومية اليمنية في هجوم حوثي داخل السعودية وسط تصاعد المواجهات BBC",
-    "source": "BBC",
-    "date": "30 Nov 2026",
-    "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlRFBLUlcwUExyTFVPanNQRm00ckVGZzV0QmVVRTlFNXozVURtY01BTWFqRHRacWRCektmSzhzNVJoa3JCR3pwUFdDMVNRdGdubHJfdjdzM0NmQ1VtYVHSAWNBVV95cUxNYnlZS1RCUjRKdzhQZk1COXZ4Y25YaFM3a2RKMDh1cDd5RjhzTWFEbkFxVGJwak1IRW5SaEdLaUltVHBVczJMaFV0dUxKc1piZkY1M2tXcXJvb0xsTl9LSTN6UUE?oc=5",
+    "headline": "\"طيران ناس\" تعلن إتمام الاستحواذ على 10% في \"سويسبورت السعودية العربية المحدودة\" مقابل 50.6 مليون ريال - صحيفة مال",
+    "summary": "\"طيران ناس\" تعلن إتمام الاستحواذ على 10% في \"سويسبورت السعودية العربية المحدودة\" مقابل 50.6 مليون ريال صحيفة مال",
+    "source": "صحيفة مال",
+    "date": "02 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdzR6Qk1CMHVWbnZDdmlZMWktQmxqWE8tSDlYY2gwclNINlZoZlFHWlg0VnhfOC1OSTFGSzYzbzIzalRaUWx1M3l1aGdWSkhTNHRvS0IxMW9tb210Wm1yd0xodzBYZnRibTRvd2d5MTZZeVBPenRsOE1YOW1YT2xzc0g4NzB3YldwNjdCb2lmYWZTZ3BzTDEwWG1sTHd0aVNjeE4wc01ieE1ONi1aWkxKaldaTS16b0huRGZoNlEzVmNPd29IenBGZnVXXzBNVVlmbHRRME1QbHREWlM4djB0dG5sV3U?oc=5",
     "rank": 14
    },
    {
-    "headline": "التحالف يعلن اعتراض وتدمير طائرة مسيرة باتجاه المنطقة الجنوبية في السعودية - جريدة الشرق",
-    "summary": "التحالف يعلن اعتراض وتدمير طائرة مسيرة باتجاه المنطقة الجنوبية في السعودية جريدة الشرق",
-    "source": "جريدة الشرق",
+    "headline": "على وقع التوترات الإقليمية.. قطر والسعودية توقّعان اتفاقية تعاون في مجال الدفاع - Euronews.com",
+    "summary": "على وقع التوترات الإقليمية.. قطر والسعودية توقّعان اتفاقية تعاون في مجال الدفاع Euronews.com",
+    "source": "Euronews.com",
     "date": "02 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxOQTBuUnF3LWgxWFVyRGdLNEhxNmNZV2RrWUR5b2E1b2otajZnUW9MeVZzRFQwRWR3QU1WeE1OSy03QmthQmVqdk04YWkyZUxpdTg0RXlldkhKdDlIbF8wMkIzOHF3ZVZqNGhndUNCdlBUcGl6SzJUN3ppY040cm5adnMyLTBmVE03bHU2ZDhFZXpYNWJJOHZtTnpoT0dLNTZSbWdOR0p0UUpTN1F2N21TUUxxSU8wY2VSclFiOU8ySjdUZmZDMkNmc3JvRTZ5bC1Hak4wMVljTEhOQW1LaHEwUWtrd3k4aE5nWlhhSmhRYTRON19rNE1rV2VSRlk4bGdvbFlhZUdUUXhBeWdBZzFYOFpyYjlTRm51ekQ2d0VqRlVsTjNBczdsdU5XWlNVQWlTRU9PcXg3YUM3cGZlT1oydG1DSVZNWmNlX2NaUjFKY2t3dVp1WGY2TWNEWktiZk8zeWo3cXdwMTdMRkVtWWQyRXdwLThEenlxalBSN1liQU9jdzV1OS04OWpXTXBBdDNXcnZDeE9WQzhRNFlxRTlRVndHODJEcHpTVHhxaWFVRnFWWjhXMTQwLVByRTNFSl95Xy0yQmF4d3ZKUVpOMTJZbXVJUFZnRFhXU0Y1Y00tTW1kcTZwQkYxMDBodjZkU0F3RWQ0VDI0QUI1UXBiRllBRFdmOUxlTEFuYlJ1OE42amJ4MzVTV1FyYXE4NFJPY0NTSGp5Z0oxM0JISmtqaElOVnZkVE5YZ25lZnplajdqeHFDcVpka3hsWGFiOFVXSjF6VkhtVHdRRUJKQWRiTDZN?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWXN1NWpPUGF3TEstSlNZdHlBMk9DYlhJdDFsQkJlbjBKR1I3amFobF9YSXZNSTR2RjllY1ZEc1F2bWVweC03ZTBVVElNVmNZRUpVWU9qVlN4RmVDWlJYYXZJa2JVSWxxcEdMVkFTbDg5ME1ZbmJjVFF5N1ZNblZFQ05EVUo4SFpaNEQ3MlN0dmlmdGlFZ2xPYklVZDNWaU0wejZfRlFkTjRPWGc?oc=5",
     "rank": 15
    },
    {
-    "headline": "مهمة في السعودية.. ماذا نعرف عن الحضور العسكري الباكستاني في الخارج؟ - الجزيرة نت",
-    "summary": "مهمة في السعودية.. ماذا نعرف عن الحضور العسكري الباكستاني في الخارج؟ الجزيرة نت",
-    "source": "الجزيرة نت",
-    "date": "29 Nov 2026",
+    "headline": "برق وفيزا توسّعان تعاونهما لتعزيز المدفوعات الرقمية في المملكة العربية السعودية - الاقتصادية",
+    "summary": "برق وفيزا توسّعان تعاونهما لتعزيز المدفوعات الرقمية في المملكة العربية السعودية الاقتصادية",
+    "source": "الاقتصادية",
+    "date": "01 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOTy1JV2xmN2h5TlBWZjF5Q2JOWGpZbTVRcEVBQ0pHRmdhZlJVYlJtQk9hRlk1VlVUbXBvX09tZ1RnY2otVWUwc1pLaHF6akRKLWZDbzVMTEVuU0tJSDFhWFVyQ3dBaURHRHVnOTJVMFVlTk9EQ2lOQUFfNGkxdm1QN3hwZ0RtUVktWTJtRldra19XUXlMTEl4Ti1pSzZES3FrOVdTeHNaX2VqV1hiQy1GTWVwT0VobWoyMi1oUEZiQlJ1U3E5aldMSVBOYVotMmlwZkJZLXpVVXl4dElXS3ZMcXluRXBhSEJSWE9vb0ZBS2x1R3IwMEZfdjJhclJ4dm54OVVPZmVWZ19HdmM0WlJkcWxFQU1hX3B6THE4THlzR2VCS1hmeFhUVlI0N2dUVmxpVzhUZlpwVnJGUDc0TWdkWFZCdnZtZFA1YmtTMA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxPU1JyX1BfUmk4OHU1SF9NaDFlMmxKT0Eyd3J5OFlsTHZRdWV3Z213dDlEcEctVnZ5ZkhlcWxHNzZ6UWhycWpxWFlwNXhPTHNqRURsQVVOa0hoVURwam44MVVmMnIwX0pOQ3hWLXhUdDFiN3B1aTJDU21GWDJGNFZKVkxjck5YTmdQMkt2Mm5SbVoxYWhxN3ZkTG53cE52Y21SRU5xYk1lXy1JaWZmNlUwU0tXSkg4UENnYVNKRjluNFZGYndYVTk2amcwTjBNUk5yTE1WdkZZaG52Z2ZhdW9zbzk4QllheV9yd3gxQm5NUUZfQXljY1c0UmI4SkpiSEsyTTdRN1BadjI4RFdkLUVzY2VqNFF6cEQ5LWd4S2lXbjRCMXZfMGlUZHpVY1UwenFaUVJVZkRraldVOURSdWZrQkJhYVJHYjN0cTdQSEZwLVlQOEkzYnkzeUw4Q0hMZVN6M3RKU09EOW9JdG9BT2NPUjBvQ1VJekxGSFd5ME4ycHRoOGJEOGQzNWFXXzVpS3Bjc2ROT3Z0cS0yaGFlcXNfWFpZRjBqM1FZRzNPRTZVdVRDanVJeDZCYkh4U1BLZjRFSUhOZ19aMEpXcXYzZjVWdGJVTEhIMjJ5NFZHMk84Ty0xVG51NFZ1Vm1xczZuRzBHcDlXVTRfZ1NlSlNrV3lNcmN5blZCZXFPM0NudlVvRG9nUDRJRGczTjUwQVBOQzNmcHp6NEVPcURjWVNoSzNENkJsVXlHOGd6RV9SbEU2UEVMSTV6OUdDOFBFUzdIY2JZakVhWTVIcmRfbjV0MVlkV0loQUtiNXRqTFM3V21Vb3N3SUxPZmYtMUY5NFJ3Nk1ORnFJbk9hU085YkJGS3dQWjBJUHlPODJQN3pXVks2aWZhN2NIdGt0Yg?oc=5",
     "rank": 16
    },
    {
-    "headline": "\"حرب اليمن يمكن أن تنتهي غدًا\".. \"التحالف\" يكشف شرطه ويرسم خطًا أحمر أمام الحوثيين - Euronews.com",
-    "summary": "\"حرب اليمن يمكن أن تنتهي غدًا\".. \"التحالف\" يكشف شرطه ويرسم خطًا أحمر أمام الحوثيين Euronews.com",
-    "source": "Euronews.com",
-    "date": "29 Nov 2026",
+    "headline": "بصيغة (6+2+5).. منظومة أمنية خليجية تأخرت 22 عاما لمواجهة الانكشاف الكبير - الجزيرة نت",
+    "summary": "بصيغة (6+2+5).. منظومة أمنية خليجية تأخرت 22 عاما لمواجهة الانكشاف الكبير الجزيرة نت",
+    "source": "الجزيرة نت",
+    "date": "02 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeVVCVjZ4VEJ5MVkxeW4zVGktckxWS0NXV3poUVNYYXNPXzFnNXBrbVFadEhPcC1aT2JIUjVQNEtIcHYzNHNtV0FRdlh6V1dHelUxR0ZnYVlQeEpiNDNNN0RYem5kLTVuNGtHQkVyTGRGbFMzOHB4ZGVnekNjYVhKTlZtd2Y4RTI4Q2R0bWJwemdkZXNmdm9wVURrY1RqOEVCMkZyZzRKcw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOcW84bmEtMTU5dWZFdkZiRzVFRmE3ZG1sU21VMEk3RVkwWV9PTHhudU4ySlRIU044eHo0TDg2YmdGdGpLRXpvdkpwZVFfdVA5RzFoZFFuSEttdUpweDFoSmxFT0pvYjNSeFYyd1NlbEtIMVRCSzlhajN5UGJzWXhvYU40VjBfX21ZXzRZbmxZdktDY0RFcDNtdVZERHVMcXRuelZFblJ0SXl0MHR4LXdUVzZ0RGFES2R5dFdPTjlEZVdZZnJudzJGc0xON2ZFMDZRajBuMkxRZ0EzWTdDOXhuQzZrR0J2cWNXLWpFZTFoRUUzZlkwM1ZzSmZvWHdLQS16MG5xbWFWTVRvZE5vNWJPczViQnpaalNrc0dtRkZ1cTlGVGROakNieW10VVZjcGpweGxBUXl5ZzhJVkNxbjhpMDlwVkJQWEZyZlJEVUxB?oc=5",
     "rank": 17
    },
    {
-    "headline": "باكستان ترسل قوات إلى السعودية لتعزيز قدراتها الدفاعية - سكاي نيوز عربية",
-    "summary": "باكستان ترسل قوات إلى السعودية لتعزيز قدراتها الدفاعية سكاي نيوز عربية",
-    "source": "سكاي نيوز عربية",
-    "date": "29 Nov 2026",
+    "headline": "سفارة المملكة في الصين تعلن دخول اتفاقية الإعفاء المتبادل من التأشيرة حيز التنفيذ وتمديد إعفاء المواطنين حتى نهاية 2028 - صحيفة عاجل",
+    "summary": "سفارة المملكة في الصين تعلن دخول اتفاقية الإعفاء المتبادل من التأشيرة حيز التنفيذ وتمديد إعفاء المواطنين حتى نهاية 2028 صحيفة عاجل",
+    "source": "صحيفة عاجل",
+    "date": "02 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQNmJqLWQ2X0wtdkdOZGhaMEY1Z29TX0R4UGhSN2F6VGtySXh0VUVJZkh4UVI1UVJkUHhJUzQtblgySXhqc0s4ZVd3STBRT1RZaURfQTJOU24wVVV0UFBaejQyRGF2UXBwOGhIdUcwZm9SZFk2bk1KLXM0b1FsUGlydnFDeGZHcDNzdGhGa3NWd0Z1czNkT094WE5SWDZnM292N01RcUFTM0dBZDZsSmRlVGhmWkhqTmVacXN5ZmVvVmV3OEI2UW5GbWxhQlpkS215UnlMa2QzWDh4MUpVc1pqX3p5SVpRVm50cU5Sb2NaTkE1dVFnM2x1Wnd6cXlwSkYwOUVDWTQ0MkNNQS1kMXRUNmE1SEh2SVVId2NkR1ZzN29pVXIyY1dISERuQ3FVZUpZUkR1eWtZS2t0elcwUXR0NnZzLW4wZFRmRFZhaGdGOHl4TV81TlQwNWJ1SEVwR1FMMGVXdG5GUWNmT1l6U0ljSFdVSWZjUUdFYU1lSXhvUDFpaG0yYnZFOXdLSTRRQnRGNVNqV2pSejVFWjhRWElvd0lmQ1M2UUN3TzktSnc2azlCQ2Q0bGh3VmFVWlFSRzg1STZrc01vWdIBzANBVV95cUxORTlJRUZjeHQ2NloyeWFMTGpLUlBfUTJPeWtoX3RabGFnOXU2N2RIdXdMRTFERjhMRTBvTUdidEtIb3I3TFVwQjNmd3EtVWlhS2pRaU5xTE1KZXFrbjBpSXo5R3B4cG9jWG9LWFFneHRKOTdEVTF3Y3c5NE1TWVJSbjAxUnRvTk0zTVpoYldyMVo5dzgzYjgycjdBWTRnd3BMc2ZKa2NBYUV3Xy0yb1BtMnc1RktwcDZHbmN5azFUdndkQjd4V19BaTNmYllpYzEzYWVEazcxWTFkaHlsOUE5cUVhaHM4UkRqNzc5MUZMb0ZvRnhheE9FY09NTnlGNFhYX0p2Z3VaejZaYzU1ZjdxTUItOFdfdU9meWVfMk5qNUxwRFRkUEtiTmVDblFpNjVfYVpLZ2lhZUFxbDZjRUxSd1lRbk50Yjd5QVFFZzJob1JfRkZacUEtcUQyckxNLWZZVjdDMm1VeUthS2RZQVlHNEppcXFwUTE1V2puSVFydlUzaWR4Q2doZlV6NzFvdXdxUndnYmNFQUIxeWJxeWViTU5FNnprbmpENm1VUC1iQktrSHpTY1BFTmlRVmRtSy1HalpHX0lndG10Qi1M?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1oWjJxLTdqdHBTUndjUEFrcldIUE9VenBTMEZyVnI0UUpmbXBVdUVNVGZCMUZnbnk2T05peEpLSDFKQ3MxRlE?oc=5",
     "rank": 18
    },
    {
-    "headline": "قوات باكستانية نوعية إلى السعودية على وقع تصاعد هجمات الحوثيين - اندبندنت عربية",
-    "summary": "قوات باكستانية نوعية إلى السعودية على وقع تصاعد هجمات الحوثيين اندبندنت عربية",
-    "source": "اندبندنت عربية",
-    "date": "29 Nov 2026",
+    "headline": "خطف مواطنة بالسعودية والتحرش بها جنسيا وطلب فدية.. الداخلية تعلن إعدام 4 وافدين وتكشف تفاصيل - CNN Arabic",
+    "summary": "خطف مواطنة بالسعودية والتحرش بها جنسيا وطلب فدية.. الداخلية تعلن إعدام 4 وافدين وتكشف تفاصيل CNN Arabic",
+    "source": "CNN Arabic",
+    "date": "02 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxPNEticC13NXZFVk1rejB4QVBRYjkzUUZsNVJfLWxCU0dva3BXZXdrZDU0cnJmSVdyblVBeWEyY1hISkJOMkRwYTdLaldQSldzdG05MlNFOUVqWTBiVkxOVFBNSkNMakRpbmVGTVV4VWk0VnZDZ0VYaTF3VFVHR21JRl8xRnpnT2hZM3NxUmdka3FPWFZXUERIZ0l2dFQyVDBHQjlydFN0SGdNWUNackxlMkNDSVE0NFJETzdvZnVFVWRwd24tbE1EOU9ZQlU5enROVjVOTXdBU2U3bmJ2VExOSVYxbG1qRndJaThnUllqQzliVWdkaG93ZklpTnlyZ2dPX0pxRXhRdUVSa2dtYXhLVk40QmtSTlFTemYtSGVQcmotcTdydFo5Q3dGLU5MRkItUGtlOW91WHpxZlg0YnA2WDBCVUktMTlvVFhtSlVQdll1cXFyNW5KVEN6MWhTX1dTeTNWWF8tdVFWamRVV1prb21fOFY3QThBbVVDMHRnelg2VzVPTmI5QzljZ1QwbDFsM0pJYlZZSERJUzlIV2NHbHQyM2lLTjhxUmNlNUpZbWc4YVBIZlp1WjZQbG1fYkFsd0l1N2JEaVJXdlBxd1pjRVFWbW5Jd1lrTlVqTDZSRkZZWGRmY2dyTWdBSFkyMlkwS202aDNzdi1tZkJvLWpLUk0wSGxaOE1BX3JNcy01bW9oMVdjVTl1SGI0UkZGemxZQmk1cUpyWFJmRjVVU21sOFg0cnV3ZFplVHQ4LUJMcE5ISXpHMFJB?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT1lzWnFZSEtTUHZMZmdZOFJfanVLc2RIYWpJSzV3RWFQV1l3N0FHX3owSWtxOVdqdFFnSUlkcUxUM0lqRmZ2SmFMV1JlT21jNTgyV0JYeTlwUkJ0aDdxQTlTUUpnMVoxYXgyZFlMNWlyem1BZzlzaXRsWDE3Y3Q3TEVnb3hwS0t5YkVESk5LZVJKLVhjMFZxM1htS1ZQbk40Q3c?oc=5",
     "rank": 19
    },
    {
-    "headline": "الجيش الباكستاني يرسل قوات إلى السعودية.. اعرف مهمة القوات على أرض المملكة - اليوم السابع",
-    "summary": "الجيش الباكستاني يرسل قوات إلى السعودية.. اعرف مهمة القوات على أرض المملكة اليوم السابع",
-    "source": "اليوم السابع",
-    "date": "29 Nov 2026",
+    "headline": "السعودية تشتري 600 ألف طن من القمح من مستثمرين سعوديين في الخارج - إرم بزنس",
+    "summary": "السعودية تشتري 600 ألف طن من القمح من مستثمرين سعوديين في الخارج إرم بزنس",
+    "source": "إرم بزنس",
+    "date": "02 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQWF9TeUY0OXU2SWJCYTRDQllSTXVFby1Oa2RTQmFJamEybUM4ZG9mT0NKWDJUZE5VMERLeEVleXZraGk5U1JxandNdzRGUXB5Q1hoaDFfa3cwb1h5UXJWUVhWQWR2OUp6am5XT1RZbV9mb0d4VFE1Y19NdGFZWjdaZEFOdGVCYmNWRkM5TkNfUmFhaG1adFAtTGNBd1BKRG8tVGs2cWNMb19oLWRaYVVDbWJheENOUVBOcENVLXJraDEwczBmeTJWa3RMNWt6NmZyVGZDbEstWTZfbGJCWG9pUnZqQ2lySWw4UDhOWDdWY3V1ay1tZm5mTVlQOXRyaF92TjI1ZW9iVUp1Q0xOUnlnaS1Jc1pFSUlBb1E3ejhiSUQ2SS03TnlOUmw0c3l2clptVEdDbnRxOW02MTJ6cnpiQXlXTmFPQTJ4SE9sY2tpVHppbkZJRk43Sjl6QUM1WDVpRFJadGg0cXRYXzdHQ3JuS2lqTlBIckNXcThIcmYzdHJnZjIyWkpUMGZMNWZqOE9MWlNiWTloWXFTVldZMVdKdUg2MFpMM251am81WlAzbXkzeEhTZFVUV3lLNTRFQU5BUy1sZW5PQ0IwNWxiQTdpZ1RpVFhEMEZGTW11cjhGbnMzV05oVWFOQ2hTTms3cUR6Wl9SZVdMdHlxd0lQcEhR0gH6A0FVX3lxTE1JZmZWVldjUWVqTlZTTTUtRkEyeGJuMW9EM1Jaa3pTZVpQaXk4Vzd5MjNocFZ4THQ5UEVwcFExaVBRMkx5cTU3SkdGVTBKSEpZMmZHekVEZXExTUJNQ19LdTFZbkFYNjZtQ01EV3J5T2VoV1ZpUS1PQU1pQS1yc01VSGZCRHRkUHgweGk0bGZqM3E5QTI1b2VCR1ZOZGtnTmhGeDlNVDNUcE9uNzJsc29wZUdGT2pyZFlTZ2JDaHhiaFBUWGVkZFFHT1VaN1k1TVlKclBFenl5TVl1d1lReWt0cnhVbTF0ZWRLdjdmUmR0NWNiMlZiVk1vSnhZOHlPRzhTbER5SDJnRzBWcjA2cDVJemNSeFF1dmpnZHRyNE9iV1p4bDU1VHh3MWV2MFdHUi1qN3pCTEFHN1dweloyaFhMaUliVGhWRVk1WGJnelBKWTZZT0JQRUdMQ0lMcW1CV1FLNEZaNXVXRWZVeXRaQVc0WUlRRU9oMlVTS3Y2OFkyT1FQSUxvSUZzbERrdUhKUHk2TjBJeG50a1JoNm5lb0lJdkhWb3J2RzFwS2dxWllGOHBqTlVGWEtUWHZ0bUJNN211MmEwZl8zVnNLSXgwbFFkaE9DX214ZmhvUzFIY0xmLVhCUWtTS3hTYkp1M0l2YXJ4bE5ibXZLX0F3?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zb3JHWU5wNDc3eXdhWUFVVkplbXdsdW83bU1IZEFjeVdFb240dUZWOFBxNHJwenRUdGgtbGJLWURYWHI0M2Q5S21CR0tKazJEMFR0ZEFLaw?oc=5",
     "rank": 20
    }
   ],
   "regional": [
    {
-    "headline": "Saudi Arabia, Qatar Sign Defense Cooperation Agreement - The Defense Post",
-    "summary": "Saudi Arabia, Qatar Sign Defense Cooperation Agreement The Defense Post",
-    "source": "The Defense Post",
+    "headline": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption - EnergyNow.com",
+    "summary": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption EnergyNow.com",
+    "source": "EnergyNow.com",
     "date": "02 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPal9pVnd6a2tUWDRJR3JwWTZ2X3FrSmV5azh6NHJJeVlXd1pWNklqbU5PQVZsbHI0cGZIXzRyYjJELWdGaDdZLWZ5OWJHT1d5dlhmblpWdkdiaHFHNzQtYUVLUDFhemhnTGdMSFZWVkh1WHJpQldDNkRRT2tfMk9kU9IBhgFBVV95cUxNU1UwdlY5RGxpQmNWQW1UT2xZZ3RNZE5TRzlYX2szaHhnb1JTWjlldXcwQ2RtLWFxaTY5ZWtRSHF2YWtBTjc5OWZYNDJzV1phbDZMbU1zQTdjWkdQYS12aVAxRnFEb09wTHpSTTRHRnNxQTBkU1VRREJMckNWRHFWVVd3UjJBZw?oc=5",
+    "tag": "economy",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE1fMzFiSjhrOFpJV21kajdMYkJEd20zcGM4Sm0yREpWU09IZnBwX0VyUk9LTWlHYWhDYXZCOS04eng0d1lPdVlKX2pZUjFwYzAwZkM4NWlDazVaSUFfRHlLaTczenpiZTdrb0lXd09XZTRiWHpNVGYxcDRjaHhoZ3JvcVFtb1VZM29raVc4RE9kUXBZWVdkbmktRU5FbV9hb1Fweg?oc=5",
     "rank": 21
    },
    {
-    "headline": "UAE withdraws from Sudan Quartet - Middle East Monitor",
-    "summary": "UAE withdraws from Sudan Quartet Middle East Monitor",
+    "headline": "Who pays for the Middle East’s energy insecurity? - Middle East Monitor",
+    "summary": "Who pays for the Middle East’s energy insecurity? Middle East Monitor",
     "source": "Middle East Monitor",
     "date": "02 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVUIyMF96UUNBcGgwSHNQVlJISF83QXFZc2xJYkxqTXNFQUFJcm12ZXEydjkwWEZNd0NCV2llQW5NUTdKNXEwUEdIUU1HdGM1MmFGRGxJSW1UVC1tbXExSmc2YlAzdENqRTNKaUhSSkpxN2ctaVF0U3VjbW9EWEhiOVRn0gGHAUFVX3lxTE1qMFdVM1VSTi16UUp5M3hoNUhZT0tCY243a2d1NWlJT3BvVk4xd1pUQ3NySGZ1WG9uWXZ5b3ZON2FLcHUyMXhFa0tLQXAzamZUZW5pVERoRmo2WTZVS3Z3SllKTWphT0hiR0xQcVYyUTI1R1pLSWtkNUxrQjdqeUplemxPZE1uVQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ3p0NnJGX0Q0YWMtWGZ6UXN6cHg0Q213SzlVbjJ4S0pMX2hVVF9DaW1teC1QY1VBemVydElMdWV0QjZ6aWtJTnRLUkxzUlRaaGV6N0M0cVNaNlRZdHlJa0ZuOFpqQkx5czUwQ2VMSjlBZm9fUVRiQ2pGd2dUa2VjaDBFWGhuTi1JWWhSbGVJUmhOWGFZZVHSAZsBQVVfeXFMTVBLelRIV0lfVW1nOFBULUduRTNDVEVCQl91MkhwNjJDZGdIdDU4Uy1TVTAyUURobWZqM2VydXVmNV81aUhVTTdjVjZvcWlpdTlRdUdPMHFLQ1E0dno1SU94V0I0b1NTYTJLR3B0d1c5UFdpR282blo2dVpFX3BYSll1dGZXU1ZvaEhuUjllRkRfWXk1WU95UlhkQ2c?oc=5",
     "rank": 22
-   },
-   {
-    "headline": "Can Pakistan defend Saudi Arabia without inheriting its wars? - Asia Times",
-    "summary": "Can Pakistan defend Saudi Arabia without inheriting its wars? Asia Times",
-    "source": "Asia Times",
-    "date": "02 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ0dQLVJhNG41VUxfUnZxanFCTHFyWHZwdmx6NGs3WnlrN0FCQnF3Z3lVRU9lUGlBMjRqTVh1eFJTTzc5bzR6ZU84V291MWdvekFqMG5aYi1aVnVqTmJmd01zeDJGYzRSdml5cEdkUU9WMmdnVXMteG5UNXJmZ3dNOW4zOUNqOTdHQWVoc3puek5WU1p3bXc?oc=5",
-    "rank": 23
    },
    {
     "headline": "Dubai and Middle East flight disruption: airlines extend route suspensions to Saudi Arabia as the kingdom intercepts more attacks - Condé Nast Traveller Middle East",
@@ -2775,25 +2771,16 @@
     "date": "02 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZ0Y5Y19DNjNYZzZob3FTNTFFZHV0N0tLVFFCb3AzYUNVSXY2bkZmQUtsclRXNmFGRG4xNWZsdlRjc19sdWhjR2l6bDNxaGFfTzFtd3lZX0o3QmliT0lpNTU4czFzdnhNTHgwWFl6ZEFSNW5DWVRyOEpBeFIzWElYYUIyNkFSSDhSRkJwOG43WS11MmZaNC1WT0E2a0VRdTQyblVlUE16TjdJWEI2dlVDd0dSLVVVM0xVd0E5RDJ0Q1hZcGxCbHVBaFhQY2xfRGpIcHJhYl9LYTRVUEVaTmhjNVhCZ1JydnZrWmhTaTJHLW9vNGhrWGkw?oc=5",
-    "rank": 24
+    "rank": 23
    },
    {
-    "headline": "Saudi-led coalition says its air defenses intercepted Houthi drones near Riyadh and western, southern Saudi Arabia - Anadolu Ajansı",
-    "summary": "Saudi-led coalition says its air defenses intercepted Houthi drones near Riyadh and western, southern Saudi Arabia Anadolu Ajansı",
-    "source": "Anadolu Ajansı",
+    "headline": "Can Pakistan defend Saudi Arabia without inheriting its wars? - Asia Times",
+    "summary": "Can Pakistan defend Saudi Arabia without inheriting its wars? Asia Times",
+    "source": "Asia Times",
     "date": "02 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbnVvcnV0Ymh4TXYtNjhDWm5zQ2tMOHkyUU94OFRzTnhkeEN6Z0tOZDVscVNGajVPcHZfc2hzeVlTSHFJTTB5N3Zvb2pLZ1BNTmxHOTVKeXF2UnFIem54OUJlTEZkUzFVaHBEamhxRVVyOTBsak5zMmpkbXJIbTNTTmNqY3R5Q0dZUWRaSEFiUGVvSU92TW04MzVLQ1dBM3dqZHY0OVlVd1JoRDd6NUxoSHhjeFEtVUxfZmFuU3ZWMXdnakxrQzhjcG5xcjNVYm4xenhjMGlXTTJPLXhhRnBtM2JfdWhmSFY5VnBQUlBOVQ?oc=5",
-    "rank": 25
-   },
-   {
-    "headline": "Middle East weekly: CSC Financial opens Dubai office, Saudi Arabia approves 2027 budget, Qatar’s inward FDI stock hits record high, and more - KrASIA",
-    "summary": "Middle East weekly: CSC Financial opens Dubai office, Saudi Arabia approves 2027 budget, Qatar’s inward FDI stock hits record high, and more KrASIA",
-    "source": "KrASIA",
-    "date": "02 Dec 2026",
-    "tag": "economy",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNkRwV1p1eTU1eG5SVGdyTFk1dV8yamRxV1U5UXMxcENubGFMZWtYRW9VOXEyUkhyOHdyQXNsWmYxQjR4VzU3bG9xQXVSdUxZbVlNcURSR0VqZURwbVNHYzgyN0VSeDdhb2hFazFpV1ZLR1RxV09QQXRIc1o3dDNPd1VqWjI3M1RKWWduMVZlSndhSHkwV2tOVWNNeENRd2tlRElfYWQzUmJLNkhDVjJLaXJlUTZ2OXJFTTRjMVhPc3lEaVJ4am5JTmJaMlNYUzlRZmpkVjMzb3E4QUtKU001dUVuREM3OGdwbTBZ?oc=5",
-    "rank": 26
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ0dQLVJhNG41VUxfUnZxanFCTHFyWHZwdmx6NGs3WnlrN0FCQnF3Z3lVRU9lUGlBMjRqTVh1eFJTTzc5bzR6ZU84V291MWdvekFqMG5aYi1aVnVqTmJmd01zeDJGYzRSdml5cEdkUU9WMmdnVXMteG5UNXJmZ3dNOW4zOUNqOTdHQWVoc3puek5WU1p3bXc?oc=5",
+    "rank": 24
    },
    {
     "headline": "US warns citizens in Middle East of attack risks - Breakingthenews.net",
@@ -2802,6 +2789,24 @@
     "date": "02 Dec 2026",
     "tag": "security",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2JOT2NHU0dGNW5mQld5bDA2LUJ1bUdsbHJBcFg3blZqN0lzUzBBS1dCTXBnaGFMRkJhZm9UZFlKSnA3ZXFJRmswMUNwYnF0bU5KbzFvS29IcDVULVlMcTNjODdrcnNwMUN5bXV2SkJhV01PeHRWZjd2VzNrMlIwR2sxaGh5VEMyUENhRndYek1iVGJoWnlwag?oc=5",
+    "rank": 25
+   },
+   {
+    "headline": "Saudi-led coalition says its air defenses intercepted Houthi drones near Riyadh and western, southern Saudi Arabia - Anadolu Ajansı",
+    "summary": "Saudi-led coalition says its air defenses intercepted Houthi drones near Riyadh and western, southern Saudi Arabia Anadolu Ajansı",
+    "source": "Anadolu Ajansı",
+    "date": "02 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbnVvcnV0Ymh4TXYtNjhDWm5zQ2tMOHkyUU94OFRzTnhkeEN6Z0tOZDVscVNGajVPcHZfc2hzeVlTSHFJTTB5N3Zvb2pLZ1BNTmxHOTVKeXF2UnFIem54OUJlTEZkUzFVaHBEamhxRVVyOTBsak5zMmpkbXJIbTNTTmNqY3R5Q0dZUWRaSEFiUGVvSU92TW04MzVLQ1dBM3dqZHY0OVlVd1JoRDd6NUxoSHhjeFEtVUxfZmFuU3ZWMXdnakxrQzhjcG5xcjNVYm4xenhjMGlXTTJPLXhhRnBtM2JfdWhmSFY5VnBQUlBOVQ?oc=5",
+    "rank": 26
+   },
+   {
+    "headline": "Middle East weekly: CSC Financial opens Dubai office, Saudi Arabia approves 2027 budget, Qatar’s inward FDI stock hits record high, and more - KrASIA",
+    "summary": "Middle East weekly: CSC Financial opens Dubai office, Saudi Arabia approves 2027 budget, Qatar’s inward FDI stock hits record high, and more KrASIA",
+    "source": "KrASIA",
+    "date": "02 Dec 2026",
+    "tag": "economy",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNkRwV1p1eTU1eG5SVGdyTFk1dV8yamRxV1U5UXMxcENubGFMZWtYRW9VOXEyUkhyOHdyQXNsWmYxQjR4VzU3bG9xQXVSdUxZbVlNcURSR0VqZURwbVNHYzgyN0VSeDdhb2hFazFpV1ZLR1RxV09QQXRIc1o3dDNPd1VqWjI3M1RKWWduMVZlSndhSHkwV2tOVWNNeENRd2tlRElfYWQzUmJLNkhDVjJLaXJlUTZ2OXJFTTRjMVhPc3lEaVJ4am5JTmJaMlNYUzlRZmpkVjMzb3E4QUtKU001dUVuREM3OGdwbTBZ?oc=5",
     "rank": 27
    },
    {
@@ -2859,22 +2864,13 @@
     "rank": 33
    },
    {
-    "headline": "دخول الإعفاء المتبادل من التأشيرة بين السعودية والصين حيّز التنفيذ - الشرق الأوسط",
-    "summary": "دخول الإعفاء المتبادل من التأشيرة بين السعودية والصين حيّز التنفيذ الشرق الأوسط",
-    "source": "الشرق الأوسط",
-    "date": "02 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQVERBRVd6UHl6RG9MQ2stLVJ6bmFoS2prbVJkU05fQ25rM1pUaHZ0WTNPNktrTS1teEFaQmVyMFhpMjM1NHlHRHdfbjFEUVV5T0JjeVZLNDE3NEFKeEd2RmFhMTEzMWx2SHBlMFdxVTBZS1ZUNUg4T3BIUGVUWlEwTXAwc3g4WE5iT1hUd2FFNVh3OHBrQTdjNWNVenRNVUNPUUVBVC11c19uOHdZMUlqUjZJcDZ6TzNVTTEyTHJwTGhEMDdSXzdJczBCWm1yNEJ1VUs3MHJ3SE56dGdWSHltNDNteTVjWkxNb0pVM2RkajFhWXI4TVgzT3MzQjlhaHkxblY2MG1sMXd4WTV3cU1zdXl0b2Vtc21uNkFGTUJNaVJ2eV9TXzBweDRZWGIzcjlTdmpXZFZpeW16RmxLMExzdllNa3BtSngzdjQyay1Ecm5WeThOb1Npd2VMcE9TRXYwc25IZ19SME8zU1lSN0xXYmdXQzNFTjV3alpZcHlCSG93aVYwYmhGMG83ZUptSmVhSVFtRDRUY0ZMZ3NSbjJueElfbjE0M01lREotbFVoM1Q2UE5ocTd0dXk0M0FxeWxDaWVJTVJGNzdOQk1BQm1jY09fdF9uWEk0aWV6MzdzU1laMzhQZ1Voc3lfOTBVdXhqc3BTM01oX3BLT3cwRmk1R2JKYUozZURuYnlzREhaNHJZNzBvMk9nV0kwSlpfLTRPcmlxZGF4Wk9TcGx2dl9KMm9fN0wtR1JZRU5qbEV5VmZYQmY2MTVJd1ZETXUyRzhqN1lWc0x0MGxmbnd6cXo2blB4ZnptOWQ5U0dEaVVPZkNCMHE4MHFkNmgtcWwxeG04cmJRd01lZEh2eHlxT3VjLTlvQjQ0dlNlaENkOUNEYk1SY0tGV1d5SQ?oc=5",
-    "rank": 34
-   },
-   {
     "headline": "مرشحة السعودية لقيادة «الصحة العالمية»: سأعمل على إعادة ترتيب أولويات المنظمة وتعزيز فاعليتها - الشرق الأوسط",
     "summary": "مرشحة السعودية لقيادة «الصحة العالمية»: سأعمل على إعادة ترتيب أولويات المنظمة وتعزيز فاعليتها الشرق الأوسط",
     "source": "الشرق الأوسط",
     "date": "02 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxPQVV0cmhOeTJLY3pkRjFNbThmQ3NNbnY3MktJMVp5YXlZUVFEekdCeTI0UTdKTmxvTGRFTnhhSGRzaDVxMFpDSWdOdnZTOTJuMFBOSmdPcWM0QUtxT0pqSGl4N2VZMHpGLUM3MXU3eVdZTmtoU1VNUTdKaHZ3Nk5hMTBfNU1qQ1NaZXNJQ0hzbW9ncVBUb3NYR1JET0ZWM1hSNXlGY3FUTG40cmxoclFualZRNW1FM1pQdi1ORmQ1MHZqRGNRWVNJV3JUQmRxMWcxTHFGZGFKR19WS3J1VzZUd0xTRGtzUGNGZ2lRdUVoeldfZjF0UUV5NXpESEJxNjBBYWNDOXhOa2V1MGdidXUxZFZxdC1KNGlPN2ZqUkM5Qm5aUGlITHQxZzdTRjJwZjRHYVhrN1ZGV24wQ3BJVXE3RWE1ZlZGOHdXbHZyV3RGR1d4WGtrYlJ0R2RnX1NqMWxtamRCeE5TYVoxczFpV0FzMEhhY3VSS3VudFRjMFQ4QWt3VDZqSm43QU1LODBZWjNjRHJFWVpBLWNRTllPWDZEQnh2SWJCZnlaV3FjRWxmUHVVY3JGOGFwdDNvQS0yaXFLV2ZKUXdVVGg4ajJoTXdsWm9aYzlXXzNwOENiR2x2UGlaTEIxczgzYzlYNmhCNU9EU3FlYnhOYldVV2pJS2FZVDdLYkVjRk9TXzRBZGVFdTdFd2d4TGplX2ljSkpjS05iNE8xRFgwYkxDSGN0RXREZ1V2TWFCUW9oU3phbmUwN3pKZVBTOEhoM2t2dVoxeS1OeWphU19NdzJzcHZiWExjbzZLSUl4clFMamQzYlNiSUZmQzEzX1VjMXk1Ml9vVGZyZUVwLXNHc2dKdWNtYU1HaVFpdTNFQXdWTmpzSThoWVBQOVVNSlp2cA?oc=5",
-    "rank": 35
+    "rank": 34
    },
    {
     "headline": "دراسة: السعودية الرابعة عالمياً في التفاؤل بالذكاء الاصطناعي رغم القلق من مخاطره - الشرق الأوسط",
@@ -2883,6 +2879,15 @@
     "date": "02 Dec 2026",
     "tag": "education",
     "url": "https://news.google.com/rss/articles/CBMiuAVBVV95cUxPaW12SWs1YlhZLXEwekMxSXBIX19rUXlIbnYxUExXdWpHbzVzQThfUjhOOU1OcEtnLXcxWVBsUlAxeGxLZU5vcEkzcjRjR01iSURPTDdheGplekE4YVF4dDNvZG1ycmJLcWpFQ2FiWG5VVFhWOEJOd1ZIZXhTOUNiT1pYVHNWbXlDOE5tbTk5S0h5b190U3BpdjVESjBPczYwNEY1ZTBDX0JfdmtTN0Q3cmtTc0hydERkeHZSTHV5ZTdwSjNvYWZxdnR5SVlQQzQ2Sm9fR0t0eEpzc3hJU0VsVVpmT3IzSVR0MzBnWjZ1YjJHem9sZXNmbllNS1M4bnRGUmhGOTZhTzJzUktWVndxT2ppRkhfc29icjVfb2c1VDhpQW1Tb0lKY0dMeTExTllrSXhhRWpsU2FRT2pPRkRqMExOT1RPVVVCMFptemZncXNoc2ZIbmxFeVo4QkF0TEE2NDdCNTNIOVNWZE5mX0tsMHYzQXBVVnF2MVVmUjZFdFAwcUJQVy1vVEtDLXRobEgtZmxabHlONzlzSTlKZXNIWmdHR2JiSHczQU45ZUpkSm02cEU2RENXTGlWS0lGakJlX1B1R1FkQk9PUnpQWi1vSFJlanY5ZGJ6NUtWMDlhTzZIZTlzNWdmUEJjdlctZFJrR0dZdTJ4STBvMVdVYUtPdXBhMUNxbWtjVU9QOFpUVWN5cVMzRV9FQnRJRE9TOHVLNER6bEJHR2F0TWJxOTM1eW5FekNwSHJSR296UHBROVhUcjh0UElDMlV5TkZhaFhZaE5LcnlpeV9EWTB0dEdSRGVON2tYbzVqOGxoSFh4R2RyNnlTM1hzemZoTkpIWktNa3E3NkhSTTdyX3p4SHQ0RWhUc2JWeG9LaGE5VmRyUnctMS1ZQURGaHBwMXlVVC14eGhibUNZeEk?oc=5",
+    "rank": 35
+   },
+   {
+    "headline": "دخول الإعفاء المتبادل من التأشيرة بين السعودية والصين حيّز التنفيذ - الشرق الأوسط",
+    "summary": "دخول الإعفاء المتبادل من التأشيرة بين السعودية والصين حيّز التنفيذ الشرق الأوسط",
+    "source": "الشرق الأوسط",
+    "date": "02 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQVERBRVd6UHl6RG9MQ2stLVJ6bmFoS2prbVJkU05fQ25rM1pUaHZ0WTNPNktrTS1teEFaQmVyMFhpMjM1NHlHRHdfbjFEUVV5T0JjeVZLNDE3NEFKeEd2RmFhMTEzMWx2SHBlMFdxVTBZS1ZUNUg4T3BIUGVUWlEwTXAwc3g4WE5iT1hUd2FFNVh3OHBrQTdjNWNVenRNVUNPUUVBVC11c19uOHdZMUlqUjZJcDZ6TzNVTTEyTHJwTGhEMDdSXzdJczBCWm1yNEJ1VUs3MHJ3SE56dGdWSHltNDNteTVjWkxNb0pVM2RkajFhWXI4TVgzT3MzQjlhaHkxblY2MG1sMXd4WTV3cU1zdXl0b2Vtc21uNkFGTUJNaVJ2eV9TXzBweDRZWGIzcjlTdmpXZFZpeW16RmxLMExzdllNa3BtSngzdjQyay1Ecm5WeThOb1Npd2VMcE9TRXYwc25IZ19SME8zU1lSN0xXYmdXQzNFTjV3alpZcHlCSG93aVYwYmhGMG83ZUptSmVhSVFtRDRUY0ZMZ3NSbjJueElfbjE0M01lREotbFVoM1Q2UE5ocTd0dXk0M0FxeWxDaWVJTVJGNzdOQk1BQm1jY09fdF9uWEk0aWV6MzdzU1laMzhQZ1Voc3lfOTBVdXhqc3BTM01oX3BLT3cwRmk1R2JKYUozZURuYnlzREhaNHJZNzBvMk9nV0kwSlpfLTRPcmlxZGF4Wk9TcGx2dl9KMm9fN0wtR1JZRU5qbEV5VmZYQmY2MTVJd1ZETXUyRzhqN1lWc0x0MGxmbnd6cXo2blB4ZnptOWQ5U0dEaVVPZkNCMHE4MHFkNmgtcWwxeG04cmJRd01lZEh2eHlxT3VjLTlvQjQ0dlNlaENkOUNEYk1SY0tGV1d5SQ?oc=5",
     "rank": 36
    },
    {
@@ -2895,12 +2900,12 @@
     "rank": 37
    },
    {
-    "headline": "الرئيس التنفيذي لـ«آي بي إم» لـ«الشرق الأوسط»: السعودية تدخل مرحلة التنفيذ في الذكاء الاصطناعي - الشرق الأوسط",
-    "summary": "الرئيس التنفيذي لـ«آي بي إم» لـ«الشرق الأوسط»: السعودية تدخل مرحلة التنفيذ في الذكاء الاصطناعي الشرق الأوسط",
+    "headline": "السعودية تنسق مع مصر لتنظيم انتقال العمالة - الشرق الأوسط",
+    "summary": "السعودية تنسق مع مصر لتنظيم انتقال العمالة الشرق الأوسط",
     "source": "الشرق الأوسط",
     "date": "02 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiqgVBVV95cUxQWEJrSUI3N194bm95OVZJTVRMUU9aR1lFYUdfVnUyRWNzeHVISlBhRFhTbEtHcVYwY0N1elRXMHk4ZGtvMnoxN2pWOVl5RmVNV3B3TFFhR1RkaU1yVUs4eW40Tk91eTRCelV1eFBlZGVIekJ3WG9nbW1UM2M4RU82ek1RVE85VUxndjBpWnlkOC1hVGFVaGJzakR5SGNqbzFFQ2Etd2I4WVd2VnVoU3NoRWFtNXpmT3Z1QzdNdXJoX3FDbVVnWmprU1ZYQ2UzbFVQbXdpVVM0ejZXQmk2X0d1VGZOYThzeGQzX0d0UUdJUnZpVi11TXo5R2FjTlZkUTdveURlMDRRSjgzckhUVWp0YldJVjJTVUd1bHVWY0EyeUkzcUxCUUNiVHl4RVZLcjRYWlZlN2RGRC1heHFjNlZLZ1VRUGZlRkZqNWxqTmEtZTJ0N2h4YUVSVEtoWVhsMDZDaGtnTGY1MTZFZGsteTU4enNyNHBhY19rb19NRlJCRWp1WjVwV0otNTVodUVkZVl3cTVkNmtVdU5tMTVXVXJ4VVhieENBNWZ4aGhremVWcmxGSlZuT3lDX3FIVFhqalRidVVIYzlOT3BLSm1GWFNqUzNqbnZvazRWN0dxMnY5MW1WUVZFV3ZibktOYzBVU0NETWY5cHY4djRPZmpUcTgzLVotVFAxaEdfTGJtdV9yckFtZzA5Um10VDUtWkhpbGJtM0Y5RFM0dUc3aWdHRHllcTJ5YnJabmFqSXgxSEEtdnVfNlMzVXEtS09RdEo0NVVuSk5fTElIUGFsYTNqRWdpRjZkTzlMODFIbFVPUFh4LS1TOWMtWERpbTdISWI1czh0Q0xMZW1FTTFOWllwVl9GYm8wblExb3FsY2ZXTEhBN2hsMTdERENsMEln?oc=5",
+    "tag": "sports",
+    "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxNVGx4bVhHbHFrSXA0TGszaVdhc3ZaUnhwbzZnVUZ3OU8xNE83NDZiSEU3eDNrNld0bDlqVV9qX2dKbTluMm5IWkxPN2Q5bk9vRElZcU5TQ21BQ1gtcWg5TzFjbVNIWU1EUVdaallRQ0ZvWmV4S256cmJNYXlGbllGRE52QVJwQ0Nka2tRaW91cVFxOWdvTXRqX0xnUTRUbVBUV3dmUl83ZGNNZG5lclZHUzJoZUViUWtpN0l0ZzlYc3VCT0I5bzRCQlhvbnNUOGhsT28yaFI0Qkp4RXhkRDl1cW9wMWtDSmVLSkVlb2tydWMzZG9VRU9LbV9DT2x1bzhJOERjYXd0RFBDWjk3XzkxVlRESlM0eHA4VlRkOHp5cGczNUxCM3VPLWowUG5hd0d6blFIT3g3VFgtdVBaNEZNS3BMQ2hMeEp5RWpWQy1sa0dtRUVPcElud3FwTlpZT2VPWDNzQ1ZFeU1Dd0RLV3M3amNGVGhoUlNvUnFpNEtDeWJCb3h3STJxbTVFLWJTektnR0JWa2RXXzBnTWFrOHdTYUl2bmJIN1BkdzUtdFk0alZhOE1SQlozSVRYZVdIUWxnSmhuazh2SEU4LS1qZXhSd3ZkeGtlX19iZGlaa253STNzcHZVNmxEYWFvekZodVN0eDZndHBzX2Ruek8wMzRCYVFRXzdsTmZKb2RMVXVxMW9DcU5JNlVOZW1LZDZoM3NnYk1PZGdB?oc=5",
     "rank": 38
    }
   ]
@@ -3103,36 +3108,6 @@
     "rank": 10
    },
    {
-    "text": "bayern vs hertha",
-    "count": 2000,
-    "started": "2026-12-01T22:00:00+03:00",
-    "lang": "en",
-    "cat": "Football",
-    "news": {
-     "title": "Aufstellungen: Geschwächte Bayern stürmen mit Codjo-Evora gegen Hertha",
-     "url": "https://www.sportschau.de/fussball/dfbpokal/geschwaechte-bayern-stuermen-mit-codjo-evora-gegen-hertha,spielbericht-dfb-pokal-bayern-muenchen-hertha-bsc-100.html",
-     "source": "sportschau.de"
-    },
-    "source": "google",
-    "peak": 2000,
-    "rank": 11
-   },
-   {
-    "text": "البايرن ضد هرتا برلين",
-    "count": 2000,
-    "started": "2026-12-01T22:00:00+03:00",
-    "lang": "ar",
-    "cat": "General",
-    "news": {
-     "title": "كومباني يؤكد مشاركة دياز أمام هيرتا برلين مع إمكانية الدفع بأوليسيه",
-     "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/5347347-%D9%83%D9%88%D9%85%D8%A8%D8%A7%D9%86%D9%8A-%D9%8A%D8%A4%D9%83%D8%AF-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%AF%D9%8A%D8%A7%D8%B2-%D8%A3%D9%85%D8%A7%D9%85-%D9%87%D9%8A%D8%B1%D8%AA%D8%A7-%D8%A8%D8%B1%D9%84%D9%8A%D9%86-%D9%85%D8%B9-%D8%A5%D9%85%D9%83%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%81%D8%B9-%D8%A8%D8%A3%D9%88%D9%84%D9%8A%D8%B3%D9%8A%D9%87",
-     "source": "الشرق الأوسط"
-    },
-    "source": "google",
-    "peak": 2000,
-    "rank": 12
-   },
-   {
     "text": "inter vs genoa",
     "count": 2000,
     "started": "2026-12-01T22:20:00+03:00",
@@ -3145,7 +3120,7 @@
     },
     "source": "google",
     "peak": 2000,
-    "rank": 13
+    "rank": 11
    },
    {
     "text": "extremadura vs betis",
@@ -3160,7 +3135,7 @@
     },
     "source": "google",
     "peak": 2000,
-    "rank": 14
+    "rank": 12
    },
    {
     "text": "سجن",
@@ -3175,7 +3150,7 @@
     },
     "source": "google",
     "peak": 2000,
-    "rank": 15
+    "rank": 13
    },
    {
     "text": "نادي الجبلين",
@@ -3190,7 +3165,7 @@
     },
     "source": "google",
     "peak": 2000,
-    "rank": 16
+    "rank": 14
    },
    {
     "text": "أبشر",
@@ -3205,7 +3180,7 @@
     },
     "source": "google",
     "peak": 2000,
-    "rank": 17
+    "rank": 15
    },
    {
     "text": "فارس",
@@ -3216,7 +3191,7 @@
     "news": null,
     "source": "google",
     "peak": 2000,
-    "rank": 18
+    "rank": 16
    },
    {
     "text": "الإنتر ضد جنوى",
@@ -3231,7 +3206,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 19
+    "rank": 17
    },
    {
     "text": "warren buffett",
@@ -3246,7 +3221,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 20
+    "rank": 18
    },
    {
     "text": "وارن بافيت",
@@ -3261,7 +3236,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 21
+    "rank": 19
    },
    {
     "text": "موارد",
@@ -3276,7 +3251,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 22
+    "rank": 20
    },
    {
     "text": "desert vipers vs abu dhabi knight riders standings",
@@ -3291,7 +3266,67 @@
     },
     "source": "google",
     "peak": 1000,
+    "rank": 21
+   },
+   {
+    "text": "man city vs leeds",
+    "count": 1000,
+    "started": "2026-12-02T21:40:00+03:00",
+    "lang": "en",
+    "cat": "Football",
+    "news": {
+     "title": "Did Man City make a mistake in selling Trafford to Leeds?",
+     "url": "https://www.bbc.com/sport/football/articles/cm3vgnznd6zqo",
+     "source": "BBC"
+    },
+    "source": "google",
+    "peak": 1000,
+    "rank": 22
+   },
+   {
+    "text": "liverpool vs sunderland",
+    "count": 1000,
+    "started": "2026-12-02T21:40:00+03:00",
+    "lang": "en",
+    "cat": "Football",
+    "news": {
+     "title": "Team news: Confirmed Liverpool line-up v Sunderland",
+     "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-sunderland",
+     "source": "Liverpool FC"
+    },
+    "source": "google",
+    "peak": 1000,
     "rank": 23
+   },
+   {
+    "text": "ليفربول ضد سندرلاند",
+    "count": 1000,
+    "started": "2026-12-02T21:40:00+03:00",
+    "lang": "ar",
+    "cat": "Football",
+    "news": {
+     "title": "إيراولا يراهن على تغيير «روتين ما قبل المباريات» لتحسين نتائج ليفربول",
+     "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/5347900-%D8%A5%D9%8A%D8%B1%D8%A7%D9%88%D9%84%D8%A7-%D9%8A%D8%B1%D8%A7%D9%87%D9%86-%D8%B9%D9%84%D9%89-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D8%B1%D9%88%D8%AA%D9%8A%D9%86-%D9%85%D8%A7-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D9%84%D8%AA%D8%AD%D8%B3%D9%8A%D9%86-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84",
+     "source": "الشرق الأوسط"
+    },
+    "source": "google",
+    "peak": 1000,
+    "rank": 24
+   },
+   {
+    "text": "مان سيتي ضد ليدز",
+    "count": 1000,
+    "started": "2026-12-02T21:40:00+03:00",
+    "lang": "ar",
+    "cat": "Football",
+    "news": {
+     "title": "ما القنوات الناقلة لمباراة مانشستر سيتي وليدز يونايتد في الدوري الإنجليزي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟",
+     "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%88%D9%84%D9%8A%D8%AF%D8%B2-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/blt5e1d2eebc0f30da2",
+     "source": "Kooora"
+    },
+    "source": "google",
+    "peak": 1000,
+    "rank": 25
    },
    {
     "text": "coventry vs ipswich town",
@@ -3306,7 +3341,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 24
+    "rank": 26
    },
    {
     "text": "نادي أوروبا ضد رايو فاليكانو",
@@ -3321,7 +3356,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 25
+    "rank": 27
    },
    {
     "text": "coventry city fc vs ipswich town standings",
@@ -3336,7 +3371,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 26
+    "rank": 28
    },
    {
     "text": "hava durumu",
@@ -3351,7 +3386,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 27
+    "rank": 29
    },
    {
     "text": "وزير الدفاع السعودي",
@@ -3366,7 +3401,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 28
+    "rank": 30
    },
    {
     "text": "طيار",
@@ -3381,7 +3416,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 29
+    "rank": 31
    },
    {
     "text": "epic games",
@@ -3396,7 +3431,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 30
+    "rank": 32
    },
    {
     "text": "مديري",
@@ -3411,7 +3446,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 31
+    "rank": 33
    },
    {
     "text": "فرص",
@@ -3426,7 +3461,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 32
+    "rank": 34
    },
    {
     "text": "sharjah warriors",
@@ -3441,7 +3476,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 33
+    "rank": 35
    },
    {
     "text": "جون واين",
@@ -3456,7 +3491,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 34
+    "rank": 36
    },
    {
     "text": "القطاع الصحي",
@@ -3471,7 +3506,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 35
+    "rank": 37
    },
    {
     "text": "leverkusen vs rb leipzig",
@@ -3486,7 +3521,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 36
+    "rank": 38
    },
    {
     "text": "ليفركوزن ضد ار بي ليبزيج",
@@ -3501,7 +3536,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 37
+    "rank": 39
    },
    {
     "text": "dr jose chameleone",
@@ -3516,36 +3551,6 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 38
-   },
-   {
-    "text": "copa del rey",
-    "count": 200,
-    "started": "2026-12-01T21:50:00+03:00",
-    "lang": "en",
-    "cat": "Football",
-    "news": {
-     "title": "Alineaciones de Santander vs Reus FC: Estadísticas, horarios y dónde ver",
-     "url": "https://xpectrofm.com/alineaciones-de-santander-vs-reus-fc-estadisticas-horarios-y-donde-ver/",
-     "source": "Xpectro"
-    },
-    "source": "google",
-    "peak": 200,
-    "rank": 39
-   },
-   {
-    "text": "طقس العرب",
-    "count": 200,
-    "started": "2026-12-01T22:20:00+03:00",
-    "lang": "ar",
-    "cat": "General",
-    "news": {
-     "title": "قائمة المناطق المشمولة بالأمطار وتفاصيل المنخفض بالأوقات",
-     "url": "http://www.arabiaweather.com/ar/content/%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A7%D9%84%D9%85%D8%B4%D9%85%D9%88%D9%84%D8%A9-%D8%A8%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%88%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%A8%D8%A7%D9%84%D8%A3%D9%88%D9%82%D8%A7%D8%AA",
-     "source": "طقس العرب"
-    },
-    "source": "google",
-    "peak": 200,
     "rank": 40
    }
   ]
@@ -3833,7 +3838,7 @@
     "source": "Aktualita.co"
    },
    "source": "google",
-   "last_seen": "2026-12-02T21:00:30.571638+03:00",
+   "last_seen": "2026-12-02T22:00:24.014883+03:00",
    "peak": 20000
   },
   "تركي بن مساعد بن سعود بن عبدالعزيز": {
@@ -3915,86 +3920,6 @@
    "source": "google",
    "last_seen": "2026-12-02T01:00:29.205399+03:00",
    "peak": 200
-  },
-  "bayern vs hertha": {
-   "first_seen": "2026-12-01T23:00:34.524439+03:00",
-   "text": "bayern vs hertha",
-   "count": 2000,
-   "started": "2026-12-01T22:00:00+03:00",
-   "lang": "en",
-   "cat": "Football",
-   "news": {
-    "title": "Aufstellungen: Geschwächte Bayern stürmen mit Codjo-Evora gegen Hertha",
-    "url": "https://www.sportschau.de/fussball/dfbpokal/geschwaechte-bayern-stuermen-mit-codjo-evora-gegen-hertha,spielbericht-dfb-pokal-bayern-muenchen-hertha-bsc-100.html",
-    "source": "sportschau.de"
-   },
-   "source": "google",
-   "last_seen": "2026-12-02T00:00:29.268694+03:00",
-   "peak": 2000
-  },
-  "البايرن ضد هرتا برلين": {
-   "first_seen": "2026-12-01T23:00:34.524439+03:00",
-   "text": "البايرن ضد هرتا برلين",
-   "count": 2000,
-   "started": "2026-12-01T22:00:00+03:00",
-   "lang": "ar",
-   "cat": "General",
-   "news": {
-    "title": "كومباني يؤكد مشاركة دياز أمام هيرتا برلين مع إمكانية الدفع بأوليسيه",
-    "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/5347347-%D9%83%D9%88%D9%85%D8%A8%D8%A7%D9%86%D9%8A-%D9%8A%D8%A4%D9%83%D8%AF-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%AF%D9%8A%D8%A7%D8%B2-%D8%A3%D9%85%D8%A7%D9%85-%D9%87%D9%8A%D8%B1%D8%AA%D8%A7-%D8%A8%D8%B1%D9%84%D9%8A%D9%86-%D9%85%D8%B9-%D8%A5%D9%85%D9%83%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%81%D8%B9-%D8%A8%D8%A3%D9%88%D9%84%D9%8A%D8%B3%D9%8A%D9%87",
-    "source": "الشرق الأوسط"
-   },
-   "source": "google",
-   "last_seen": "2026-12-02T00:00:29.268694+03:00",
-   "peak": 2000
-  },
-  "copa del rey": {
-   "first_seen": "2026-12-01T23:00:34.524439+03:00",
-   "text": "copa del rey",
-   "count": 200,
-   "started": "2026-12-01T21:50:00+03:00",
-   "lang": "en",
-   "cat": "Football",
-   "news": {
-    "title": "Alineaciones de Santander vs Reus FC: Estadísticas, horarios y dónde ver",
-    "url": "https://xpectrofm.com/alineaciones-de-santander-vs-reus-fc-estadisticas-horarios-y-donde-ver/",
-    "source": "Xpectro"
-   },
-   "source": "google",
-   "last_seen": "2026-12-02T00:00:29.268694+03:00",
-   "peak": 200
-  },
-  "إيشا أمباني": {
-   "first_seen": "2026-12-01T23:00:34.524439+03:00",
-   "text": "إيشا أمباني",
-   "count": 100,
-   "started": "2026-12-01T21:50:00+03:00",
-   "lang": "ar",
-   "cat": "General",
-   "news": {
-    "title": "فستان مرصّع بـ 190 قيراطًا من الماس.. ابنة ملياردير هندي تخطف الأضواء في الدوحة",
-    "url": "https://arabic.cnn.com/style/article/2026/12/01/isha-ambanis-diamond-studded-gown-in-doha",
-    "source": "CNN Arabic"
-   },
-   "source": "google",
-   "last_seen": "2026-12-01T23:00:34.524439+03:00",
-   "peak": 100
-  },
-  "كأس الملك": {
-   "first_seen": "2026-12-01T23:00:34.524439+03:00",
-   "text": "كأس الملك",
-   "count": 100,
-   "started": "2026-12-01T21:40:00+03:00",
-   "lang": "ar",
-   "cat": "Football",
-   "news": {
-    "title": "6 مواجهات في 3 بطولات.. جدول مباريات برشلونة في ديسمبر 2026",
-    "url": "https://www.yallakora.com/la-liga/3034/news/575855/6-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D9%81%D9%8A-3-%D8%A8%D8%B7%D9%88%D9%84%D8%A7%D8%AA-%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026",
-    "source": "يلاكورة"
-   },
-   "source": "google",
-   "last_seen": "2026-12-01T23:00:34.524439+03:00",
-   "peak": 100
   },
   "extremadura vs betis": {
    "first_seen": "2026-12-02T00:00:29.268694+03:00",
@@ -5383,7 +5308,151 @@
    "source": "google",
    "last_seen": "2026-12-02T21:00:30.571638+03:00",
    "peak": 200
+  },
+  "تشيلسي ضد كريستال بالاس": {
+   "first_seen": "2026-12-02T22:00:24.014883+03:00",
+   "text": "تشيلسي ضد كريستال بالاس",
+   "count": 200,
+   "started": "2026-12-02T21:50:00+03:00",
+   "lang": "ar",
+   "cat": "Football",
+   "news": {
+    "title": "تشابي ألونسو: كبوة تشيلسي على وشك الانتهاء",
+    "url": "https://www.alriyadh.com/2217537",
+    "source": "جريدة الرياض"
+   },
+   "source": "google",
+   "last_seen": "2026-12-02T22:00:24.014883+03:00",
+   "peak": 200
+  },
+  "man city vs leeds": {
+   "first_seen": "2026-12-02T22:00:24.014883+03:00",
+   "text": "man city vs leeds",
+   "count": 1000,
+   "started": "2026-12-02T21:40:00+03:00",
+   "lang": "en",
+   "cat": "Football",
+   "news": {
+    "title": "Did Man City make a mistake in selling Trafford to Leeds?",
+    "url": "https://www.bbc.com/sport/football/articles/cm3vgnznd6zqo",
+    "source": "BBC"
+   },
+   "source": "google",
+   "last_seen": "2026-12-02T22:00:24.014883+03:00",
+   "peak": 1000
+  },
+  "liverpool vs sunderland": {
+   "first_seen": "2026-12-02T22:00:24.014883+03:00",
+   "text": "liverpool vs sunderland",
+   "count": 1000,
+   "started": "2026-12-02T21:40:00+03:00",
+   "lang": "en",
+   "cat": "Football",
+   "news": {
+    "title": "Team news: Confirmed Liverpool line-up v Sunderland",
+    "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-sunderland",
+    "source": "Liverpool FC"
+   },
+   "source": "google",
+   "last_seen": "2026-12-02T22:00:24.014883+03:00",
+   "peak": 1000
+  },
+  "ليفربول ضد سندرلاند": {
+   "first_seen": "2026-12-02T22:00:24.014883+03:00",
+   "text": "ليفربول ضد سندرلاند",
+   "count": 1000,
+   "started": "2026-12-02T21:40:00+03:00",
+   "lang": "ar",
+   "cat": "Football",
+   "news": {
+    "title": "إيراولا يراهن على تغيير «روتين ما قبل المباريات» لتحسين نتائج ليفربول",
+    "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/5347900-%D8%A5%D9%8A%D8%B1%D8%A7%D9%88%D9%84%D8%A7-%D9%8A%D8%B1%D8%A7%D9%87%D9%86-%D8%B9%D9%84%D9%89-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D8%B1%D9%88%D8%AA%D9%8A%D9%86-%D9%85%D8%A7-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D9%84%D8%AA%D8%AD%D8%B3%D9%8A%D9%86-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84",
+    "source": "الشرق الأوسط"
+   },
+   "source": "google",
+   "last_seen": "2026-12-02T22:00:24.014883+03:00",
+   "peak": 1000
+  },
+  "مان سيتي ضد ليدز": {
+   "first_seen": "2026-12-02T22:00:24.014883+03:00",
+   "text": "مان سيتي ضد ليدز",
+   "count": 1000,
+   "started": "2026-12-02T21:40:00+03:00",
+   "lang": "ar",
+   "cat": "Football",
+   "news": {
+    "title": "ما القنوات الناقلة لمباراة مانشستر سيتي وليدز يونايتد في الدوري الإنجليزي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%88%D9%84%D9%8A%D8%AF%D8%B2-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/blt5e1d2eebc0f30da2",
+    "source": "Kooora"
+   },
+   "source": "google",
+   "last_seen": "2026-12-02T22:00:24.014883+03:00",
+   "peak": 1000
+  },
+  "chelsea vs palace": {
+   "first_seen": "2026-12-02T22:00:24.014883+03:00",
+   "text": "chelsea vs palace",
+   "count": 500,
+   "started": "2026-12-02T21:40:00+03:00",
+   "lang": "en",
+   "cat": "Football",
+   "news": {
+    "title": "Chelsea Need Actions Not Words to Win Over Angry Fans, Says Alonso",
+    "url": "https://english.aawsat.com/sports/5347877-chelsea-need-actions-not-words-win-over-angry-fans-says-alonso",
+    "source": "ASHARQ AL-AWSAT English"
+   },
+   "source": "google",
+   "last_seen": "2026-12-02T22:00:24.014883+03:00",
+   "peak": 500
+  },
+  "دولار": {
+   "first_seen": "2026-12-02T22:00:24.014883+03:00",
+   "text": "دولار",
+   "count": 100,
+   "started": "2026-12-02T21:30:00+03:00",
+   "lang": "ar",
+   "cat": "General",
+   "news": {
+    "title": "الدولار يقترب من أعلى مستوى في 21 شهراً بدعم رهانات رفع الفائدة الأميركية",
+    "url": "https://www.alarabiya.net/aswaq/financial-markets/2026/12/02/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%8A%D9%82%D8%AA%D8%B1%D8%A8-%D9%85%D9%86-%D8%A7%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D9%81%D9%8A-21-%D8%B4%D9%87%D8%B1%D8%A7-%D8%A8%D8%AF%D8%B9%D9%85-%D8%B1%D9%87%D8%A7%D9%86%D8%A7%D8%AA-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D8%A7%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9",
+    "source": "العربية"
+   },
+   "source": "google",
+   "last_seen": "2026-12-02T22:00:24.014883+03:00",
+   "peak": 100
+  },
+  "صحة": {
+   "first_seen": "2026-12-02T22:00:24.014883+03:00",
+   "text": "صحة",
+   "count": 200,
+   "started": "2026-12-02T21:20:00+03:00",
+   "lang": "ar",
+   "cat": "General",
+   "news": {
+    "title": "\"أكديطال\" و\"لابروفان\" تقودان نمو معاملات قطاع الصحة ببورصة البيضاء",
+    "url": "https://www.hespress.com/%D8%A3%D9%83%D8%AF%D9%8A%D8%B7%D8%A7%D9%84-%D9%88%D9%84%D8%A7%D8%A8%D8%B1%D9%88%D9%81%D8%A7%D9%86-%D8%AA%D9%82%D9%88%D8%AF%D8%A7%D9%86-%D9%86%D9%85%D9%88-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7-1849414.html",
+    "source": "Hespress"
+   },
+   "source": "google",
+   "last_seen": "2026-12-02T22:00:24.014883+03:00",
+   "peak": 200
+  },
+  "توب شيف": {
+   "first_seen": "2026-12-02T22:00:24.014883+03:00",
+   "text": "توب شيف",
+   "count": 100,
+   "started": "2026-12-02T21:00:00+03:00",
+   "lang": "ar",
+   "cat": "Culture / Society",
+   "news": {
+    "title": "12 نجماً يتنافسون للفوز في الموسم الأول من توب شيف VIP",
+    "url": "https://www.okaz.com.sa/culture/art/2278156",
+    "source": "عكاظ"
+   },
+   "source": "google",
+   "last_seen": "2026-12-02T22:00:24.014883+03:00",
+   "peak": 100
   }
  },
- "lastUpdatedISO": "2026-12-02T21:00:30.571638+03:00"
+ "lastUpdatedISO": "2026-12-02T22:00:24.014883+03:00"
 }
