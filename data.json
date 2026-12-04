@@ -1,5 +1,5 @@
 {
- "lastUpdated": "Friday, 04 December 2026 · 10:00 KSA",
+ "lastUpdated": "Friday, 04 December 2026 · 11:00 KSA",
  "days": {
   "2026-11-21": {
    "label": "Sat 21 Nov",
@@ -2128,14 +2128,14 @@
    "trends": [
     {
      "rank": 1,
-     "text": "#الهلال_الدرعيه",
-     "cat": "Football",
+     "text": "#يوم_الجمعه",
+     "cat": "General",
      "pts": 14
     },
     {
      "rank": 2,
-     "text": "#يوم_الجمعه",
-     "cat": "General",
+     "text": "#الهلال_الدرعيه",
+     "cat": "Football",
      "pts": 12
     },
     {
@@ -2146,55 +2146,55 @@
     },
     {
      "rank": 4,
-     "text": "محمد",
+     "text": "#يامال_العز",
      "cat": "General",
      "pts": 8
     },
     {
      "rank": 5,
-     "text": "#يامال_العز",
+     "text": "#٢٠٣٠_بلا_نقاب65",
      "cat": "General",
      "pts": 7
     },
     {
      "rank": 6,
-     "text": "#٢٠٣٠_بلا_نقاب65",
-     "cat": "General",
-     "pts": 6
-    },
-    {
-     "rank": 7,
      "text": "الذهب البنفسجي",
      "cat": "General",
      "pts": 6
     },
     {
-     "rank": 8,
+     "rank": 7,
      "text": "ذوي الاعاقه",
      "cat": "General",
      "pts": 6
     },
     {
-     "rank": 9,
-     "text": "نايف",
+     "rank": 8,
+     "text": "الوديعه الثابته",
      "cat": "General",
      "pts": 6
     },
     {
-     "rank": 10,
+     "rank": 9,
      "text": "غابي",
      "cat": "General",
      "pts": 6
     },
     {
+     "rank": 10,
+     "text": "اليوم المبارك",
+     "cat": "General",
+     "pts": 6
+    },
+    {
      "rank": 11,
-     "text": "الوديعه الثابته",
+     "text": "ابن عقيل الظاهري",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 12,
-     "text": "اليوم المبارك",
+     "text": "اليوم الفضيل",
      "cat": "General",
      "pts": 4
     },
@@ -2206,25 +2206,25 @@
     },
     {
      "rank": 14,
-     "text": "اليوم الفضيل",
-     "cat": "General",
-     "pts": 4
-    },
-    {
-     "rank": 15,
-     "text": "عربي سعودي",
-     "cat": "General",
-     "pts": 4
-    },
-    {
-     "rank": 16,
      "text": "ديما بونو",
      "cat": "General",
      "pts": 4
     },
     {
-     "rank": 17,
+     "rank": 15,
      "text": "الهداف التاريخي",
+     "cat": "General",
+     "pts": 4
+    },
+    {
+     "rank": 16,
+     "text": "عربي سعودي",
+     "cat": "General",
+     "pts": 4
+    },
+    {
+     "rank": 17,
+     "text": "اليوم الخميس",
      "cat": "General",
      "pts": 4
     },
@@ -2242,18 +2242,18 @@
     },
     {
      "rank": 20,
-     "text": "اليوم الخميس",
-     "cat": "General",
+     "text": "سوريا",
+     "cat": "Politics / Diplomacy",
      "pts": 4
     }
    ],
    "hashtags": [
     {
-     "text": "#الهلال_الدرعيه",
+     "text": "#يوم_الجمعه",
      "score": 100
     },
     {
-     "text": "#يوم_الجمعه",
+     "text": "#الهلال_الدرعيه",
      "score": 88
     },
     {
@@ -2272,13 +2272,18 @@
    "signals": [
     {
      "icon": "📌",
-     "label": "General (19)",
-     "items": "#يوم_الجمعه · #الجنيه_العربي_السعودي · محمد · #يامال_العز · #٢٠٣٠_بلا_نقاب65 · الذهب البنفسجي · ذوي الاعاقه · نايف · غابي · الوديعه الثابته"
+     "label": "General (18)",
+     "items": "#يوم_الجمعه · #الجنيه_العربي_السعودي · #يامال_العز · #٢٠٣٠_بلا_نقاب65 · الذهب البنفسجي · ذوي الاعاقه · الوديعه الثابته · غابي · اليوم المبارك · ابن عقيل الظاهري"
     },
     {
      "icon": "⚽",
      "label": "Football (1)",
      "items": "#الهلال_الدرعيه"
+    },
+    {
+     "icon": "🏛️",
+     "label": "Politics / Diplomacy (1)",
+     "items": "سوريا"
     }
    ]
   }
@@ -2494,7 +2499,7 @@
   "كولومبيا": 4,
   "ديربي الرياض": 4,
   "ديربي القصيم": 4,
-  "#يامال_العز": 21,
+  "#يامال_العز": 22,
   "#MBCTopChefVIP": 12,
   "#الوسم28": 10,
   "#ربوعيه_جاهز": 8,
@@ -2512,7 +2517,7 @@
   "يابو النصر": 4,
   "وود وايت": 4,
   "الخزانه الامريكيه": 4,
-  "#الهلال_الدرعيه": 28,
+  "#الهلال_الدرعيه": 26,
   "#تطبيق_نقهويكم": 12,
   "#عتق_رقبه_منيف_الهتاري": 10,
   "غابي": 14,
@@ -2532,19 +2537,19 @@
   "السومة": 4,
   "كاراسكو": 4,
   "فوز الهلال": 4,
-  "#يوم_الجمعه": 12,
+  "#يوم_الجمعه": 14,
   "#الجنيه_العربي_السعودي": 10,
-  "محمد": 8,
-  "#٢٠٣٠_بلا_نقاب65": 6,
+  "#٢٠٣٠_بلا_نقاب65": 7,
   "الذهب البنفسجي": 6,
   "ذوي الاعاقه": 6,
-  "نايف": 6,
-  "الوديعه الثابته": 4,
-  "اليوم المبارك": 4,
+  "الوديعه الثابته": 6,
+  "اليوم المبارك": 6,
+  "ابن عقيل الظاهري": 4,
   "اليوم الفضيل": 4,
   "عربي سعودي": 4,
   "الفردوس الاعلي": 4,
-  "الدوله السعوديه": 4
+  "الدوله السعوديه": 4,
+  "سوريا": 4
  },
  "news": {
   "date": "04 Dec 2026",
@@ -2577,12 +2582,12 @@
     "rank": 3
    },
    {
-    "headline": "UFC Saudi Arabia weigh-in results - Yahoo Sports",
-    "summary": "UFC Saudi Arabia weigh-in results Yahoo Sports",
+    "headline": "Live: UFC Saudi Arabia early weigh-in results | Adesanya vs. Kopylov - Yahoo Sports",
+    "summary": "Live: UFC Saudi Arabia early weigh-in results | Adesanya vs. Kopylov Yahoo Sports",
     "source": "Yahoo Sports",
     "date": "04 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZF83VzdYNGcyaGdLc2hjNkpFeXQxWkRpdWZXUWlUaVNBMlBzX1JOdUVhQ3JpYUo1RHZQN214WHctOWhUckcwRk9xTm83cjUzNlI4eGRlR3FXLWpJeDMwSVNCUkVYOXozUFRpbkw5dklxRFVJUVFjRkNrZzZQSi12dDItdkZNZnR5VWlV?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWVQ5QTB4a1cxWXhBd1IxRkZxcVlCbDUxRTZ1Zk01Z3pPUHV5c1NsOFY0YUx1MXRFeUNWYjNkb1NWREUwaXdLQXgzckdlMGdZZ2ttNHlVQkZYbk5nZkNuMFNmdmZsMzJHN3V0Z2FYcVlUMWxuejNVUkI2VFJzVnRLTUFVUC0tX28?oc=5",
     "rank": 4
    },
    {
@@ -2595,40 +2600,31 @@
     "rank": 5
    },
    {
-    "headline": "UFC Saudi Arabia Personnel Reportedly Woken Up by Nearby Missile Attack in Riyadh - Sports Illustrated",
-    "summary": "UFC Saudi Arabia Personnel Reportedly Woken Up by Nearby Missile Attack in Riyadh Sports Illustrated",
-    "source": "Sports Illustrated",
-    "date": "03 Dec 2026",
-    "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeW9yZFd4V1c2Szd2ZXRpd3ZZcnNFenZIN3JINmhNbEtzM2c5WXR2TVNPc212MVA2eWlvWkF1aUVtX2t3OVZtQ196b0RNa2RYRHNOVG4zVXBiaHVBbWJKY01PYlZpU3loa1l3aWhqb0tIdEdvdjVyLTU1Wnl1clFubU93RFhKYzNqT1dmV3UxOFFwTmNyRUdpNFo5VkN2WFVJ?oc=5",
-    "rank": 6
-   },
-   {
     "headline": "Saudi Arabia and the UAE Are Rich, Powerful and Don’t Get Along - Bloomberg.com",
     "summary": "Saudi Arabia and the UAE Are Rich, Powerful and Don’t Get Along Bloomberg.com",
     "source": "Bloomberg.com",
     "date": "04 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR0Jqelp6SUxGbGZjc09hYjJ4WnV2MXN6NDZrRVhDclR6SFA0WkFuUjUwc2tRelhISnNGOS15dE43QzNjTGdIMXB2WEFQQzNOU3JIa1kxd185Yk1qVnNRbHVUdHdFUjdQOC12UlcxN0V3Xy1WS213UUNDdndnYllHMGNiQ3RZYS1tN1VFdGlHUUE4UVpEX0oxVDR0VGU1dHU1Ykh4bENsbk44RmdFemktVlR6bmwtSEJZVkE?oc=5",
+    "rank": 6
+   },
+   {
+    "headline": "UFC Saudi Arabia Personnel Reportedly Woken Up by Nearby Missile Attack in Riyadh - Sports Illustrated",
+    "summary": "UFC Saudi Arabia Personnel Reportedly Woken Up by Nearby Missile Attack in Riyadh Sports Illustrated",
+    "source": "Sports Illustrated",
+    "date": "03 Dec 2026",
+    "tag": "security",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeW9yZFd4V1c2Szd2ZXRpd3ZZcnNFenZIN3JINmhNbEtzM2c5WXR2TVNPc212MVA2eWlvWkF1aUVtX2t3OVZtQ196b0RNa2RYRHNOVG4zVXBiaHVBbWJKY01PYlZpU3loa1l3aWhqb0tIdEdvdjVyLTU1Wnl1clFubU93RFhKYzNqT1dmV3UxOFFwTmNyRUdpNFo5VkN2WFVJ?oc=5",
     "rank": 7
    },
    {
-    "headline": "UFC Saudi Arabia: Adesanya vs. Kopylov Weigh-In Results - Cageside Press",
-    "summary": "UFC Saudi Arabia: Adesanya vs. Kopylov Weigh-In Results Cageside Press",
-    "source": "Cageside Press",
+    "headline": "Video: Israel Adesanya, Roman Kopylov make weight for UFC Saudi Arabia headliner - MMA Junkie",
+    "summary": "Video: Israel Adesanya, Roman Kopylov make weight for UFC Saudi Arabia headliner MMA Junkie",
+    "source": "MMA Junkie",
     "date": "04 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzRRc2JiYjNvWWRjMVJnSnJCeno4T0ZGeWlYX0NDRmJjTmhoNnd6ZTAwVllqLU4yUUVlOXphQkRKMUpDemdpcFAwblFRZHFPV1RFMzVWN0JfbEgxUExMVXBTNXl1UTlSbFd4YzFpRU9pS2xBcDE1ZkR2QnVVTVkxeFZad0MxZGVIdlBpWV9TNmVDZHRBbnc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN0JBRFphMFV3M0RkZWFvSUg5WFJlWXRjamVyblRyQUtXR2J6dFV0eXVlZVhpODZ4NlRnUldkc19sdWc4VnE1SEhrR3k1WUQxSXRNMTBYTzRXN3dlZmV6UC1wa25VdVRJYmZZcDVwQlVxVDloYUtSbTZJa251MFplVE1aaTlyQ2VQQm05WVZvU1YyTG5OTWJ1cDRqUElVV1FsRVVoMElMMXFPRy1kaFp1Ums4RGt1WTk5bGRyLVdfcFFTMzdCTldjLXFBNHRPanV2RlcyZWFjbGd5Vm1OWjRZVG5ZTzVMQQ?oc=5",
     "rank": 8
-   },
-   {
-    "headline": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say - AP News",
-    "summary": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say AP News",
-    "source": "AP News",
-    "date": "03 Dec 2026",
-    "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbm1GMXA3ZUNwRkVfV3dTQzF5WjNFYzc2aVBUaHZtWG5Pd05iOFhKRHpQZWtpalBuQ1M3NHVEMXpIOE1mTUJhbGZHUlNPZG1PQVZLbnhJelNQNUZ6bmdITEhuS0pxZTlROXhxZDNhaGJCR1NFellZUWxOZFJEdXRIeWxhb3B3TVFlMFBEWHNKcUdKRUpueWlBYlZ3?oc=5",
-    "rank": 9
    },
    {
     "headline": "UFC Saudi Arabia best betting props, parlays and picks - MMA Mania",
@@ -2637,14 +2633,23 @@
     "date": "04 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMXBuVkRZcjdCUXNXeXVrcDhkWnF5SXJWYnpvRG9UdWtrY0Vsd24wMXd0bmRRM3hQem9RdFFJRk94QnhmaUFIMUplc0ZKdEh4eXEzN1dmQTJYUnRKeVd5Q21YMzQ4Z3VQWXk5WWc5b3Y1UEttQmtDNW9xSkU3OVl2UVl5bGMzZTJocFlMRHNCejJQVEdHd1d0MnhRYXRsTklkcnAxV0t0aGMtN2t2cmdEUDIzZEJLcDA?oc=5",
+    "rank": 9
+   },
+   {
+    "headline": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say - AP News",
+    "summary": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say AP News",
+    "source": "AP News",
+    "date": "03 Dec 2026",
+    "tag": "security",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbm1GMXA3ZUNwRkVfV3dTQzF5WjNFYzc2aVBUaHZtWG5Pd05iOFhKRHpQZWtpalBuQ1M3NHVEMXpIOE1mTUJhbGZHUlNPZG1PQVZLbnhJelNQNUZ6bmdITEhuS0pxZTlROXhxZDNhaGJCR1NFellZUWxOZFJEdXRIeWxhb3B3TVFlMFBEWHNKcUdKRUpueWlBYlZ3?oc=5",
     "rank": 10
    },
    {
     "headline": "بيان مصري بعد مقتل ضباط سوريين بالسعودية.. وتقرير يكشف معلومات عنهم - CNN Arabic",
-    "summary": "بيان مصري بعد مقتل ضباط سوريين بالسعودية.. وتقرير يكشف معلومات عنهم CNN Arabic من هو قائد القوى البحرية السورية الذي قُتل في السعودية؟ الجزيرة نت الرئاسة السورية لـ\"العربية\": ننفي ادعاءات الحوثي بشأن حادث التدريب في السعودية العربية دمشق تنعى أربعة ضباط سوريين",
+    "summary": "بيان مصري بعد مقتل ضباط سوريين بالسعودية.. وتقرير يكشف معلومات عنهم CNN Arabic بينهم قائد القوات البحرية.. سوريا تعلن مقتل ضباط خلال تدريب بالسعودية الجزيرة نت الرئاسة السورية لـ\"العربية\": ننفي ادعاءات الحوثي بشأن حادث التدريب في السعودية العربية دمشق تنعى أرب",
     "source": "CNN Arabic",
     "date": "03 Dec 2026",
-    "tag": "security",
+    "tag": "sports",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHZ1aWtncHNLTUh2VjhIZ011anNzMkV2dndydEdvMGlESUlCUjdmSXdzY2FOdUhBUXRBNmxOSW82X3laMWlpM2dRODN1ZHNwY1kydTRVMnRiOHJiTlF0dV92UEJnZGNnRWVmQW1vTjFuaF9mdFBJbTdFR0R6Mm1qN0VSMFVEV1lZeE5xNVVLYXEwNEtJTzVCWkhHRjZ1cW9XbmdnY2JSNA?oc=5",
     "rank": 11
    },
@@ -2667,22 +2672,13 @@
     "rank": 13
    },
    {
-    "headline": "السعودية تشارك في المؤتمر الإسلامي لوزراء السياحة بالدوحة وتُنتخب لعضوية لجنة التنسيق - عكاظ",
-    "summary": "السعودية تشارك في المؤتمر الإسلامي لوزراء السياحة بالدوحة وتُنتخب لعضوية لجنة التنسيق عكاظ",
-    "source": "عكاظ",
-    "date": "03 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jMmQ1RGkzSC02QzEteTdHZ0hDbUREeFA4WHlPRUtoNmV5eHZBRTFXTWZVOTN6RTJJa3NPajVYUkRfTWkyajdWS1FySlpwdlhpTWc?oc=5",
-    "rank": 14
-   },
-   {
     "headline": "اقتصادي / خادم الحرمين الشريفين يعتمد مبادرة سمو ولي العهد بإصدار جنيه عربي سعودي من الذهب البنفسجي كأول إصدار من نوعه في العالم وإصدار تذكاري من الذهب الأصفر وعملة ورقية فئة 300 ريال بمناسبة احتفاء المملكة بمرور 300 عام على تأسيس الدولة السعودية - وكالة الأنباء السعودية",
     "summary": "اقتصادي / خادم الحرمين الشريفين يعتمد مبادرة سمو ولي العهد بإصدار جنيه عربي سعودي من الذهب البنفسجي كأول إصدار من نوعه في العالم وإصدار تذكاري من الذهب الأصفر وعملة ورقية فئة 300 ريال بمناسبة احتفاء المملكة بمرور 300 عام على تأسيس الدولة السعودية وكالة الأنباء",
     "source": "وكالة الأنباء السعودية",
     "date": "03 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE8zNXl2ZGNjQnVIV2d3d2JKeEVZZDFURXREM1ptc045SUVMUVZtbk1sdzFDdDBKaWdGSWhFZ2VHQUk?oc=5",
-    "rank": 15
+    "rank": 14
    },
    {
     "headline": "إفلاس المستثمر الأجنبي في المملكة العربية السعودية: هل تنتهي الحماية النظاميةعند تعثر الاستثمار؟ - صحيفة مال",
@@ -2691,7 +2687,34 @@
     "date": "03 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxNaWMwVFRtcTUyUDlYcUZ0OWRrdkJZQ3MtMG42NHhtWHFGQXo2R3h4ZVpOT1BqQmhxaHRYRDh0cE9UWEd4ZlMzZ1R2bkdmVG5HREhXTldISFVBOFhJODJGZ19DN2pWdTZfNkdMOU1KYzBDTWJ1T3VyVlYweFU1ZFAybUZhT0dqdHJsR0d5TU1WRnZtTExVemFqdW9sakVsWENrRElydUd1eGNvREF6LWlPbG9ZTE44Y1pZd05oVHZVY2UyWEoyMG5nYmNzRUdublZqVEZ4aEtRV0ZZejNlTWVhbTk0NjF4YXREdTBGSFJPbHQtODhNcWFrdWg5N2hNQ0dmcnFGTnpLb3NuMUNwMXFrbDViU2VqYjVqNVlKQUVYeDZHMFlNb2pRWGFBYkZOMVRYTnhKano1NlFlaFNYVi1vN1VlWXJvSnh2c29aTk1SNjR5QTdfQU9zRWdzZVVRdGp1YjJSM1AxbDRDUUM1WGZsT2dGUkF6bVNydklwdDVpMm14Y1l5aG5neUZ3bVNzc1FCSDJLUlgwRjloZmVERndNTVZ6SWNkQnJCa29yREdhNGJDUkJWNTVNY24zUXZwR1BLYklwX2tSUmdtTE9tUEx5X01xQlIwRnEzYjNBTEY4dm1lTzBK?oc=5",
+    "rank": 15
+   },
+   {
+    "headline": "من هو قائد القوى البحرية السورية الذي قُتل في السعودية؟ - الجزيرة نت",
+    "summary": "من هو قائد القوى البحرية السورية الذي قُتل في السعودية؟ الجزيرة نت",
+    "source": "الجزيرة نت",
+    "date": "03 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNb3RPWmEtclpIWWtUcGZKLTJIMHdBVFpnODktQUNBY1R5ZGd5R0tvUTlxTHpHeWVFOTdiUG5FcXhFWDNSZnZzeENrNDNtaUVLZG5BOWNaZWZINkxZX1BmcmtSdkZZNDl3Umd3cllaVkhmblJ3dUliTU9tWDZZeF9UcWRCb3hRbHBwMXBzTmg3TzdtcHh2RjNlRmRwZU5KUUpBNDBMYWlBbUJwTlV0NFdyUjZmWkZVaUFHWS1kRUhQZmNSSWd5c1hndnYxU0toSm9jSFBfR3FZNGdYYWk4aDZXY1hFRlB0Vld3aTBiR1F6dGU4NkV2ak5xVTA2dUY0bXpsbjViclFuNDJBaER6ckdqbEUwYlFLVlNzWjF5SGtVM0pSQTl5RUFTeUVaZ0EzNXd0T1hoeFlMS0FDZTEwZWpUQXRn?oc=5",
     "rank": 16
+   },
+   {
+    "headline": "السعودية تشارك في المؤتمر الإسلامي لوزراء السياحة بالدوحة وتُنتخب لعضوية لجنة التنسيق - عكاظ",
+    "summary": "السعودية تشارك في المؤتمر الإسلامي لوزراء السياحة بالدوحة وتُنتخب لعضوية لجنة التنسيق عكاظ",
+    "source": "عكاظ",
+    "date": "03 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jMmQ1RGkzSC02QzEteTdHZ0hDbUREeFA4WHlPRUtoNmV5eHZBRTFXTWZVOTN6RTJJa3NPajVYUkRfTWkyajdWS1FySlpwdlhpTWc?oc=5",
+    "rank": 17
+   },
+   {
+    "headline": "مقتل أربعة ضباط سوريين في حادث بحري خلال تدريب عسكري في السعودية - France 24",
+    "summary": "مقتل أربعة ضباط سوريين في حادث بحري خلال تدريب عسكري في السعودية France 24",
+    "source": "France 24",
+    "date": "03 Dec 2026",
+    "tag": "security",
+    "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNZFZIeFZWVVpJLVE0LVc0ckkxeVJ1NjV5NjJjTVlnbkN3SUdQT2QwaElTa2JvdzlBeW85M1NUVkFDZ3ZhZFJNVGs3X3F4a2Ytd0RWUmVMeFJQWmhjc2ZZR0RaLW1kTHBDakd3NzdYXy1meHQ3WmF4azZnRWRxcW15THByeFhudkNDT09jLVZJa3l5anRibThjS205ZW1vZlQ2OU5PelpsYkhlZlNqTXBCZzlhNjFyamo4WFpLZFBKLWQ2ZDFvMWY2X3VYRy1wN09ULWoxWjdybFFuTnVfZXVfOU9yTWU5NXctSUpHRmEycktqdG01QUxubHBBd3lFUUhKdHpaYjEwc2xHNzBuM1RNYkROcWlXY3d4el94cFJyUHU0NUJsVF90UVN3VHNEUmxLUXl0MWZmUVc5NkdxNXZ2SEJEMjMwcUxRX21OY1dSdFVQMXNwLUdNRFNmdm5ZLVVrekJtQ2RjUUk1RmxoRWd1X1ZTa2xqcDVJakFkanJ5X3YxdVMtd1cxMXdGd3FWVjhyNXdIdllhN0RibG4ySzZiS2N3YTd6VWRFX2UyWlViQQ?oc=5",
+    "rank": 18
    },
    {
     "headline": "إكسيد ترسّخ مكانتها في سوق السيارات الفاخرة في المملكة العربية السعودية من خلال تقنيات متقدّمة وتصاميم راقية - صحيفة سبق الإلكترونية",
@@ -2700,44 +2723,26 @@
     "date": "03 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5TeEp5NzZMcEZqMGhTSFBpWUtXYlppSEstNGhtd2tweEdJcHZUS1FqOUZtYmU5amlSMzc2M3NJM1g4cVRRZ1ZV?oc=5",
-    "rank": 17
-   },
-   {
-    "headline": "«الدفاع السعودية»: استشهاد وإصابة ضباط سوريين خلال تدريب بحري مشترك - الشرق الأوسط",
-    "summary": "«الدفاع السعودية»: استشهاد وإصابة ضباط سوريين خلال تدريب بحري مشترك الشرق الأوسط",
-    "source": "الشرق الأوسط",
-    "date": "04 Dec 2026",
-    "tag": "sports",
-    "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxPRG5nUEViZ0RUM0g2VmUwbGotZVEwbG5LV2Y0YTl2Q01MMTF6QUY4bDB6STNyQlF4LVQ2eHpRUzRTMmZpUTdOMFM3aUZLS2lOOXJzQW05V1k1Q0dhc3NJTURjcnFqZlJQZkxqVFEzaXNIUUh3Vnl6YjM2QUljMEtrNUtpLTdyTzRKQnA4N0dMenpuSkFacXpLUDBBdWUxamlfU0ZydlYtdFg0WEdXMVVUTHJRdGpRbGpnWkJkd3JEdWo0aDNMWDY5ZkNmdjh6cTFpRFBYQzZVUjN0bDFEQzU3WEdhR25pSURtY1N0X2I3bjBMNEV0R19FandzaVNoSENuZk5wWlFXcEtmWGJqTWJPS0lwYnctZmJMZXRTRi1FQzRvMEJTSHExcHhSNUQ5a0lwR2VOUlZZaVQ0ZXBBOU01SGtKTEFxdXF6Q2czS09XOUYzYjR4YUMwMldsSUlkN1ljRW1jV2p3RktNdGM0UzRjbEJ1X0c0blF6dThLUVBlbTlUOC0wUlZyNlZsZ19RY3B4NElUcC1fNTNra3hSbG9GZHdmcmdHa2w3bXd0ZnR4UlNwVGplMHN4Q2xmUUZqeFpLZG9iNlFvQUh6SC1aNmpiSTIzdlR0NTZLNDZacVJJUmZ4YTNuRHllS3RrY0doTS14dW9QLXFNM080VzU0bnJmWms5aUVBZEY1clV5bjFmby1uMDZkVkRvM1BibDVCTG1POWVPNjRwYVhWMzktTkRaOXBiQVA4cGpNWXU5cjFoeDVwQWNvTjdkQm9CckN4QlJMaXY2VE5YejdmVWJpMG14QzdKbXVlRk9IbzNPZm8tdVBUaWZCT1V4cXkwRnVIdnRGcGVUcU9XQ3QtMzE4ang4Z1ZucklydVlr?oc=5",
-    "rank": 18
-   },
-   {
-    "headline": "مقتل ضباط سوريين في السعودية.. الملك سلمان يبعث برقية إلى أحمد الشرع - CNN Arabic",
-    "summary": "مقتل ضباط سوريين في السعودية.. الملك سلمان يبعث برقية إلى أحمد الشرع CNN Arabic",
-    "source": "CNN Arabic",
-    "date": "04 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcUtGTWdneUs1Ull0a2l4MjNta1hGNW9Ka1c4cDNKQWx5SjV0YU5WUGp3ZVZ2Wnp2Qkw4UnE1OE81S0ZPakV5UFVSSlBZQXFVWElqTkl0U0szajR1SUpPdmR4NC1xTHR0SmRpQmtxYUw1R1l2aXVpSzVOYXVBWmtTM0VkY0hqeTJ6eDVDNjhNSXlQdGs2alhSalc2WXZQR3pTU2QxMXdDUVFqbFRodHNIa0dEdEVWTVE?oc=5",
     "rank": 19
    },
    {
-    "headline": "السعودية ليست وحدها.. إنها قبلة أمة ووجدان شعوب - حذامي محجوب - جريدة الجزيرة",
-    "summary": "السعودية ليست وحدها.. إنها قبلة أمة ووجدان شعوب - حذامي محجوب جريدة الجزيرة",
-    "source": "جريدة الجزيرة",
+    "headline": "عاجل. - مقتل ضباط سوريين كبار في السعودية.. هل كان الحوثيون وراء الحادث؟ - Euronews.com",
+    "summary": "عاجل. - مقتل ضباط سوريين كبار في السعودية.. هل كان الحوثيون وراء الحادث؟ Euronews.com",
+    "source": "Euronews.com",
     "date": "04 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKbzlmN1NaTk5iMFhPVEFwd0xlNlNPNWNqNkN6T0hGaWFkWm1YMUdWWGFJbElCVjd2RDE0RzB5Zkx6cmNnTTRYZG5DYjNZZk5mMkpBR0hPQkxhRktG?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd3p4Z3M3VEJBT1lna05xMHZEcVlOU0FTR29XMHB0RVZYZ0lpYnl5WHp3LTk3dC1HeGtzaVRrTVMyMWIxNGVkNjhMR1RObGFib3VQNVRKUFRGYVp4T1c1d3J1SU1yNkttV21vMjhTYWQtMnkwMmpKWmRuNy1QVjJYMUV3cVB4a3BWazh2Z3lucS0xS1NESUVRUFJuTThiVlFYRWg1UjF5aUJIenc?oc=5",
     "rank": 20
    }
   ],
   "regional": [
    {
-    "headline": "Saudi-led coalition says it downed Houthi drone targeting Saudi Arabia - Middle East Eye",
-    "summary": "Saudi-led coalition says it downed Houthi drone targeting Saudi Arabia Middle East Eye",
-    "source": "Middle East Eye",
+    "headline": "PERSPECTIVE: Oil Prices Unlikely to Fall as Houthi Attacks Threaten Saudi Export Routes, Middle East Expert Warns - EnergyNow.com",
+    "summary": "PERSPECTIVE: Oil Prices Unlikely to Fall as Houthi Attacks Threaten Saudi Export Routes, Middle East Expert Warns EnergyNow.com",
+    "source": "EnergyNow.com",
     "date": "03 Dec 2026",
-    "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQnRnWkJXdmtGSHJZQ2lQcUxXVkM4X1NyY2VNSXpMeDdDYnFjdTFSWlZobjJxUkktdFBKSWRCR0RvV0tLS0RDWnBoYjRRUTE4MWJvbm9JNmwwSzdDR1ZGOXBjRHk3WUhuZklPdF9ZRlJlQ3dsNDNxSC1PT2NfdnpYbW5BTDF6N1I1V2wtQ09BT0RDR2tGeU5oblhMWTFsZ3hXdUpZX19JVmczOUxYbjNRTmx0dllSUzM5VHMtMzBfSVJaYURta2c?oc=5",
+    "tag": "economy",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYno4ZG1kRXdsN1E5STFFZHFnZHZENl9helRxQ2JzT0F1dlQyYks1cTRsM1RwM29PaGF3WlJ6VDd3cm5WcWlmQldKMlpKdlNHR2RLMG9CYXBLdEFQRzA4YmRQUWVUTVluMEhLSVpyU09id3VYeGp3Ni1qMlVGY20zdjZkQnRKN3dzcFRGMkRIRGw4YjI0clUwaFNfMXFRQU9EUk1DSVljZ0VtcFFCYW9mR2ZmQXBkeldBYTU1RUxVREFPRDNLNHlmRFVn?oc=5",
     "rank": 21
    },
    {
@@ -2759,21 +2764,21 @@
     "rank": 23
    },
    {
-    "headline": "European/Middle East Road to Kentucky Derby Expanded - BloodHorse",
-    "summary": "European/Middle East Road to Kentucky Derby Expanded BloodHorse",
-    "source": "BloodHorse",
-    "date": "03 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb2JvUWNZTFlOVlc0UXRLc2pCSXU2MmloRThBVHJBVTVmOGZ1SVd1NDdCSkhkcm9Ud2NmenRhbVkwRHZoWWJGdTNJWDdTVnFOLURUVk9YeWZzLS1EQ0hoOE95TGxXbVhrYmE2Z3VrNG5sd0xFaUhsaTF6XzExNjNteDBlUTBLbUZKZV8xRTVXR1dRSDBaYTdnZ2xuNTdRdTdGWEJ0VklLYTZoempO?oc=5",
-    "rank": 24
-   },
-   {
     "headline": "4 senior Syrian military officials killed in accident during joint exercise with Saudi Arabia - Middle East Monitor",
     "summary": "4 senior Syrian military officials killed in accident during joint exercise with Saudi Arabia Middle East Monitor",
     "source": "Middle East Monitor",
     "date": "03 Dec 2026",
     "tag": "security",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQlM1XzdPT0dRb2ZRUGhiQzczQTJzdFltcjkxbEtiMEFlODZOQ3Y1MTlQeTIwOFpSNXIxa3hFXzdWLVZDN21hcnRRTGJXVklwY1NzMjBOeGZ4c0t3UGVZRmphaV9WLTMyQ0xhNXdlLTRaWjluWTctUkM5Wk9idE03eXJGTzllbXNEWVRybjFqeU5fcE9mOWNTSVNOSjhUbGl3OFBpa3I1aTNmNGZXQVZJRjdzWVZucFV1WUVyNVB4ZmFuVmdjallrcnlGNGEwWmM3UXJz0gHYAUFVX3lxTE92ZlI1Zlo1RGFkM0R5MnlRYlZkUnN2ZDBmaEdBZy1idzBHUEQyaXdBUkMtczBWYm1SaUdXc3ZNUndCMmRZZlJBWGQ2ZkkzdmkzN1NWbWduRWlqdmtUMjMxeW5BQ1hKbW84UHoxUlFtZEtmWEkyTk5McUdUaXUwRWJmOWRuRlMyZ25WdUNQbW0xRWdQZjljLWUyTC1oYUxLMjdnUjZFak8wMkJGbVZaRDFRekhpeFZxLThVTjZQbTlYTGtjaXFIOEJiQnVDVHFrOUdXd3ZRa3R6MA?oc=5",
+    "rank": 24
+   },
+   {
+    "headline": "European/Middle East Road to Kentucky Derby Expanded - BloodHorse",
+    "summary": "European/Middle East Road to Kentucky Derby Expanded BloodHorse",
+    "source": "BloodHorse",
+    "date": "03 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb2JvUWNZTFlOVlc0UXRLc2pCSXU2MmloRThBVHJBVTVmOGZ1SVd1NDdCSkhkcm9Ud2NmenRhbVkwRHZoWWJGdTNJWDdTVnFOLURUVk9YeWZzLS1EQ0hoOE95TGxXbVhrYmE2Z3VrNG5sd0xFaUhsaTF6XzExNjNteDBlUTBLbUZKZV8xRTVXR1dRSDBaYTdnZ2xuNTdRdTdGWEJ0VklLYTZoempO?oc=5",
     "rank": 25
    },
    {
@@ -2786,40 +2791,22 @@
     "rank": 26
    },
    {
-    "headline": "Head of Syrian Navy, 3 Others Die in Incident at Saudi Military Base - WSJ",
-    "summary": "Head of Syrian Navy, 3 Others Die in Incident at Saudi Military Base WSJ",
-    "source": "WSJ",
-    "date": "03 Dec 2026",
-    "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQUtGQUlXM2tnOWFxN1dHTmlGYU9SajNEdUU5ei1MZkJPbzJtcEdyVGoyQ2NOeUZ2LTJydGxKQ1g3UWZiYXJjQkVhOXhndWVHVDFMOUVRYjh1aDRtM01ETFBpdEtvNVRQWERxT1dwcXhOSWJmRVdjaXA0RUFVNm5TV3hkRFdoOUhoWW11RHNjZEVSWnVRVnRzWk05UnNDYjVVRENHTGdn?oc=5",
-    "rank": 27
-   },
-   {
     "headline": "Security Alert: U.S. Mission to Saudi Arabia – December 2, 2026 - U.S. Embassy & Consulates in Saudi Arabia (.gov)",
     "summary": "Security Alert: U.S. Mission to Saudi Arabia – December 2, 2026 U.S. Embassy & Consulates in Saudi Arabia (.gov)",
     "source": "U.S. Embassy & Consulate",
     "date": "02 Dec 2026",
     "tag": "security",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWXJZU3ZIZHJkNC12T0gwLXJFNmxVLUhhMVBKM0tmTjlqQ2NXN2lJSFMtV1c5YjFNQWlYUURpTnBYSXBfbGRnX0tQTjN4by1ackNielI0MFNGQ3JhVVlLQjVFOEU5T1dfNnVYbVducng0UndXZGZIY2FYem5OVE14UzFEcjljMVlpYzFfRg?oc=5",
-    "rank": 28
+    "rank": 27
    },
    {
-    "headline": "Syrian naval chief, others killed in Saudi Arabia: What to know - Al-Monitor",
-    "summary": "Syrian naval chief, others killed in Saudi Arabia: What to know Al-Monitor",
-    "source": "Al-Monitor",
+    "headline": "Head of Syrian Navy, 3 Others Die in Incident at Saudi Military Base - WSJ",
+    "summary": "Head of Syrian Navy, 3 Others Die in Incident at Saudi Military Base WSJ",
+    "source": "WSJ",
     "date": "03 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObG02STZHeFdoMWV6dUhpNXVmTlFrNUp3X3pSazBKU1BnaXp4UURfRERpby1WQ2hrbUVBTE5BdXNOcnBjUzZsNnNpTVZnQTlGMkRoOU5KN2lhd2hBNUlOcVRORWwxbnp6NXFqVmxnS1owZG9pREROSEhTcERZMC1mZG1qcEJfZFk5dDVfN0RyRTNIY19iY2l6VTY2Z01Oak95bVE?oc=5",
-    "rank": 29
-   },
-   {
-    "headline": "الدفاعات السعودية تدمِّر باليستياً و3 مسيّرات حوثية - الشرق الأوسط",
-    "summary": "الدفاعات السعودية تدمِّر باليستياً و3 مسيّرات حوثية الشرق الأوسط",
-    "source": "الشرق الأوسط",
-    "date": "02 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxQWk1IWVpQOUVRa3RTdUM3bXFtdGxqUThhc0VsTy1KOXJGV1pYRTktX0RaTTM2YXlBRGdYa3FsTHVwbnZKRE9LT1ljVmgwdF95azk1clEtNExXdzBmQURucDB2ejFocGVNM3pwNURiLWNlZ1k2M0puTHFweGNLM0JVb0taZzVSQUZhLURPZ3hlZVNWdTlxVndnRFdfODlQeWFiMGhualZsYkVuWGI4T2tWSlA4VEtBQXBhMXRvT3B0dWcyTTdoV0tRTkhpdExoNzJWNFVrUGZNOVRXdjRVd190YkVFVFlMcktKcFp5SF9mRDkxd1U0WXdGT05JOFJUTnM1NmVFbXpxcktyNXo1Q0dEMHRmbElwTm5ydzljWm1pWEs2RFU0ZndfczBfWUhkX3k1RDEzVktES1hiLWtvT1A3d0RVTnE0SXVhQWhYeFZSM3VSdHk3dllfdi0ya0xkVk1QN0Q5SlFrYWV4TnpGSFZaaHJVcmRIX2FmUmN3Wkh5U0hKa0FFcWlHa1JiWlhkSmpZd19WbHpFUE1TRlRkQjFxSVVBZ2lFVzFSWXRjVHIxWWNrS2hxUXo4cUtsTHdnR0gyZWlIR216Sk9BMlV3YjZVckhrVy1oQUFKR3pCZ0hHMERGTGFZUHNvV3BzZ0gxMElHU1BlcHEyeGU0NGRXVXJ4YTdaTXZVeFdLNjI2aTl4MUpNRnNwSFVldkQxOGxpV2YyMG12ZDdnQksyTFk4aE4yWHlLaW9IVmhKa0RvbDRB?oc=5",
-    "rank": 30
+    "tag": "security",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQUtGQUlXM2tnOWFxN1dHTmlGYU9SajNEdUU5ei1MZkJPbzJtcEdyVGoyQ2NOeUZ2LTJydGxKQ1g3UWZiYXJjQkVhOXhndWVHVDFMOUVRYjh1aDRtM01ETFBpdEtvNVRQWERxT1dwcXhOSWJmRVdjaXA0RUFVNm5TV3hkRFdoOUhoWW11RHNjZEVSWnVRVnRzWk05UnNDYjVVRENHTGdn?oc=5",
+    "rank": 28
    },
    {
     "headline": "السعودية ترسم خريطة طريق من 5 نقاط لتوحيد غزة والضفة وإنهاء الصراع - الشرق الأوسط",
@@ -2828,7 +2815,16 @@
     "date": "03 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMilAVBVV95cUxNaEJVVWNkamVtWVdZNUlibllhbTB1TjVKNDR0NTNBck92Rk9rQWg4YlZ2Zkl5X3V4RGwzOExfdEwtYzNnbVc3NXNvSFNzTzA0UHJWRkpFTUZRdmFVY2p2U0VHQTMyV1FFdm5GMFlyQ240ZjVWbUVwNmhhc0h2a3FLR2ppdzltY2VrUVk2el9wekM2RktrRUhmenVFNlVwTUtUZG9EZkVjQ0hYcC14cUo5ZzBQeTJxZzhmb2lnalphTDFoODlFa1BFeVRDNGwtR0ZaakFVdjk1QlA2TFppYURPcDAzcVJxSG1hd0xfNy1ncWRPTkdJWnFUbTVOeFBBaHdNUkZzdzZlM21VRnkwcHM3aEl6WG9OYmdYbkp1UTB2cmJhZEFrXzZQOW5RbkM1N25NSVVmbUxudjBnQ2VhRENtdFlxd0NGVThRMWVydk9KM2IxblF1MXBrMGhub2lDMDVONXVOZ3lwRmVQdTh5dHV2WlVxbUJkQmQzR0x1QUJlRmxvZVNZSU9uczNFb0xSeEttc0JNT0R3ZXNPZ0ZiOHRsczgtVDZBVHJLa0RrYldISE96N2pzdDlSVjFsNGZ0NE5DUEpUQ1F0aHZMSHlRRDh5MktHaVNveEJ6ZkpvWlBvS3NMUURPc0xWOElUOHl0RkpSWGNSNWE1YjB0MmxKdklKdkQweVNiUjNLdHo5R0V2Q01IWEpsZG5haUNQME5pTFNwSjJLb29GdmVGVl91RTRldE5hVzFnbkZXVEZGb0ZpQXVnSk9DLWRuVVFqX1c4NGQ3cVA0dFRwTVdObG9MUndmc283clVoV19pdWhLajl3blFMVmVDUzhWTU5aM0l6WUJZRVFtemZuQm9kblVOVWhEVjB5Nlc?oc=5",
-    "rank": 31
+    "rank": 29
+   },
+   {
+    "headline": "هجوم حوثي على قوات يمنية داخل السعودية يوقع 60 قتيلا وأكثر من 150 جريحا - مونت كارلو الدولية",
+    "summary": "هجوم حوثي على قوات يمنية داخل السعودية يوقع 60 قتيلا وأكثر من 150 جريحا مونت كارلو الدولية",
+    "source": "مونت كارلو الدولية",
+    "date": "01 Dec 2026",
+    "tag": "security",
+    "url": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxQUy1UVFBmUFNxRHo2a3YwZDRGeUY1VjAwRHVGenYwNHRyN3VhYW5uN0dWbVNDamxFRGhhclA4NEFpa3dIZ1NNekpDV1g3UGVQZWRDTGU1eXBUc0xuWFo1eUNGWkdGUE9GOXl2Zzl1WTg5SWpzSkNCeWVRUDVjNExNOTU4YXo5c2pkcEJpODF4OW1ncGt5S3RBUG5nLWlncnp4NHd3WV9ha3FPSk9OMWF6akJWSjNUWUs4bV9XaEtoNjlPSmplcm4wOFJRV1JsVm5lc1FZMkFTOEVDRDQwNUZGdWRkTk1DX1YtMGNjaEllYWhNUUd2dEVUTFAzRXV3TG1hUmZJT2tGenY0RVNZVkdKY2pEVE5lNFlmTDFiRmVWZzdTbldxdVFTU1JMaWJiUE4weTg3ckM2M3Vtd28xb2lCdTFhcy1oZ2szN0Qxa1FvdnYyZXJwbjdlMzNnWnRTNk1NT19rbmlKU0Zzb3VhVmM5bTAxMl9ZRV9qVDBBUnZpXzdfX3dtREdBVlI0QzJQNEo0a1FabzNfcDJ3Tm4wcnZTTTFuTUZ3djdiWkhxYVpDWUdKZ3dFaXM1Q2lVTzZvTFBhWjVIcTZoYmxjVm8xeFpjNkFFaHRZMWYwU3dTTTE3blYtQkdWR3lwbE5hRUdGSmRKalkzT1hGQ3JVekU5OS14TmZ6aEJBVjZYLWZlblZfbUZqaGtSemYxbEsxcHJSQVdwMjN2WTQtbF8yMW5VNlFnT3hUdnNtc0t0MWQ0ZE9PanVlUnRac3pDb29FLTdPZnFuYTV1emJrdmsta00wVGxYZEVCSEZpMDl5?oc=5",
+    "rank": 30
    },
    {
     "headline": "أيتهما أكثر قوة... السعودية أم إيران؟ - الشرق الأوسط",
@@ -2837,7 +2833,7 @@
     "date": "03 Dec 2026",
     "tag": "security",
     "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOcG9qbXNCLUltRDdVRGhMN1g1dlg5dVoyVjNGaWJUNW0wVXp5V3FCS2ozaXFPMkpZUDkwRnMzTUJGaVZKY2FjblV1ZzZOOUpZajVjb3VwVC16MjBLN3pqVERWWUVxY0s4eS1zMGExbmpRMWl0OEhnc0FfOVNDUkZSV0pGNy1YOXljXzhxS2ZmdFk1aTM4X3NhQ0k0TU5idlpWZDBVR1lpY3pFVXFzOUx2alRyRkhocmZRbjgzWG8tcVJtajFhd2RQWUNPY2NuelJVRVAteElQektzUERPVUljRG1fQlBCc0pkWVJKSy1rUDdKeFBRYmhwbkFtaTU2dlNzaVVDVnlNcjZRdHI3eDFuRVpOT0dkZ3lhWEZldFJuWVFlMXM4Q09Za2MzQWtnYzRHcnlTcUZUWndYejY2WW43aFJfNm8yWlBlSnBnQlZ2THdYU1I1SU1YYg?oc=5",
-    "rank": 32
+    "rank": 31
    },
    {
     "headline": "مسؤول سعودي: لن نتوانى عن التعامل مع أي عدوان - الشرق الأوسط",
@@ -2846,7 +2842,7 @@
     "date": "02 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNaTF2LUNlZmxxaEl0RnJNMmcxRWV2dUFHUTh5VTRUa1U5dElNN2ZLYnZ4UllwQjFYcnRrQ2kybWFDSGVFWmkwVU4xU2M4X2JHblhnWDdHU1dOUTIybC0wY0lUdjEwNHZYN3p4bmlmU0hCWUVtczNfSnNYbVdIaHQwSHgzUnpHSEZNZWNfbmpGSzJYZlZiYjhTMWtfOS0wQ3JnbW1vNnpOa3dtV0FVQVk5RUphdmxpcmw3bWM1YXVBa2ViaGVRLWJCbmFoT3pmeHlTcmk3RGEtUnBXS09NNllZeEZra2E3ckFhS0EydjB6Yl9NS09xMjRnTUpsNDRMdHI0eF9rVHlCcmRNeE1FNDNFaVI2ODdia2ktZ1JreU5VZk9Va3lXWHZJOFZTWU01X3NXWjBEZXQ2a0hWSzFFb0RtZ0s1TklUVXNncW42dlR2RkROekZHUEZDUlNOUUlqbVhrSkJZSV9XTnFyZXdHSnh3VERHOUpnWFQ0WE1sVjhhaXkzdkYtSTBsYkR3cEt4ZXpZRklDVTU5SGFza2EteTN0WkVHbXQ1QXM1Q1F1RGEwVHJmUWtOMEhuLWw0Y0FqWHZreFhzZkNtSGtKMmJ0aFgzZDlqUTRKR0I2UjZoNk9XMUUwd3pPMWNOWmdvMVlCZU0xNno4WWpHeWstUWNNRjBj?oc=5",
-    "rank": 33
+    "rank": 32
    },
    {
     "headline": "السعودية بين أفضل 10 وجهات عالمية للاستثمار التعديني في 2025 - الشرق الأوسط",
@@ -2855,6 +2851,15 @@
     "date": "03 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxQQjVMUzJPdXpVZmtKdVV5RjBuMEVnNGdndThZaVJEVmFSdXJ0dmxkTVFPMjV5bDNFWUZEV1FGdldOYW92cjR1eE1GSTVDdWVIcEwxTzNvdWRuaGFDMW9aM3JSWHk0SmlPM01qUFNCeUU3WUdFMGZrY2VXSUcyM1VLcFJ6WVZXLURKUzIwTHpGZmFqcTZ2ZzdURWdyRm5vNlVxbGRoaGJMdW5hSE5GMlJnbDJlTEtiZ3RJZE1yb21nbTQ0S1pBcFBDTG5oak5hdWZOSERUbG9nenFWcDNSNzNrbUxrNEpNQmtpbzlEQ0JpTVh1NlVxb0JzZUpCOEdBQW5Udk9wN1R1dTZFSGYyMy05MExLREFvOGhpUWlvUUZpemY2U0RlZUx6ODNKLTg4NGVwUjJHa0RUQ3hHamRSLVVkS2tmanU3Rm43aS1DTXBMU0h0eDczTWs2TkhNYWFRX0RsS05pSFA4R1B3S0RyQi1oWGtMZFVqbHhxT3FFU1Niczk4WjlSOXZnUExzb2ItanBwQXY5V1dLWjlhRFpBMlVkekx4TTk5Y2Iwa0JzOWt1ZWxmQzJpbU04RGJHX0JTbGEzckNaU2JMREs3MjVBRDA5VnhVcnZUNF9BYzFvQnpIV1ZKRkpMUFRpQXVzRTVPTVJxZDA0UHFsOGpfWXFhQ2c?oc=5",
+    "rank": 33
+   },
+   {
+    "headline": "إيرادات القطاع غير الربحي في السعودية ترتفع إلى 21.9 مليار دولار خلال 2025 - الشرق الأوسط",
+    "summary": "إيرادات القطاع غير الربحي في السعودية ترتفع إلى 21.9 مليار دولار خلال 2025 الشرق الأوسط",
+    "source": "الشرق الأوسط",
+    "date": "03 Dec 2026",
+    "tag": "economy",
+    "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxPWmRnSW5SbG0tVmxsNTl1dlZKMXdFbktSbGFhUXhEZ3I2TnNacVlNZDk0TEFudURDVHdRWTQ3Q2lDNVNpNkNCZEQ2RWo3enV0SXhHOXdHZ3lFX2kyT0hWWHowb2hDT013RlFlcmdLY1hEbVFIQUNTTHZPZXoxcHBLVng2WFZpODh5elhVenZLVEtkcGZERzIxZ2hyWXdGaXZzbUpiM2ZJdF9PLVZ0SzdOTVNDcXJtbDBzUHdHMG55NVFBNXpJeTFDT1d6SGx6a2MwcUNPTW5aVHVSU0FDa0Z5RTRHN2dTRktIMDNOZFN0YV9VTGdycGNLOUg2S2Y3SUZSdjc2QVdabFRORmQtbmRTaV9jQzdydW51c3lLY2MxRHdyVjZBdEIwUlo0MTFsYV9JbFlpZXJsQ3pXUTVLX3hkTmhuNWViekk3Y25XaHlhcHFfQllEM3ZmRHVTWG04dmRhS1U0UzBQQXRKMzIyaVRDejh1OE8ya1B0Vk1ENUtzVEVpdXBmMDkwbjFqSHp3SkFzT1JKdG9uM0NsMmwxWkdldEprY09PdW13dWt6NHB5R2Y5SjhoY1RPRmtoME0yYzRYM010R0xfV3M4SEdaaGMtdkZGM0RyanhSU01TdmxRNGJwNFNyUGxKZTlUMmgzb1pySlpTRmlvNnd4dzIydmlYMWJGUXJGSzMxVmhUZ2poZi1VVUNVaGJHblhXQl9admtlVy1xaEtGV1RDZWtvUzhOdEh3VnZDN2VicHBmODVLdjFINndBWGg4UXJiUQ?oc=5",
     "rank": 34
    },
    {
@@ -2867,22 +2872,13 @@
     "rank": 35
    },
    {
-    "headline": "إيرادات القطاع غير الربحي في السعودية ترتفع إلى 21.9 مليار دولار خلال 2025 - الشرق الأوسط",
-    "summary": "إيرادات القطاع غير الربحي في السعودية ترتفع إلى 21.9 مليار دولار خلال 2025 الشرق الأوسط",
-    "source": "الشرق الأوسط",
-    "date": "03 Dec 2026",
-    "tag": "economy",
-    "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxPWmRnSW5SbG0tVmxsNTl1dlZKMXdFbktSbGFhUXhEZ3I2TnNacVlNZDk0TEFudURDVHdRWTQ3Q2lDNVNpNkNCZEQ2RWo3enV0SXhHOXdHZ3lFX2kyT0hWWHowb2hDT013RlFlcmdLY1hEbVFIQUNTTHZPZXoxcHBLVng2WFZpODh5elhVenZLVEtkcGZERzIxZ2hyWXdGaXZzbUpiM2ZJdF9PLVZ0SzdOTVNDcXJtbDBzUHdHMG55NVFBNXpJeTFDT1d6SGx6a2MwcUNPTW5aVHVSU0FDa0Z5RTRHN2dTRktIMDNOZFN0YV9VTGdycGNLOUg2S2Y3SUZSdjc2QVdabFRORmQtbmRTaV9jQzdydW51c3lLY2MxRHdyVjZBdEIwUlo0MTFsYV9JbFlpZXJsQ3pXUTVLX3hkTmhuNWViekk3Y25XaHlhcHFfQllEM3ZmRHVTWG04dmRhS1U0UzBQQXRKMzIyaVRDejh1OE8ya1B0Vk1ENUtzVEVpdXBmMDkwbjFqSHp3SkFzT1JKdG9uM0NsMmwxWkdldEprY09PdW13dWt6NHB5R2Y5SjhoY1RPRmtoME0yYzRYM010R0xfV3M4SEdaaGMtdkZGM0RyanhSU01TdmxRNGJwNFNyUGxKZTlUMmgzb1pySlpTRmlvNnd4dzIydmlYMWJGUXJGSzMxVmhUZ2poZi1VVUNVaGJHblhXQl9admtlVy1xaEtGV1RDZWtvUzhOdEh3VnZDN2VicHBmODVLdjFINndBWGg4UXJiUQ?oc=5",
-    "rank": 36
-   },
-   {
     "headline": "السوق السعودية ترتفع 2.1 % منذ بداية الأسبوع وتغلق عند 10223 نقطة - الشرق الأوسط",
     "summary": "السوق السعودية ترتفع 2.1 % منذ بداية الأسبوع وتغلق عند 10223 نقطة الشرق الأوسط",
     "source": "الشرق الأوسط",
     "date": "03 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxOaFF2dzF1N2RUZVIyejZuRXBlTVBzYlhweTRIRmJzNnIwN1k2d0tZWWNxVXRxTkh0R1pqVE9VYlI5dU16NjhaNk5DUHpiekRzTHNJdng4R2JmZlYwNlh1NVIyZmJ0Sk1jLWtHc0dncjk4OHJqYmdpcUFlUGlPVWJRek4xRGZsWDRqVDZ6YS1pc21DZjlyaTk2ckd1eC1ZbjY5d2ZIcmxPempjUTZWV2RDNjQ5SUJNUUUxeGRKNHIzZDZpQ1d2a1o0TnBVY0VOV1hTYkt1N1NPVmJIUkJ6U3FZdlBlSjJvenlhRm9BdGxtSHhxX0VuMjEzejJpYnFtSjYxNWVXY3JJOUFwUEZoSXA4UExReHBPMGNqaTVESUx4dWluZ3hMM3dReUJxUmMxcG4zQ0w1dkJodWx5R3B6VHM4R1poeEZVNjQ4OHBUd1JtRDFGUlFyMDZwWmNQLWNaWjVpT21SUTNSSjk4RGRRVDlzMV9IaThNN1pyUFcxZEZFVWFXYkowVXN3S2xGYWJERnZUWGtXNWNmUkRPeC1NMEgtZkQzV25IZ2NCS2NSVmpWR1hlOXhxNVNWNUY1MGI5X3dCQXRHRnd0dHBMT2JoT0V4LTh4eFNhRUtnTjBVYnVVcjQ5TVRlZkx5bXFjUHBqR0dJdklUX3FIaktoU1VKNFFsUQ?oc=5",
-    "rank": 37
+    "rank": 36
    },
    {
     "headline": "السعودية تُصدر جنيهاً من «الذهب البنفسجي» هو الأول من نوعه عالمياً - الشرق الأوسط",
@@ -2891,16 +2887,16 @@
     "date": "04 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMikgVBVV95cUxNRDZGZktYT0JzVlNkMENpVjFtamdoSEJzT3JnNFg0b3VuV3I0ODVuVGUxS0wyU1RnS2dZMHBFVVMyb2RWeVVSY3R5c2tpaElGNVhPWVY2WkpXWnJpOXVPeGg1MXQ0WnYwTlJDWXZjWEZsYXRjcUQ0NU1Fc0ZmZDJkSVY5TG9BWTh3T21KWXJJbERwNzV5YUJzVmNUWEZWWEhvX21oNV94ai1HaDlPOXQtWm5Vb2VtTS1GOHVsNjNaQWZwMUVfQWVuWnlobk1PZlRRRU1FdTVjQ2VaemExejdHVGpQR0dyVFB6NjItTzU3MU9CYlR6SlpYM3cwVGRaOThLSGozbGxUMFI1WDB2Y2p1c01fWVUxUnprX0RwMDNKVUlzVlN6VG02Z2FTVFlUOXBJQnZUdnVnR2c5YlphYXZUVFBtX1B2RDg4bTRwT1laSkUtMWNIeE5MR0hQSEVsVTdLSmVVYjB5WEJoMl9aRDVzdVBXR01wRVBmRmJCSFZlWXdob2NrOHdOdVlvekJETWREdy1NeDBLQmtIQXVLVU4wbENweGNHMmpTX2pxbWFHRm9JbWdsTVhKUnl0RFRKc2N2MmtSNlJfdkhWTGVrUEIxU0lMaFB1ck9GRGJ4Nk11enFvQ3E3SThoRWoyTF9Gc3pfQjktVGhGdmxZT19oUXIxbWRCLU5lb2RibUZYanZPN1VKOVpXWmhvY2ZpX2F6Q0R1UlJNbkdSLXBUVkRDNk5BbmpnU1YzNC1VTEctTk5PMVNWb3NIWjhMSEtST3FEcC13aHhWZ1VVLUJYZ0NCeHppMmdqNGZkTHI0WUxUM2c1QjJzdlBPMmcxTy1pRTJVOW9qY0dST01PQmdDYjlpMzZGRU1R?oc=5",
-    "rank": 38
+    "rank": 37
    },
    {
-    "headline": "مات كروكر يجتمع بالحنفوش لتحديد مستقبله مع منتخب السعودية للناشئين - الشرق الأوسط",
-    "summary": "مات كروكر يجتمع بالحنفوش لتحديد مستقبله مع منتخب السعودية للناشئين الشرق الأوسط",
+    "headline": "مصادر لـ«الشرق الأوسط»: أندية سعودية تتكتل ضد تعديلات «مشاركة الأجانب» - الشرق الأوسط",
+    "summary": "مصادر لـ«الشرق الأوسط»: أندية سعودية تتكتل ضد تعديلات «مشاركة الأجانب» الشرق الأوسط",
     "source": "الشرق الأوسط",
-    "date": "03 Dec 2026",
+    "date": "02 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxOLVVnbU5aTjNmQ0ttWGp0VWw1M193Q040ZXJKTWJEbVdCZHRQbGFYcHY4ZGVEbUNxeGRXUmdCUnRrRVQ3MzMzNktCSXZiVlhwbzdQSmVwdXYwTDRQaVJmTDdLRVBiQmtIaXV4LTJGQ2x5Z0xSSG02eDdHMGo1X0dxN3JCa0p0a3pKUmJ1VmhNRDl2UkFfdjNoWnlKVzdva21oUkZBTHNWOHp5VlVKNU50WURPSEFrNWU2R2RJN01qbHBmazB4eUlnVHhwazlnNVlRQ3RLSmtfN196Qml0UXRObUVxOXZJdEdycG5hOG9jY3VQb2w5dHg2dVktOU9UTnQ2dE5PanB3dTlQOW0xT0V6My1BQVlOYmZPVVFhZVp6MUY3NE45Zmt6X05RZFBvbkptdU5tXzd4akI0TFZJUVNZSEdYODRxMDdqZ2k1dURKY1RyTm9VVUItUlQwR2VjQ3FQNFZtVUxZanhYN1ROYmFpc01vMjMyQ3dFR3piaXh5R204a2RpN3BFSF9UaUVkYXY5YURuVmpobFV1a3RoUzRlMTFoMVc1Q3RYVWh3Z21paVZzSm5WZzU5Sm9QWUZOM2lMSjhIWkRfT09vQ1NzRXhVRkkzb3FWVG5yTWFiaXlZSUtfd1NONGhKRHl4UTk2OXI3OG5BcjdtZGQxRE8taGh3eDhlUkdxZ0d3M3lKV1NHbGJxVjNUNU9KdDRvYnQxNE1jWHNGX1lZMnRaTWNBaTN5el9MbW9Lcm9wMmdRWlBSX3lnem93YktnYU1sQlZrOWRfcnN1VHVRQVRZZmt6SHBDMDJUUkItYS1hbmZwRVp2Ym04T1NjWFZjcl9RckIxZEJnVXNpNnJfWmN0NmF4QWFMa0syMHlaNGpfLXg3d2pIbGVYWFFFeXd0Nw?oc=5",
-    "rank": 39
+    "url": "https://news.google.com/rss/articles/CBMioAVBVV95cUxQdWJsWUhxaDNudDdrVGMzaUxMZmhCN01Pck8zQjAyME16WGcteG9UUTRSWjhMZWhxLVFlUzVLempBWENUcHQzSklvc0l5Z2ZjUXZWTVQxZzRIRGtSbkFZQmNORHcydHJYbTZzM1JlcnpqaUNYT1c1cHpXeWhvN2hiZm9aV3ljRXh5NXk2QkhCdDdUVVVCdmZVTzh0TkQ5cTdkVHVzc3ZVdXRwN1B2QlEyVEpVTWJrZ2ttTlE5cWw4bVBEQk1kM0N5MUI0MTkzU2RwNkozallzS1ZtMThFQ3ZhN1NaUXFfeDkxZ3NydXNYZVZUaVFuUmhiazA0cHo5VjdvaWpONU5lQUozMnJ4SlhUUkM5REcyd2ZVellxZW5jRVdzZjdTNkdpV3ZrbURfZDBvc0hGdjJ1eU41R2p3ZmpKV0dUY1RVOTlOREQ2MVE2WWp0VHFmemRqMElzYUdQdHVWckxBSGZvcVdUdFRWMmJTbXJ1OFNCNzgtWmRGLUpOOHRrcGZ2NUhodkZ6NXo4d3B6b0VBdjVraVBna3hQQmJuTEk0TzhtNHNrT0d1aGxlS2d2dnBVcUpidmdYMHM5djVSd1cwWS1KZmszd3dudmtuUjdpaXFXSUREMzFXUnoxMXRydmFaUXE5RkEwZ0dFTlZUVjRTZ24wTXh6ZHBGX3ZTUEFDZEpMMUo5eEVlVkhOejl6dTRvU0lYeFg5Um1EMzdNdVA2cllRTl8xRUVEMUUzaWVwSjlJeTRsbi1Gd2REcndJN3JkRUk1SkZUeE10UWM2NUh2NmpYVGdCV3NaWkk0c2JreTVGTEd4aVNaMEwySENvYTZSSjRIRURCbEJQUVdkRG5naklIS1YyanpEY3BfQWo3Yy1YbGRzam02Qml2V3U?oc=5",
+    "rank": 38
    }
   ]
  },
@@ -3233,6 +3229,21 @@
     "rank": 18
    },
    {
+    "text": "واتساب",
+    "count": 2000,
+    "started": "2026-12-04T08:00:00+03:00",
+    "lang": "ar",
+    "cat": "General",
+    "news": {
+     "title": "حظر مفاجئ من واتساب.. هذه الهواتف مطالبة بالتحديث فوراً",
+     "url": "https://www.albayan.ae/technology/tech-radar/1569267",
+     "source": "البيان"
+    },
+    "source": "google",
+    "peak": 2000,
+    "rank": 19
+   },
+   {
     "text": "الوحدة ضد الوصل",
     "count": 1000,
     "started": "2026-12-03T15:40:00+03:00",
@@ -3245,7 +3256,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 19
+    "rank": 20
    },
    {
     "text": "al-taawoun vs abha",
@@ -3260,7 +3271,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 20
+    "rank": 21
    },
    {
     "text": "جنيه",
@@ -3275,7 +3286,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 21
+    "rank": 22
    },
    {
     "text": "fifa u-17 world cup",
@@ -3290,7 +3301,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 22
+    "rank": 23
    },
    {
     "text": "al shabab fc vs al-ettifaq standings",
@@ -3305,7 +3316,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 23
+    "rank": 24
    },
    {
     "text": "atlético paso vs sevilla",
@@ -3320,7 +3331,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 24
+    "rank": 25
    },
    {
     "text": "atlético paso ضد إشبيلية",
@@ -3335,7 +3346,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 25
+    "rank": 26
    },
    {
     "text": "wrapped twin finder",
@@ -3350,7 +3361,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 26
+    "rank": 27
    },
    {
     "text": "تهريب",
@@ -3365,7 +3376,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 27
+    "rank": 28
    },
    {
     "text": "يوفنتوس ضد ساسولو",
@@ -3380,36 +3391,21 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 28
-   },
-   {
-    "text": "واتساب",
-    "count": 1000,
-    "started": "2026-12-04T08:00:00+03:00",
-    "lang": "ar",
-    "cat": "General",
-    "news": {
-     "title": "حظر مفاجئ من واتساب.. هذه الهواتف مطالبة بالتحديث فوراً",
-     "url": "https://www.albayan.ae/technology/tech-radar/1569267",
-     "source": "البيان"
-    },
-    "source": "google",
-    "peak": 1000,
     "rank": 29
    },
    {
-    "text": "المنصة الوطنية للإنذار المبكر",
-    "count": 500,
-    "started": "2026-12-03T10:50:00+03:00",
-    "lang": "ar",
-    "cat": "Culture / Society",
+    "text": "namibia vs uganda",
+    "count": 1000,
+    "started": "2026-12-04T06:40:00+03:00",
+    "lang": "en",
+    "cat": "Football",
     "news": {
-     "title": "المنصة الوطنية للإنذار المبكر تُطلق تنبيهاً طارئاً في منطقة نجران",
-     "url": "https://sabq.org/article/xhj1nh9",
-     "source": "صحيفة سبق الإلكترونية"
+     "title": "Namibia confirm squad for CWC27 Qualifier Playoff in Nepal",
+     "url": "https://www.icc-cricket.com/news/namibia-confirm-squad-for-cwc27-qualifier-playoff-in-nepal",
+     "source": "ICC"
     },
     "source": "google",
-    "peak": 500,
+    "peak": 1000,
     "rank": 30
    },
    {
@@ -3787,54 +3783,6 @@
    "last_seen": "2026-12-03T19:00:30.896880+03:00",
    "peak": 100
   },
-  "المنصة الوطنية للإنذار المبكر": {
-   "first_seen": "2026-12-03T11:00:27.510296+03:00",
-   "text": "المنصة الوطنية للإنذار المبكر",
-   "count": 500,
-   "started": "2026-12-03T10:50:00+03:00",
-   "lang": "ar",
-   "cat": "Culture / Society",
-   "news": {
-    "title": "المنصة الوطنية للإنذار المبكر تُطلق تنبيهاً طارئاً في منطقة نجران",
-    "url": "https://sabq.org/article/xhj1nh9",
-    "source": "صحيفة سبق الإلكترونية"
-   },
-   "source": "google",
-   "last_seen": "2026-12-03T14:00:34.323037+03:00",
-   "peak": 500
-  },
-  "air india express": {
-   "first_seen": "2026-12-03T11:00:27.510296+03:00",
-   "text": "air india express",
-   "count": 200,
-   "started": "2026-12-03T10:30:00+03:00",
-   "lang": "en",
-   "cat": "General",
-   "news": {
-    "title": "Security Alert: U.S. Mission to Saudi Arabia – December 2, 2026",
-    "url": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-2-2026/",
-    "source": "U.S. Embassy & Consulates in Saudi Arabia (.gov)"
-   },
-   "source": "google",
-   "last_seen": "2026-12-03T13:00:30.472894+03:00",
-   "peak": 200
-  },
-  "وزارة الموارد البشرية": {
-   "first_seen": "2026-12-03T11:00:27.510296+03:00",
-   "text": "وزارة الموارد البشرية",
-   "count": 100,
-   "started": "2026-12-03T10:30:00+03:00",
-   "lang": "ar",
-   "cat": "General",
-   "news": {
-    "title": "«الموارد البشرية» تضبط شبكة من 5 وافدين يديرون تأجير العمالة المنزلية بطرق غير نظامية",
-    "url": "https://sabq.org/article/s1UBSl-",
-    "source": "صحيفة سبق الإلكترونية"
-   },
-   "source": "google",
-   "last_seen": "2026-12-03T13:00:30.472894+03:00",
-   "peak": 100
-  },
   "مجلس الشيوخ الأمريكي": {
    "first_seen": "2026-12-03T12:00:33.892300+03:00",
    "text": "مجلس الشيوخ الأمريكي",
@@ -3851,38 +3799,6 @@
    "last_seen": "2026-12-03T14:00:34.323037+03:00",
    "peak": 500
   },
-  "منصة نسك": {
-   "first_seen": "2026-12-03T12:00:33.892300+03:00",
-   "text": "منصة نسك",
-   "count": 200,
-   "started": "2026-12-03T10:40:00+03:00",
-   "lang": "ar",
-   "cat": "Culture / Society",
-   "news": {
-    "title": "عام / وزارة الحج والعمرة تعلن فتح التسجيل ضمن برنامج الحج المباشر لموسم 1448هـ عبر منصة \"نسك حج\"",
-    "url": "https://spa.gov.sa/ar/N2740838?type=news&uuid=N2740838",
-    "source": "وكالة الأنباء السعودية"
-   },
-   "source": "google",
-   "last_seen": "2026-12-03T14:00:34.323037+03:00",
-   "peak": 200
-  },
-  "ന്യൂസ്": {
-   "first_seen": "2026-12-03T12:00:33.892300+03:00",
-   "text": "ന്യൂസ്",
-   "count": 100,
-   "started": "2026-12-03T10:30:00+03:00",
-   "lang": "other",
-   "cat": "General",
-   "news": {
-    "title": "കാലടി സർവകലാശാല: വിദ്യാർഥികളുടെ സസ്പെൻഷൻ തുടരും; സിംഗിൾ ബെഞ്ച് ഉത്തരവ് ഡിവിഷൻ ബെഞ്ച് റദ്ദാക്കി",
-    "url": "https://www.manoramaonline.com/news/latest-news/2026/12/03/kalady-university-students-suspension-upheld.html",
-    "source": "Manorama Online"
-   },
-   "source": "google",
-   "last_seen": "2026-12-03T13:00:30.472894+03:00",
-   "peak": 100
-  },
   "السعودية": {
    "first_seen": "2026-12-03T13:00:30.472894+03:00",
    "text": "السعودية",
@@ -3898,22 +3814,6 @@
    "source": "google",
    "last_seen": "2026-12-03T13:00:30.472894+03:00",
    "peak": 2000
-  },
-  "محمد إمام": {
-   "first_seen": "2026-12-03T13:00:30.472894+03:00",
-   "text": "محمد إمام",
-   "count": 100,
-   "started": "2026-12-03T11:00:00+03:00",
-   "lang": "ar",
-   "cat": "Culture / Society",
-   "news": {
-    "title": "محمد إمام يبحث عن لقب فني على خطى والده",
-    "url": "https://www.okaz.com.sa/culture/art/2278590",
-    "source": "عكاظ"
-   },
-   "source": "google",
-   "last_seen": "2026-12-03T14:00:34.323037+03:00",
-   "peak": 100
   },
   "punjab vs mumbai": {
    "first_seen": "2026-12-03T14:00:34.323037+03:00",
@@ -5150,7 +5050,7 @@
   "സ്വര്ണം": {
    "first_seen": "2026-12-04T08:00:29.163909+03:00",
    "text": "സ്വര്ണം",
-   "count": 200,
+   "count": 500,
    "started": "2026-12-04T07:30:00+03:00",
    "lang": "other",
    "cat": "General",
@@ -5160,8 +5060,8 @@
     "source": "Manorama Online"
    },
    "source": "google",
-   "last_seen": "2026-12-04T10:00:22.316949+03:00",
-   "peak": 200
+   "last_seen": "2026-12-04T11:00:34.770709+03:00",
+   "peak": 500
   },
   "حمزة عبد الكريم": {
    "first_seen": "2026-12-04T08:00:29.163909+03:00",
@@ -5182,7 +5082,7 @@
   "واتساب": {
    "first_seen": "2026-12-04T09:00:24.609236+03:00",
    "text": "واتساب",
-   "count": 1000,
+   "count": 2000,
    "started": "2026-12-04T08:00:00+03:00",
    "lang": "ar",
    "cat": "General",
@@ -5192,8 +5092,8 @@
     "source": "البيان"
    },
    "source": "google",
-   "last_seen": "2026-12-04T10:00:22.316949+03:00",
-   "peak": 1000
+   "last_seen": "2026-12-04T11:00:34.770709+03:00",
+   "peak": 2000
   },
   "قوات بحرية": {
    "first_seen": "2026-12-04T09:00:24.609236+03:00",
@@ -5235,12 +5135,12 @@
    "lang": "ar",
    "cat": "General",
    "news": {
-    "title": "السودان يعلق على إعلان الإمارات الانسحاب من الرباعية الدولية بأثر فوري",
-    "url": "https://arabic.cnn.com/middle-east/article/2026/12/03/sudan-reaction-emirates-withdrawal-quartet",
-    "source": "CNN Arabic"
+    "title": "13 مليون بين النزوح والانتظار.. هل نسي العالم السودان| السودان الآن +",
+    "url": "https://www.dw.com/ar/13-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%86%D8%B2%D9%88%D8%AD-%D9%88%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D9%87%D9%84-%D9%86%D8%B3%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D8%A2%D9%86/video-80124088",
+    "source": "DW.com"
    },
    "source": "google",
-   "last_seen": "2026-12-04T10:00:22.316949+03:00",
+   "last_seen": "2026-12-04T11:00:34.770709+03:00",
    "peak": 200
   },
   "نوم": {
@@ -5256,7 +5156,7 @@
     "source": "العربية"
    },
    "source": "google",
-   "last_seen": "2026-12-04T10:00:22.316949+03:00",
+   "last_seen": "2026-12-04T11:00:34.770709+03:00",
    "peak": 100
   },
   "مسلسل": {
@@ -5274,7 +5174,87 @@
    "source": "google",
    "last_seen": "2026-12-04T10:00:22.316949+03:00",
    "peak": 200
+  },
+  "ناسا": {
+   "first_seen": "2026-12-04T11:00:34.770709+03:00",
+   "text": "ناسا",
+   "count": 100,
+   "started": "2026-12-04T10:20:00+03:00",
+   "lang": "ar",
+   "cat": "General",
+   "news": {
+    "title": "موظف بناسا يقر: سرقت عجلة مركبة قمرية وبعتها على فيسبوك",
+    "url": "https://www.alarabiya.net/last-page/2026/12/04/%D9%85%D9%88%D8%B8%D9%81-%D8%A8%D9%86%D8%A7%D8%B3%D8%A7-%D9%8A%D9%82%D8%B1-%D8%B3%D8%B1%D9%82%D8%AA-%D8%B9%D8%AC%D9%84%D8%A9-%D9%85%D8%B1%D9%83%D8%A8%D8%A9-%D9%82%D9%85%D8%B1%D9%8A%D8%A9-%D9%88%D8%A8%D8%B9%D8%AA%D9%87%D8%A7-%D8%B9%D9%84%D9%89-%D9%81%D9%8A%D8%B3%D8%A8%D9%88%D9%83",
+    "source": "العربية"
+   },
+   "source": "google",
+   "last_seen": "2026-12-04T11:00:34.770709+03:00",
+   "peak": 100
+  },
+  "big ticket": {
+   "first_seen": "2026-12-04T11:00:34.770709+03:00",
+   "text": "big ticket",
+   "count": 200,
+   "started": "2026-12-04T10:10:00+03:00",
+   "lang": "en",
+   "cat": "General",
+   "news": {
+    "title": "Can Snap-on's Quick-Payback Tools Offset Big-Ticket Weakness?",
+    "url": "https://www.nasdaq.com/articles/can-snap-ons-quick-payback-tools-offset-big-ticket-weakness",
+    "source": "Nasdaq"
+   },
+   "source": "google",
+   "last_seen": "2026-12-04T11:00:34.770709+03:00",
+   "peak": 200
+  },
+  "محام": {
+   "first_seen": "2026-12-04T11:00:34.770709+03:00",
+   "text": "محام",
+   "count": 100,
+   "started": "2026-12-04T09:20:00+03:00",
+   "lang": "ar",
+   "cat": "General",
+   "news": {
+    "title": "السعودية.. جدال عن الواجبات الزوجية يدفع لاستدعاء محام وإحالة منتحل للنيابة العامة",
+    "url": "https://arabic.cnn.com/middle-east/article/2026/12/04/saudi-summons-lawyer-marriage-law-social-media-posts",
+    "source": "CNN Arabic"
+   },
+   "source": "google",
+   "last_seen": "2026-12-04T11:00:34.770709+03:00",
+   "peak": 100
+  },
+  "نغولو كانتي": {
+   "first_seen": "2026-12-04T11:00:34.770709+03:00",
+   "text": "نغولو كانتي",
+   "count": 100,
+   "started": "2026-12-04T09:00:00+03:00",
+   "lang": "ar",
+   "cat": "Football",
+   "news": {
+    "title": "نيوم يغلق الباب أمام عودة كانتي إلى الدوري السعودي",
+    "url": "https://www.alarabiya.net/sport/2026/12/03/%D9%86%D9%8A%D9%88%D9%85-%D9%8A%D8%BA%D9%84%D9%82-%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%85%D8%A7%D9%85-%D8%B9%D9%88%D8%AF%D8%A9-%D9%83%D8%A7%D9%86%D8%AA%D9%8A-%D8%A7%D9%84%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A",
+    "source": "العربية"
+   },
+   "source": "google",
+   "last_seen": "2026-12-04T11:00:34.770709+03:00",
+   "peak": 100
+  },
+  "namibia vs uganda": {
+   "first_seen": "2026-12-04T11:00:34.770709+03:00",
+   "text": "namibia vs uganda",
+   "count": 1000,
+   "started": "2026-12-04T06:40:00+03:00",
+   "lang": "en",
+   "cat": "Football",
+   "news": {
+    "title": "Namibia confirm squad for CWC27 Qualifier Playoff in Nepal",
+    "url": "https://www.icc-cricket.com/news/namibia-confirm-squad-for-cwc27-qualifier-playoff-in-nepal",
+    "source": "ICC"
+   },
+   "source": "google",
+   "last_seen": "2026-12-04T11:00:34.770709+03:00",
+   "peak": 1000
   }
  },
- "lastUpdatedISO": "2026-12-04T10:00:22.316949+03:00"
+ "lastUpdatedISO": "2026-12-04T11:00:34.770709+03:00"
 }
