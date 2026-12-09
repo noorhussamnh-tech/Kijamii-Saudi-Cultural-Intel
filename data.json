@@ -1,5 +1,5 @@
 {
- "lastUpdated": "Wednesday, 09 December 2026 · 10:00 KSA",
+ "lastUpdated": "Wednesday, 09 December 2026 · 11:00 KSA",
  "days": {
   "2026-11-26": {
    "label": "Thu 26 Nov",
@@ -2130,7 +2130,7 @@
     },
     {
      "rank": 3,
-     "text": "#شكرا_ابطال_الدفاع_الجوي",
+     "text": "#صباح_الاجواء_الحلوه",
      "cat": "General",
      "pts": 10
     },
@@ -2142,61 +2142,61 @@
     },
     {
      "rank": 5,
-     "text": "#صباح_الاجواء_الحلوه",
+     "text": "#شكرا_ابطال_الدفاع_الجوي",
      "cat": "General",
      "pts": 7
     },
     {
      "rank": 6,
-     "text": "#TheHouthisAreTerrorists",
+     "text": "#اليوم_الدولي_لمكافحه_الفساد",
      "cat": "General",
      "pts": 6
     },
     {
      "rank": 7,
+     "text": "سيدي ولي العهد الامير",
+     "cat": "Politics / Diplomacy",
+     "pts": 6
+    },
+    {
+     "rank": 8,
      "text": "اليوم الاربعاء",
      "cat": "General",
      "pts": 6
     },
     {
-     "rank": 8,
-     "text": "كيد الكايدين",
+     "rank": 9,
+     "text": "الربوع السعيد",
      "cat": "General",
      "pts": 6
     },
     {
-     "rank": 9,
-     "text": "علي الحوثي",
-     "cat": "Security",
-     "pts": 6
-    },
-    {
      "rank": 10,
-     "text": "بلاد المسلمين",
+     "text": "حبيب الشعب",
      "cat": "General",
      "pts": 6
     },
     {
      "rank": 11,
-     "text": "فلا غالب",
-     "cat": "General",
+     "text": "علي الحوثي",
+     "cat": "Security",
      "pts": 4
     },
     {
      "rank": 12,
-     "text": "اراد بنا",
+     "text": "كيد الكايدين",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 13,
-     "text": "ورد كيد",
+     "text": "بلاد المسلمين",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 14,
-     "text": "بلاد الحرمين الشريفين",
+     "text": "فلا غالب",
      "cat": "General",
      "pts": 4
     },
@@ -2208,32 +2208,32 @@
     },
     {
      "rank": 16,
-     "text": "الاشهر الحرم",
-     "cat": "General",
-     "pts": 4
-    },
-    {
-     "rank": 17,
      "text": "دره الاوطان",
      "cat": "General",
      "pts": 4
     },
     {
-     "rank": 18,
+     "rank": 17,
      "text": "ادم علي",
      "cat": "General",
      "pts": 4
     },
     {
+     "rank": 18,
+     "text": "ورد كيد",
+     "cat": "General",
+     "pts": 4
+    },
+    {
      "rank": 19,
-     "text": "منزل الكتاب",
+     "text": "اراد بنا",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 20,
-     "text": "الوليد بن طلال",
-     "cat": "Finance / Royalty",
+     "text": "بلاد الحرمين الشريفين",
+     "cat": "General",
      "pts": 4
     }
    ],
@@ -2247,15 +2247,15 @@
      "score": 88
     },
     {
-     "text": "#شكرا_ابطال_الدفاع_الجوي",
+     "text": "#صباح_الاجواء_الحلوه",
      "score": 76
     },
     {
-     "text": "#صباح_الاجواء_الحلوه",
+     "text": "#شكرا_ابطال_الدفاع_الجوي",
      "score": 64
     },
     {
-     "text": "#TheHouthisAreTerrorists",
+     "text": "#اليوم_الدولي_لمكافحه_الفساد",
      "score": 52
     }
    ],
@@ -2263,17 +2263,17 @@
     {
      "icon": "📌",
      "label": "General (18)",
-     "items": "#برج_المملكه · #صباح_الخير_والسعاده · #شكرا_ابطال_الدفاع_الجوي · أبو سلمان · #صباح_الاجواء_الحلوه · #TheHouthisAreTerrorists · اليوم الاربعاء · كيد الكايدين · بلاد المسلمين · فلا غالب"
+     "items": "#برج_المملكه · #صباح_الخير_والسعاده · #صباح_الاجواء_الحلوه · أبو سلمان · #شكرا_ابطال_الدفاع_الجوي · #اليوم_الدولي_لمكافحه_الفساد · اليوم الاربعاء · الربوع السعيد · حبيب الشعب · كيد الكايدين"
+    },
+    {
+     "icon": "🏛️",
+     "label": "Politics / Diplomacy (1)",
+     "items": "سيدي ولي العهد الامير"
     },
     {
      "icon": "🌊",
      "label": "Security (1)",
      "items": "علي الحوثي"
-    },
-    {
-     "icon": "💰",
-     "label": "Finance / Royalty (1)",
-     "items": "الوليد بن طلال"
     }
    ]
   }
@@ -2522,24 +2522,24 @@
   "فوز العالمي": 4,
   "#برج_المملكه": 14,
   "#صباح_الخير_والسعاده": 12,
-  "#شكرا_ابطال_الدفاع_الجوي": 10,
+  "#صباح_الاجواء_الحلوه": 10,
   "أبو سلمان": 8,
-  "#صباح_الاجواء_الحلوه": 7,
-  "#TheHouthisAreTerrorists": 6,
+  "#شكرا_ابطال_الدفاع_الجوي": 7,
+  "#اليوم_الدولي_لمكافحه_الفساد": 6,
+  "سيدي ولي العهد الامير": 6,
   "اليوم الاربعاء": 6,
-  "كيد الكايدين": 6,
-  "علي الحوثي": 6,
-  "بلاد المسلمين": 6,
+  "الربوع السعيد": 6,
+  "حبيب الشعب": 6,
+  "علي الحوثي": 4,
+  "كيد الكايدين": 4,
+  "بلاد المسلمين": 4,
   "فلا غالب": 4,
-  "اراد بنا": 4,
-  "ورد كيد": 4,
-  "بلاد الحرمين الشريفين": 4,
   "شهر رجب": 4,
-  "الاشهر الحرم": 4,
   "دره الاوطان": 4,
   "ادم علي": 4,
-  "منزل الكتاب": 4,
-  "الوليد بن طلال": 4
+  "ورد كيد": 4,
+  "اراد بنا": 4,
+  "بلاد الحرمين الشريفين": 4
  },
  "news": {
   "date": "09 Dec 2026",
@@ -2554,12 +2554,12 @@
     "rank": 1
    },
    {
-    "headline": "Senate turns down resolution to reject Trump's nuclear deal with Saudi Arabia - PBS",
-    "summary": "Senate turns down resolution to reject Trump's nuclear deal with Saudi Arabia PBS",
+    "headline": "Senate turns down resolution to reject Trump’s nuclear deal with Saudi Arabia - PBS",
+    "summary": "Senate turns down resolution to reject Trump’s nuclear deal with Saudi Arabia PBS",
     "source": "PBS",
     "date": "09 Dec 2026",
     "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWEUxTTdqdy1CYVA4ekw2RUg0VENZbnlwanhfSmNlRDdveDJWWEZqeGF2VHI0MDNDemV5NlM4ZC1aOVhZTVViTWNVVThvSGI3a3luekJlanNkdC1VV2tsV2xHYUFLV0kyNUZhaDVVYUFTUGxuZFVGX1NOY2J4OTBidzU5djdIQXB6UEtFcFFPQktQODg5WUVvSWxIaDctREFzZFI5YnZWVUE2OFpBSGs4c2NKUErSAboBQVVfeXFMUHVFVVctT2x2UnZBUnVROFdtOTZpN21YUktLMUdvVzdHbXNBWnlROWMwaUxDX0ZrR1ZUYUtjZzMxNzJMR2pWQWs4TmRlbnBoaTFlYjVrd3gyV3Z1YVJUVlhVTlhKSDQ5RzBXaGJGNU9aR3U0QW1Fa1hQVXlKQU1adWxZaWJsOEllVVFUTnFDZ1ptbnBZQW9MQjdueGZWRU92SHNvN0o5T25Sbzl6WmpLWmdQV3lNZWtTbkl3?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWEUxTTdqdy1CYVA4ekw2RUg0VENZbnlwanhfSmNlRDdveDJWWEZqeGF2VHI0MDNDemV5NlM4ZC1aOVhZTVViTWNVVThvSGI3a3luekJlanNkdC1VV2tsV2xHYUFLV0kyNUZhaDVVYUFTUGxuZFVGX1NOY2J4OTBidzU5djdIQXB6UEtFcFFPQktQODg5WUVvSWxIaDctREFzZFI5YnZWVUE2OFpBSGs4c2NKUEo?oc=5",
     "rank": 2
    },
    {
@@ -2590,12 +2590,12 @@
     "rank": 5
    },
    {
-    "headline": "Houthis Strike Landmark Skyscraper in Saudi Arabia, Wounding 13 - WSJ",
-    "summary": "Houthis Strike Landmark Skyscraper in Saudi Arabia, Wounding 13 WSJ",
-    "source": "WSJ",
+    "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
+    "summary": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark Reuters",
+    "source": "Reuters",
     "date": "09 Dec 2026",
     "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOVo5V2d2ejQ3WVB6eGFrWVRVQmpZMFFCRVNteXFxdzBLbWJZUldNWS1pVTNMY2NLcDBUMFMtR3VTUTNUYlhyYjkwbXN1dHQ2NUpaRWU1Wld4OTFZbTZlYjQtWnBBVEpCOXB2dy1hYlptbHJfdGxudXBibVVaQmhzYjdmZmd4c1RwdzFzcFlkNlVmSDdkUjc5UW1zcEFKSWdMX1dfcWRR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
     "rank": 6
    },
    {
@@ -2608,30 +2608,30 @@
     "rank": 7
    },
    {
-    "headline": "Iconic Kingdom Tower skyscraper in Saudi capital damaged in suspected Houthi attack - CNN",
-    "summary": "Iconic Kingdom Tower skyscraper in Saudi capital damaged in suspected Houthi attack CNN",
-    "source": "CNN",
+    "headline": "Houthis Strike Landmark Skyscraper in Saudi Arabia, Wounding 13 - WSJ",
+    "summary": "Houthis Strike Landmark Skyscraper in Saudi Arabia, Wounding 13 WSJ",
+    "source": "WSJ",
     "date": "09 Dec 2026",
     "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHkxTGpqVU5wcEI4elBReWZjTEM1eWFaZzFiYmM3MXJWVnRUWHFGS0t6UWEwY3hmNTk4SFlURkJmWnNkbGdCSnFJNjhsSzh4Q19QTnVCaGZMOTRoNU1NWmFudTQxbG1WQVZ5NmNpdFl6OV9sYzZLcUpnYkJMT3Z4X0pkck94MkpSbDhfSWZRRDhHWUFjN3c?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOVo5V2d2ejQ3WVB6eGFrWVRVQmpZMFFCRVNteXFxdzBLbWJZUldNWS1pVTNMY2NLcDBUMFMtR3VTUTNUYlhyYjkwbXN1dHQ2NUpaRWU1Wld4OTFZbTZlYjQtWnBBVEpCOXB2dy1hYlptbHJfdGxudXBibVVaQmhzYjdmZmd4c1RwdzFzcFlkNlVmSDdkUjc5UW1zcEFKSWdMX1dfcWRR?oc=5",
     "rank": 8
    },
    {
-    "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
-    "summary": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark Reuters",
-    "source": "Reuters",
+    "headline": "Saudi Arabia’s iconic Kingdom Tower damaged in suspected Houthi attack - CNN",
+    "summary": "Saudi Arabia’s iconic Kingdom Tower damaged in suspected Houthi attack CNN",
+    "source": "CNN",
     "date": "09 Dec 2026",
     "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOU9vMUJGa0U5NjlkeklIcjV6U2hHaDBDeVgxZHN6eHFvWmJVbmtpeno0LWVJUkQwQ2xCdmR6VndjbGZHQWIzdnh2cjZkN094MHhreGhxNWZtY3oycnVndmtuS1ZaNkNseFU4X1c3cHhabUtrNmhqa3lCYXRZUTJyc29PenZ3SkhEZVFsX29heEx2d0tqc1M0UlNZSQ?oc=5",
     "rank": 9
    },
    {
-    "headline": "SAUDI ARABIA: YUSUF AL-MANASIF AT RISK OF EXECUTION (123.26) - Amnesty International USA",
-    "summary": "SAUDI ARABIA: YUSUF AL-MANASIF AT RISK OF EXECUTION (123.26) Amnesty International USA",
-    "source": "Amnesty International US",
+    "headline": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say - BBC",
+    "summary": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say BBC",
+    "source": "BBC",
     "date": "09 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX0Rqd0pHMFFrSVdsaDBpeW9EZkEweWltUGxkYzUwM0ktbzdnR2wza0VTN0dCYzdqMmFCV0VZZHAyeFhBN3hPbER1REFsYVpmWDZNQ0NjNjhLdnhzVUZweEdhNnFITmdjcjlwTWF0NVd5QVBuX2lvc2FsdnZYMFhrTVctM3JGVTgtOHFzd3djOVVJVmNHbzZ1Qg?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TckY3VTZqYjRrek8wV0ZpYUZnRFRqUWdIWTJOcWMwa3gzTl9fN25XdHFISHl6dE9FLUp2QmJaUENLMGYxTmY5SF9jRmpQQ2Nsbzl0ZExRb21oX0U?oc=5",
     "rank": 10
    },
    {
@@ -2665,7 +2665,7 @@
     "headline": "13 مصابا جراء استهداف برج المملكة في الرياض بمقذوف حوثي - قناة الغد",
     "summary": "13 مصابا جراء استهداف برج المملكة في الرياض بمقذوف حوثي قناة الغد",
     "source": "قناة الغد",
-    "date": "09 Dec 2026",
+    "date": "08 Dec 2026",
     "tag": "security",
     "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNR3gxZ3ZJSFdEdWFLNFVsd2lBZXlRcHdxOEY0YmlXTjhUODJuY3Y5NXR6dXBxRGk3dUlTQU5qUGRpdVphUkhGcnVyY1kwRUZpX0paZjZDbEl2ZmdZai1nSzJ5RDNmVVR0bERmVkRVUWFuckdNNE1RZmg2Mm9ZZnRNVXZQRV9NZ1I3bm9aWW1WUUhNLWNWR2NJTFREQ0w5Mnc0VktmYjIzOFJac2UxVDU2LVBudnV5TTA1OTdKWjNHNTlNTHB1T0V0c0F0WnRfNHQ5LWc2R0d5cWROR2FyOE1janBhWU43MmRqa1gzRmd1VzhXRWFROUtORDZUZWR4VHdQRnZCbzktNTJGUWZjN2tUSEVDNmRFaHphM0k3RmNVY1F5ZEhhSHZqbDZST0pqLTRHdlloZUh6Umh3bEhlejFWX2JHUC03OFB5WTZLZnJ0dGZSWHNTcmJrdWRsMzhOa0V2ZW5PZVZVQWxrQVYwekt6WFV0Zl9MR0pXMHNfMHozeG5XbjdLTlIzZTlhUS1fOGhCNVQxYjkycE9LYmtidHpwYkZUUWttRVkwVDQ0?oc=5",
     "rank": 14
@@ -2689,22 +2689,13 @@
     "rank": 16
    },
    {
-    "headline": "اليوم السعودي للرعاية الصحية المنزلية.. المملكة تعزز وصول الرعاية للمستفيدين في منازلهم - عكاظ",
-    "summary": "اليوم السعودي للرعاية الصحية المنزلية.. المملكة تعزز وصول الرعاية للمستفيدين في منازلهم عكاظ",
-    "source": "عكاظ",
-    "date": "08 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lWU83WmlrdHNTVzRlZldWX2JrVTFGRWxmQllwSWFydXNJTDU4aGFPMDB0aG1uLUVuNmppWmpwcUlWT3ZnQkVEMUJ3eGlFS3R1VmfSAVRBVV95cUxOOHlXMXU1SXFWc0JLMFZQN1E0YzFaQ0M2VXJVVDA3LWdrN1BUUG5BSG0zT0p2cWZORkFpcHhSZmVycHZKQVRiZnF2d2JLSkNsUllIeU8?oc=5",
-    "rank": 17
-   },
-   {
-    "headline": "رئيس الاتحاد الآسيوي: السعودية بريئة من تأجيل كأس آسيا.. وهذه الأسباب الحقيقية - Kooora",
-    "summary": "رئيس الاتحاد الآسيوي: السعودية بريئة من تأجيل كأس آسيا.. وهذه الأسباب الحقيقية Kooora",
+    "headline": "رئيس الاتحاد الآسيوي: السعودية بريئة من تأجيل كأس آسيا.. وهذه الأسباب الحقيقية | كووورة - Kooora",
+    "summary": "رئيس الاتحاد الآسيوي: السعودية بريئة من تأجيل كأس آسيا.. وهذه الأسباب الحقيقية | كووورة Kooora",
     "source": "Kooora",
     "date": "08 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMi-gVBVV95cUxNWlhXbFFHUzFaR01tTm5aSk9aUlJzV0JPaGJycEJHWTNnemdPeWlvVGZOa3hsdFdUNFczRk5vOC1kbHlUbmtNckZGaFNaYjZneEJZODlFeEJhZ3pXT3I4T3BsNFFqcEJGS2pmN0RjWXJSRENSVmx0RnVhSVd0NS1iZ1ppaFMxa0w3enRkSk9Na09LU3VUSF9LZ0JSajV5QUJfSWNJU0NSZ3g0dlZ3TGU1S3lVbi1MekY1eDhDWURYQjRlY0pEU3QwWnhTTjNnai1obEp0QzM0RVNPemZjeXpPSHJHSXJuOS1ZNjdvX0VCUVFHTHB5ekRVTHdWRVpSWHR2aUMtbnRmS0c1eEVCakNKVjRWdVlzZmVjZDRYc3dvejYzbWdlc0lKTHgzczExTzlaR1RpU3dHM3B0LWxEZDBqbVVqZFVsaEdSV0FLVkRmTXFCZ1d3OURidk9LY0trb25GV1lxTTRPd0llNGRSVzJjMmJIbEJfQXVRR1Z4MDJCR3NGb2hrSVI2bk9IY19pZTVRZ1hOU3BEdFVlc29qTmUzUFNxdFl4U3JhSlNadENsSkdQUENKck9SVFh6WlBwRlloNU90OHhBZUVEWUVTcDRCRng5QUkwcmIxekVfVG9FeE9jMnpYeVY0ZGFTWnhTSDA1eTIzUHZwc1hZa2w5YU5HWGZuUXRjRkJKS0R5WWtsZmwzd3dZb0p2MV80dWVJcFl1ZkloU2FlbFBRekxycGJoMXczSk9iTHcyN1FqTG5OS1pBdDJXc3lHYWxwMnZVcWpKWFd5YU9XNFdLeTgzamcxTElJX19zLWl6LXRaSm9SS2FMMWRIbGZKLXFyM3RvZno5TkNuNllyZGpYR0d4YU5tY0k2NGtjUzlqeW1kajVTRjJRVU8tajRVbGtrNS1GeXZDdk90Szg4bFNrZ2lKQkdIQTZTRWl1Q1FzTmQ3Tm9qdWM2bVpOaTUwYlduWnRlT2J0ZDVlRU5pLTM4VkJBNVFkMWg0cjk2S1Fub1E?oc=5",
-    "rank": 18
+    "rank": 17
    },
    {
     "headline": "السعودية تقدم التعازي في \"حادث إفني\" - Hespress - هسبريس جريدة إلكترونية مغربية",
@@ -2713,7 +2704,7 @@
     "date": "08 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQXzdRcjZhbWFzZ1k3ZUlmTDdFLUJVNS01NTctTlFrVElFdFA5enV2RDVoeFpmSkQwUzFsME5NY2o4TENzTzhJWTRUQlZpTHB3Mmt4VGtvdnd1X3JlcmhzNlM4OU1NaE1hY0txY3BFbS1XNF8zMVRDZnJweGplMEMyelRaNkJ5VVBnU3dSWnJ0WXI1OUVHbjFHRW9hVTU1OWxWY04xdmMtVWYwdkc1WTkyQjdETDNQNmwyWkYtYVZ5UVNBR1lFajgtWFBKVVRaWTdkdTRBNU9OdlVNV2QyS2ZDYVFrckM1cmR6djJkWENNZGpiNWhiTzVzX1ZXR1lFaV9nZjVaRVJJYXNKU0FSYWcybzhvTTlQczRIUFlWZGViVkJvc1Nsc0FZLUNlM1FLSWgxQXJhMlQ1bHNaVENHOVE?oc=5",
-    "rank": 19
+    "rank": 18
    },
    {
     "headline": "مملكة البحرين تدين بشدة استمرار الاعتداءات الإرهابية الحوثية على المملكة العربية السعودية واستهداف محطة الغاز في خميس مشيط - Alayam.com",
@@ -2722,18 +2713,36 @@
     "date": "08 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kY0ZXQy1XdE83UTBIR1daQjd3ZG0zTnFCQVN4cHUzcjdaNFl1Um1NZHVFRG1YUjBxdFpxLUtHTzhoUUw5bmpmNWYzbWczR2oxaG5aNHR1bW5GckZ3QTRBVzAtMA?oc=5",
+    "rank": 19
+   },
+   {
+    "headline": "مغتربون يمنيون في السعودية يأملون بتمديد مهلة تصحيح أوضاعهم مع قرب انتهائها - المصدر أونلاين",
+    "summary": "مغتربون يمنيون في السعودية يأملون بتمديد مهلة تصحيح أوضاعهم مع قرب انتهائها المصدر أونلاين",
+    "source": "المصدر أونلاين",
+    "date": "06 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wNUhuODdvZGNBSVB4Q2pKZ0ktN0pBUURnVWNRNmJQdndndEVfUGZ1T2RYNjJWSVNCS2UwTWVveVpqdkh5RC10Zl9EMy1BTHN1M3RSeg?oc=5",
     "rank": 20
    }
   ],
   "regional": [
    {
-    "headline": "Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack - The National",
-    "summary": "Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack The National",
-    "source": "The National",
+    "headline": "Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack - thenationalnews.com",
+    "summary": "Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack thenationalnews.com",
+    "source": "thenationalnews.com",
     "date": "09 Dec 2026",
     "tag": "security",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUYxcHFySVd4MkgtbDVMeDFNOWhMR09NdVpURHdPVXdvTDhmVnNvc1BHc1daeFFPQWdiUmh1M2VqTjFCVEpkQS0zTE8xT0k5LXVNYXpDNnh2bjNBazJOWlg3Y0oyOU8wa0gxRzZDNGdPRmhKVlZrN2IwQmxkbXBYaVM5a0ZORl9PeUY2ZU5Fb2lWaXBFNXU0?oc=5",
     "rank": 21
+   },
+   {
+    "headline": "Iconic Kingdom Tower skyscraper in Saudi capital damaged in suspected Houthi attack - CNN",
+    "summary": "Iconic Kingdom Tower skyscraper in Saudi capital damaged in suspected Houthi attack CNN",
+    "source": "CNN",
+    "date": "09 Dec 2026",
+    "tag": "security",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHkxTGpqVU5wcEI4elBReWZjTEM1eWFaZzFiYmM3MXJWVnRUWHFGS0t6UWEwY3hmNTk4SFlURkJmWnNkbGdCSnFJNjhsSzh4Q19QTnVCaGZMOTRoNU1NWmFudTQxbG1WQVZ5NmNpdFl6OV9sYzZLcUpnYkJMT3Z4X0pkck94MkpSbDhfSWZRRDhHWUFjN3c?oc=5",
+    "rank": 22
    },
    {
     "headline": "Middle East - MUFG Research",
@@ -2742,15 +2751,6 @@
     "date": "09 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Oc2lWQVctYnNqNjBOQk9wcFp2TlJ5T0FydDUyblRfamJ3VzU3Tk1KX0U3enZ0WDRRVTU1Sjd4eFVscnYtQVkyZnJEMlRtR3FqYW5sRldzU1JWTV9NSFd0UmdlZEZsbmk5cko0WnBJcUo4MEh5QldpTl9n?oc=5",
-    "rank": 22
-   },
-   {
-    "headline": "Saudi Arabia’s iconic Kingdom Tower damaged in suspected Houthi attack - CNN",
-    "summary": "Saudi Arabia’s iconic Kingdom Tower damaged in suspected Houthi attack CNN",
-    "source": "CNN",
-    "date": "09 Dec 2026",
-    "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOU9vMUJGa0U5NjlkeklIcjV6U2hHaDBDeVgxZHN6eHFvWmJVbmtpeno0LWVJUkQwQ2xCdmR6VndjbGZHQWIzdnh2cjZkN094MHhreGhxNWZtY3oycnVndmtuS1ZaNkNseFU4X1c3cHhabUtrNmhqa3lCYXRZUTJyc29PenZ3SkhEZVFsX29heEx2d0tqc1M0UlNZSQ?oc=5",
     "rank": 23
    },
    {
@@ -2763,13 +2763,22 @@
     "rank": 24
    },
    {
+    "headline": "Saudi Kingdom Tower damaged, 13 injured in Houthi attack on a Riyadh landmark - Haaretz",
+    "summary": "Saudi Kingdom Tower damaged, 13 injured in Houthi attack on a Riyadh landmark Haaretz",
+    "source": "Haaretz",
+    "date": "09 Dec 2026",
+    "tag": "security",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOaXlUQ2lpaC12blpZd2NjMXM0TU9ZTmdheFhXaS1NSDVWOGc2WFhWX1oyS180Ql92T1FIRlZUbkFnR0tJRjhyZjcyclYwalBxZC0xRldla3FNcmRBeDJ0X0I0MW5CdkdxWU0zSVo2c09DaXBIdDBTS0NRT1BqVjBaMzgzT0xoN2hlblIzb250ekdPZlg0YUpoVUdPNVBjVXd6TVR1WWlORUkxRC0xeGFJNEpfRlF6Q2tiYWp0YnB3WTZKTTYtTkNpZUhrZ0czYmpWdWdXNTF2a1V3eUhWVmZUVHNTcTJBSlIwdWFLNFEwMjNEazhxa291ZlhUV2t0WU5MbXpmS005SQ?oc=5",
+    "rank": 25
+   },
+   {
     "headline": "US-Saudi nuclear deal advances as critics warn of Middle East arms race - Ynetnews",
     "summary": "US-Saudi nuclear deal advances as critics warn of Middle East arms race Ynetnews",
     "source": "Ynetnews",
     "date": "09 Dec 2026",
     "tag": "security",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHMGhSMGd1bDRqbGY3LXpQdml6MGFBNW5xNllmV1pYaTFsSTRCRXN4SlgzX2s2YWRHWFhuM2xuay1neVNSSHFRTmlsWDBhcXdrOVk2TmRR?oc=5",
-    "rank": 25
+    "rank": 26
    },
    {
     "headline": "الدفاعات السعودية تدمر 6 مسيّرات باتجاه الرياض والمنطقة الجنوبية - الشرق الأوسط",
@@ -2778,15 +2787,6 @@
     "date": "06 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxPUUREdi0ycWFETnhmaWpQcTFOVzlyTlRIby1oazM4bXREQWhsM0hEZVNHS2dScDZ5QTl5dW9IOGpWX1FSVG5VYXhMT203STNXMElPbk9aeEpLN0hsMjMzRFVReklUOXlxVmdtWmJrcm9uLVBYUTBYZEtpOE5JYWF3bXRpX3NNMVlBeEpOOUpBTkFISmhvYi1qOTJKYmpyX1BZbFpsOHpDd2tPRHZvNVNWM2JETUVUY3hvVUV6bUozOE9GWVhOY1Y3SlVkODBkR2lEclFfQlpVbWtTaUU0X1MwMHVwLUt5Q0QwWWo0eThDWVRTQ0JHT3NMR2lOMVZsZkZLMUxRYWwtNWZNVkF0RllSZHlzWVVqNURCS0g5WTJfU2R6Nlk4aVZDMHJ6OTM1VTA1UWZXQjIzQlRVYWJGeEx5NnFYNWk0VEVJY1dPbXV2dXNub0lNNE90U1JMdW4wMTlacDZOOTFoSUJGZEIyR1JOVVJQODRhX041VE9RTXdUQ015RDd1ZmNjUU1vQ1A1NTNlZlBmQWtFQkw0WEZ0cmthQ1o0SExpYnIzRFc4Nl9VdjIyOE9nT1FyeUx4d2JHOWlKQmRQalR0VUxJaFk5TEhRYzBQZm9VYVRVMHlUNncydGhaaTNWMDNNbmVrZjVjS3BROXhaRTRKSTRDUFgySjBLQlNlOC03MWdfNkprc0lQWDNYU1QtdnBPVi1SWG9BQ1dXb3lFVWlMVXItWHdCMzBCdllVaHJ1MGtkME1EVjlMcjVvOWxWaXprRjdrX21IVGRmYVd2NUw2R05hcVp2VDNjX19SVklrTzZ4RGJPb2ZQYTlCYktfNlJNdzdGZkxSdWxRSDk2akYtNjl6Nmk3Q1RHQXVsTko0aUYt?oc=5",
-    "rank": 26
-   },
-   {
-    "headline": "إصابات مدنية باعتداء حوثي استهدف محطة غاز في السعودية - الشرق الأوسط",
-    "summary": "إصابات مدنية باعتداء حوثي استهدف محطة غاز في السعودية الشرق الأوسط",
-    "source": "الشرق الأوسط",
-    "date": "09 Dec 2026",
-    "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxPQ1hNNmt0aFJxZ2VfdFJqeDk4clZnOWZOXzV2cUwxekszMXM0TGFVUWpJNW1KMFBHMGhSUnZrRHRMakV5amVGRGtKSGdKbWZ1N0xEUlRXaFRBSk9EOWtQT0lSVDZMeTF2YVg3TFhkbHhwWVlPcXc4WlZqNmc5bFVvNFp5cWdGa2h2R3pVdnU3dUw5Ry1iUzFXa0J2MTNReHc0NXUzNHlNSVBvSmpWWmVsbUVCR05EdHdHdGpreUZWRDRRVy1mRnhacHAwVnFvMXFOMXVzdXpMWTY1SzQxRlJSUjZUb2h1Q2U5Tmt0blNiWUhWYy1iQW9wMWxlOVplWmIxclMwWVpVazZWdnMyZGQ1S2VCbTJPRXVWSjlNN3V1NC0yb29JUktXRHNPY2VUa19iTF9qX2VlS0h5bzk5ankxSXdpckdyejV3ZThlVmhhQm9kVGlUUy0wVEhGc1BncGVBLVZYMENfcVdVQVI4alFoeWdfRzhpYWZXSzI5amV5TWVqSm1uS3BEc0lDRTVJNk1zMXNZMFhIWHdaWENxVlRUbndQYkJHUjlUUmE0NmdaUVMwZUZZeDB4a0lBR2xYdlF1TVJNY3pyZUpKeG1ZVFhKT1pPTnQ5UzZ6SS1tNTJUWGttZzBQYnUyenJpMmU0dEhJaDdfQ0paZ054T2p6QmFlTTZCYTBUVXFwRzRvMExiMndZMzFySi12U09Gc0VvR21nS0NOekpWSUdTNENYbkRqOFNxNWFObmhMZDk5Q0FsemVhcWpvUW9j?oc=5",
     "rank": 27
    },
    {
@@ -2844,13 +2844,22 @@
     "rank": 33
    },
    {
+    "headline": "مجلس الذهب العالمي لـ«الشرق الأوسط»: الفائدة والجغرافيا السياسية ترسمان اتجاهات السوق - الشرق الأوسط",
+    "summary": "مجلس الذهب العالمي لـ«الشرق الأوسط»: الفائدة والجغرافيا السياسية ترسمان اتجاهات السوق الشرق الأوسط",
+    "source": "الشرق الأوسط",
+    "date": "09 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMizwVBVV95cUxQQlJsaGtWZkQ5Z1RuUG1BdnYxTzVicFgxWl9hbng1V0hQMFE1MzViblRiUjdZamZDUEhjOW05YkhrTTNCWkpCSU5fUUFaRjdPdlpUM3ppRmduMXlvaFZsRDA3RjRKZmhnTEItODZXTmZ2RllPTlpySGRNZnB3WVBKb1dsRHlQeGFFSEJzaUFfQmFYd1czcDBOR0U4MFF5VU1GbUxZRklJVks4c3dabG9nT1JacWJrb29NWjZhM2w5U0g2Vy1wLUhNLWdGaVdzbzk3WF9tNl9MbUlVV1hxc3FNTV9iU3ZFLWFaX2Q0eG5aV1hGaFU0eHVNZFhxS0RoRGIxaVZEZkpCVmxmNXphdmQxaFg3WXJ0b3E0Snd2ejFMMHIyaE9TMzZXWElfVmw1Rk5oekxGeXlLU2gwVThNQk54dEpzVy16TjF4MXp0RkNYRzNsRjUwd0d1NFhWSWlBa2lSbTFiWmlBNlpXbHA0X3NIZnBrY214MU05U2N0TU9IUzc1MDlfMjVnSGZmeUo4T3JPc01PTTRVVUl6aFpZMDBiU1FaU3JsTmZQYW9TZl8tMDA0ZlVGem4tY1JqNEJTUkI2cVFoemlDa3JadG8zY1FmMkpHUVR5WUVkNDdjV2dZdXV3Y3d5bTJnb2V3VlRjQzJSNWotNldwNDhxQXRMNF9uamhUSHRfbEdYV0dmTGRRZVRfQTE0THlQeTB2bkFRLWdUQ1A2VXdySjhrS3drSTdWc0U5TkFad2VrQ0l3eFRzRTFBcFV3WVJyYU1xdTRFSDF1c0VWNk85VWp1cU5iZzVJV0l0UmlVSFZfSmNmN3hDSjVySGNVVzZfNml0cURTdGJpVldKeGhTMDc2dEpmMUJlNm04aUcyRUhmUk9TNkViWXg1ZUxBbHJWbFZlSFpmaDYteUh6dnpndnZfLTYxLXd2UmRxZXRzZEF6OXhJb1BvMA?oc=5",
+    "rank": 34
+   },
+   {
     "headline": "الاقتصاد السعودي يقلّص انكماشه في الربع الثالث إلى 3.2 % - الشرق الأوسط",
     "summary": "الاقتصاد السعودي يقلّص انكماشه في الربع الثالث إلى 3.2 % الشرق الأوسط",
     "source": "الشرق الأوسط",
     "date": "08 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPWlZVa1pmbzhFemNSLU5UbVNRNjhqenZFNWw5TDVjM0NlX3NSWU91ZFZoLTlyMUgzQVBXM3h1OFZIejl6aVBIUHJLZ1MzVEI4ZkRMYkxQUGlUeWpKaXpac2tpT2M0TmxkSXpYQndfd2MxUVF5WGpTTlVvakFwMjRVWG9DX1lHWTFwcURyN21KRFg1Z2ZBZmI1UDdvb2dPbzVTbXpac2NLTGM2SmVhU2hxLVZZWmJjUHRWaEhzai1iU1V1V015S3Q3cGYxcFkya3NYRGxoUjhsZUJKemYydDBaaU5mZ2hoUjZTUnE0Y0N3Z0UwRmEyb1dRV0NDWFMzYjN0alYwZkhqT3NsNFJMTS1jakNWQXE0ZGpXRC1wRGYyWXQ0UUpvSUc3bV9GTFpVaS1jN0h6Q19pQ2JKbG16UzhWWWJBQ2dIOFo2WW1hdjkwLXNiVjAxU1FfQlJwNF9ta3E4bWlQZFBCU0JLd3VHY2t5a2RGdEVJc3FxSjh4ZWs1VDBMY3lDeUN4VExxai1fdmFlemlIRkY3S3ljZ0pKbzUwYlo5bUFSMGp4aTVmM0tuU0QzZEVmX3BNSC1QVW9xTkpqZldSRHBzekNidDlqSS1VbVhyNmllMThWczM4LWttVllLd2NKQjBz?oc=5",
-    "rank": 34
+    "rank": 35
    },
    {
     "headline": "الدفاعات السعودية تدمر صواريخ ومسيّرات باتجاه الرياض والمنطقة الغربية - الشرق الأوسط",
@@ -2859,7 +2868,7 @@
     "date": "09 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMixwVBVV95cUxPcWZqUE5MdGctcnR6UTV4d004V3JyM3dMb0QwZDhjSHpLRnpsNDJQTkZ2ZE9OYTA0TUJaZlZJcEJnZURYZll3aklaZV9XTzkxRmstWkc2R3UwcV9QV1o4S2xZUExWd2lqS2dnTGhvQm1MODVzM1VVUFhKZkdibGNTVmhXQnVFVUoyN0FxQ1hTMWoyeF9lN0Q1UG90ZGNlRUVkT1U4OWJBaTFySGdaYV9NWHQ4a25IRGw4OHVIYUMyY1RRbjZWLWUyVUNzTWtFSVdaYUdZWGwyMVhhM21qZ1c3VXlRckoxdWtSWG5IQjhRRUZ2cFpoMnJYZ0E0VDh2TVpoRm85UGVPYUMzZW1weDVzcER1TGRjcndqa1hYRkVZYzFqNjhtNzJaamJLYjNfSWg1cWxxaXE4djBBWGgyYUlta1Bacnh1TXlNajdwWk5Ea21nSmdFeTJFSm9TcEt3Q2FHRDRHeWZjVXFPaVhJYUJJdU0yS1ZoeU9wSGZnZEQtNkx6ajRYM25VMGV6Ykh4TVU5OGFLeFRjRElPVFZsOHFmWTRhVUxRWVpjVmFWSWZBZTgwd3NGN1FCUHVXNUhxdVN6eWVIRWFTOWxiV1BlbE1yM1dEdF9QQUFYQzdnUHNRZ1kycHdfS1dSUjhIU2xBOFhuQnZIU1RxMVJMbXc2Z0FTMmRWVTBhOE1HcDd0M2dWVVVrbjZTMm1oYUp5S1k4MGpSQXQ3ZkRYcGVmOXhmTUQtckNmZWNNR2xlWkRLRnJmcmRUMm52d191VWQ3dThSWi1BTVN3eVpCS0ZHYU44N3RZclc0ZkJvaE1lcjBLZ01ZNEZuM2p0d2JnVHJfdlJhVFRLcG95cTZ2anhfUjg5dTBQaXQ1R2xmUk51amZhTVRIeXB6aHJRRHQzSmgwYy1jalZrOHNVU1dMVkNXcFpKalpjcU9RMGk4N00?oc=5",
-    "rank": 35
+    "rank": 36
    }
   ]
  },
@@ -2867,55 +2876,116 @@
   "date": "09 Dec 2026",
   "items": [
    {
-    "rank": 1,
-    "text": "#december",
-    "posts": "15.8K",
-    "views": "44.5M",
-    "trend": "declining",
-    "period": "7d",
-    "lang": "en",
-    "cat": "News & Entertainment",
-    "source": "cc"
+    "text": "#برج_المملكه",
+    "count": 0,
+    "cat": "General",
+    "source": "x",
+    "rank": 1
    },
    {
-    "rank": 2,
-    "text": "#ديسمبر",
-    "posts": "14.6K",
-    "views": "42.3M",
-    "trend": "declining",
-    "period": "7d",
-    "lang": "ar",
-    "cat": "News & Entertainment",
-    "source": "cc"
+    "text": "#صباح_الخير_والسعاده",
+    "count": 0,
+    "cat": "General",
+    "source": "x",
+    "rank": 2
    },
    {
-    "rank": 3,
-    "text": "#العيون_الساهره",
-    "posts": "3.8K",
-    "views": "56.3M",
-    "trend": "rising",
-    "period": "7d",
-    "lang": "ar",
-    "cat": "News & Entertainment",
-    "source": "cc"
+    "text": "#صباح_الاجواء_الحلوه",
+    "count": 0,
+    "cat": "General",
+    "source": "x",
+    "rank": 3
    },
    {
-    "rank": 4,
-    "text": "#gta6",
-    "posts": "82.4K",
-    "views": "1.5B",
-    "trend": "declining",
-    "period": "30d",
-    "lang": "en",
-    "cat": "Games",
-    "source": "cc"
+    "text": "أبو سلمان",
+    "count": 0,
+    "cat": "General",
+    "source": "x",
+    "rank": 4
+   },
+   {
+    "text": "#شكرا_ابطال_الدفاع_الجوي",
+    "count": 0,
+    "cat": "General",
+    "source": "x",
+    "rank": 5
+   },
+   {
+    "text": "#اليوم_الدولي_لمكافحه_الفساد",
+    "count": 0,
+    "cat": "General",
+    "source": "x",
+    "rank": 6
+   },
+   {
+    "text": "سيدي ولي العهد الامير",
+    "count": 0,
+    "cat": "Politics / Diplomacy",
+    "source": "x",
+    "rank": 7
+   },
+   {
+    "text": "اليوم الاربعاء",
+    "count": 0,
+    "cat": "General",
+    "source": "x",
+    "rank": 8
+   },
+   {
+    "text": "الربوع السعيد",
+    "count": 0,
+    "cat": "General",
+    "source": "x",
+    "rank": 9
+   },
+   {
+    "text": "حبيب الشعب",
+    "count": 0,
+    "cat": "General",
+    "source": "x",
+    "rank": 10
+   },
+   {
+    "text": "علي الحوثي",
+    "count": 0,
+    "cat": "Security",
+    "source": "x",
+    "rank": 11
+   },
+   {
+    "text": "كيد الكايدين",
+    "count": 0,
+    "cat": "General",
+    "source": "x",
+    "rank": 12
+   },
+   {
+    "text": "بلاد المسلمين",
+    "count": 0,
+    "cat": "General",
+    "source": "x",
+    "rank": 13
+   },
+   {
+    "text": "فلا غالب",
+    "count": 0,
+    "cat": "General",
+    "source": "x",
+    "rank": 14
+   },
+   {
+    "text": "شهر رجب",
+    "count": 0,
+    "cat": "General",
+    "source": "x",
+    "rank": 15
    }
   ]
  },
  "_apify": {
   "google": "2026-11-24T13:59:49.897794+03:00",
-  "tiktok:tried": "2026-12-07T11:00:32.301002+03:00",
-  "tiktok_direct": "2026-12-09T04:00:24.842714+03:00"
+  "tiktok:tried": "2026-12-09T11:00:27.887353+03:00",
+  "tiktok_direct": "2026-12-09T11:00:27.887353+03:00"
  },
  "google": {
   "date": "09 Dec 2026",
@@ -3207,18 +3277,18 @@
     "rank": 19
    },
    {
-    "text": "drone attack saudi arabia",
-    "count": 1000,
-    "started": "2026-12-08T10:50:00+03:00",
-    "lang": "en",
+    "text": "مجلس الشيوخ",
+    "count": 2000,
+    "started": "2026-12-09T08:10:00+03:00",
+    "lang": "ar",
     "cat": "General",
     "news": {
-     "title": "Coalition: Air Defense Intercepts and Destroys Ballistic Missile Launched by Terrorist Houthi Militia toward Riyadh",
-     "url": "https://www.spa.gov.sa/en/N2745809",
-     "source": "وكالة الأنباء السعودية"
+     "title": "بفارق صوت واحد.. اتفاق ترمب النووي مع السعودية يتجاوز مجلس الشيوخ",
+     "url": "https://www.aljazeera.net/news/2026/12/9/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%8A%D8%B3%D9%82%D8%B7-%D9%85%D8%B3%D8%B9%D9%89",
+     "source": "الجزيرة نت"
     },
     "source": "google",
-    "peak": 1000,
+    "peak": 2000,
     "rank": 20
    },
    {
@@ -3443,21 +3513,6 @@
     "rank": 35
    },
    {
-    "text": "مجلس الشيوخ",
-    "count": 1000,
-    "started": "2026-12-09T08:10:00+03:00",
-    "lang": "ar",
-    "cat": "General",
-    "news": {
-     "title": "بفارق صوت واحد.. اتفاق ترمب النووي مع السعودية يتجاوز مجلس الشيوخ",
-     "url": "https://www.aljazeera.net/news/2026/12/9/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%8A%D8%B3%D9%82%D8%B7-%D9%85%D8%B3%D8%B9%D9%89",
-     "source": "الجزيرة نت"
-    },
-    "source": "google",
-    "peak": 1000,
-    "rank": 36
-   },
-   {
     "text": "هنادى مهنا",
     "count": 1000,
     "started": "2026-12-09T09:00:00+03:00",
@@ -3470,7 +3525,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 37
+    "rank": 36
    },
    {
     "text": "القوات المسلحة الأمريكية",
@@ -3485,7 +3540,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 38
+    "rank": 37
    },
    {
     "text": "سعر الصرف",
@@ -3500,7 +3555,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 39
+    "rank": 38
    },
    {
     "text": "ثاد",
@@ -3511,6 +3566,21 @@
     "news": {
      "title": "تخريج السرية السادسة من قوات الدفاع الجوي السعودي لتشغيل منظومة الدفاع",
      "url": "https://www.alarabiya.net/saudi-today/social/2026/12/08/%D8%AA%D8%AE%D8%B1%D9%8A%D8%AC-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%D8%A9-%D9%85%D9%86-%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9",
+     "source": "العربية"
+    },
+    "source": "google",
+    "peak": 500,
+    "rank": 39
+   },
+   {
+    "text": "علم الأرصاد الجوية",
+    "count": 500,
+    "started": "2026-12-08T17:20:00+03:00",
+    "lang": "ar",
+    "cat": "General",
+    "news": {
+     "title": "الأرصاد المصرية تحذر من أسبوع قاسٍ.. أمطار رعدية وحبات برد",
+     "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/06/%D8%A7%D9%84%D8%A7%D8%B1%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%A7%D8%B3%D8%A8%D9%88%D8%B9-%D9%82%D8%A7%D8%B3-%D8%A7%D9%85%D8%B7%D8%A7%D8%B1-%D8%B1%D8%B9%D8%AF%D9%8A%D8%A9-%D9%88%D8%AD%D8%A8%D8%A7%D8%AA-%D8%A8%D8%B1%D8%AF-%D9%88%D8%A7%D9%85%D9%88%D8%A7%D8%AC-%D8%AA%D8%B5%D9%84-%D8%A7%D9%84%D9%89-4-%D8%A7%D9%85%D8%AA%D8%A7%D8%B1",
      "source": "العربية"
     },
     "source": "google",
@@ -3532,7 +3602,7 @@
    ],
    "last_seen": "2026-12-09",
    "lang": "en",
-   "posts": "82.4K",
+   "posts": "84.1K",
    "views": "1.5B",
    "views_n": 1500000000,
    "peak_views": 1500000000,
@@ -3672,9 +3742,9 @@
    "last_seen": "2026-12-09",
    "lang": "en",
    "posts": "15.8K",
-   "views": "44.5M",
-   "views_n": 44500000,
-   "peak_views": 44500000,
+   "views": "45M",
+   "views_n": 45000000,
+   "peak_views": 45000000,
    "best_rank": 1,
    "trend": "declining",
    "period": "7d",
@@ -3695,10 +3765,10 @@
    ],
    "last_seen": "2026-12-09",
    "lang": "ar",
-   "posts": "14.6K",
-   "views": "42.3M",
-   "views_n": 42300000,
-   "peak_views": 42300000,
+   "posts": "15K",
+   "views": "43.8M",
+   "views_n": 43800000,
+   "peak_views": 43800000,
    "best_rank": 2,
    "trend": "declining",
    "period": "7d",
@@ -3752,13 +3822,31 @@
    ],
    "last_seen": "2026-12-09",
    "lang": "ar",
-   "posts": "3.8K",
-   "views": "56.3M",
-   "views_n": 56300000,
-   "peak_views": 56300000,
-   "best_rank": 3,
+   "posts": "5.7K",
+   "views": "73.8M",
+   "views_n": 73800000,
+   "peak_views": 73800000,
+   "best_rank": 2,
    "trend": "rising",
    "period": "7d",
+   "cat": "News & Entertainment",
+   "source": "cc"
+  },
+  "#جفلمب": {
+   "text": "#جفلمب",
+   "first_seen": "2026-12-09",
+   "days": [
+    "2026-12-09"
+   ],
+   "last_seen": "2026-12-09",
+   "lang": "ar",
+   "posts": "41.6K",
+   "views": "83.6M",
+   "views_n": 83600000,
+   "peak_views": 83600000,
+   "best_rank": 4,
+   "trend": "declining",
+   "period": "30d",
    "cat": "News & Entertainment",
    "source": "cc"
   }
@@ -3860,38 +3948,6 @@
    "last_seen": "2026-12-09T07:00:27.783498+03:00",
    "peak": 200
   },
-  "drone attack saudi arabia": {
-   "first_seen": "2026-12-08T11:00:29.587881+03:00",
-   "text": "drone attack saudi arabia",
-   "count": 1000,
-   "started": "2026-12-08T10:50:00+03:00",
-   "lang": "en",
-   "cat": "General",
-   "news": {
-    "title": "Coalition: Air Defense Intercepts and Destroys Ballistic Missile Launched by Terrorist Houthi Militia toward Riyadh",
-    "url": "https://www.spa.gov.sa/en/N2745809",
-    "source": "وكالة الأنباء السعودية"
-   },
-   "source": "google",
-   "last_seen": "2026-12-08T12:00:32.242296+03:00",
-   "peak": 1000
-  },
-  "পাকিস্তান": {
-   "first_seen": "2026-12-08T11:00:29.587881+03:00",
-   "text": "পাকিস্তান",
-   "count": 200,
-   "started": "2026-12-08T10:10:00+03:00",
-   "lang": "other",
-   "cat": "General",
-   "news": {
-    "title": "রেকো ডিক খনিতে হামলার জের! আফগানিস্তানে ফের পাকিস্তানের বিমান হানা, নিহত ৩, বাড়ছে দুই দেশের সংঘাত | Hindustan Times Bangla",
-    "url": "https://www.hindustantimes.com/bangla/news/aftermath-of-the-attack-on-the-reko-diq-mine-pakistan-launches-another-airstrike-in-afghanistan-leaving-3-dead-tensio-271796707700359.html",
-    "source": "Hindustan Times"
-   },
-   "source": "google",
-   "last_seen": "2026-12-08T13:00:29.750414+03:00",
-   "peak": 200
-  },
   "القوات المسلحة الأمريكية": {
    "first_seen": "2026-12-08T12:00:32.242296+03:00",
    "text": "القوات المسلحة الأمريكية",
@@ -3907,22 +3963,6 @@
    "source": "google",
    "last_seen": "2026-12-08T14:00:30.702231+03:00",
    "peak": 500
-  },
-  "كورونا": {
-   "first_seen": "2026-12-08T12:00:32.242296+03:00",
-   "text": "كورونا",
-   "count": 200,
-   "started": "2026-12-08T10:10:00+03:00",
-   "lang": "ar",
-   "cat": "General",
-   "news": {
-    "title": "#نشرة_الخليج | 🔹 تطمينات طبية بشأن متحور كورونا الجديد في السعودية 🔹",
-    "url": "https://www.alarabiya.net/arab-and-world/gulf/social/2026/12/08/%D9%86%D8%B4%D8%B1%D8%A9%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D8%AA%D8%B7%D9%85%D9%8A%D9%86%D8%A7%D8%AA-%D8%B7%D8%A8%D9%8A%D8%A9-%D8%A8%D8%B4%D8%A7%D9%86-%D9%85%D8%AA%D8%AD%D9%88%D8%B1-%D9%83%D9%88%D8%B1%D9%88%D9%86%D8%A7-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-",
-    "source": "العربية"
-   },
-   "source": "google",
-   "last_seen": "2026-12-08T13:00:29.750414+03:00",
-   "peak": 200
   },
   "سعر الصرف": {
    "first_seen": "2026-12-08T13:00:29.750414+03:00",
@@ -3987,22 +4027,6 @@
    "source": "google",
    "last_seen": "2026-12-08T14:00:30.702231+03:00",
    "peak": 200
-  },
-  "هيئة الزكاة والضريبة": {
-   "first_seen": "2026-12-08T13:00:29.750414+03:00",
-   "text": "هيئة الزكاة والضريبة",
-   "count": 100,
-   "started": "2026-12-08T10:40:00+03:00",
-   "lang": "ar",
-   "cat": "Football",
-   "news": {
-    "title": "\"نت وركرس\" تسدد ضريبة قيمة مضافة بـ 12.8 مليون ريال ناتجة عن الربط النهائي لعام 2024",
-    "url": "https://maaal.com/news/details/%D9%86%D8%AA-%D9%88%D8%B1%D9%83%D8%B1%D8%B3-%D8%AA%D8%B3%D8%AF%D8%AF-%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9-%D9%82%D9%8A%D9%85%D8%A9-%D9%85%D8%B6%D8%A7%D9%81%D8%A9-%D8%A8-12-8-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%B1%D9%8A%D8%A7%D9%84-%D9%86%D8%A7%D8%AA%D8%AC%D8%A9-%D8%B9%D9%86/",
-    "source": "صحيفة مال"
-   },
-   "source": "google",
-   "last_seen": "2026-12-08T13:00:29.750414+03:00",
-   "peak": 100
   },
   "مشروع": {
    "first_seen": "2026-12-08T14:00:30.702231+03:00",
@@ -5485,7 +5509,7 @@
     "source": "Cricket World"
    },
    "source": "google",
-   "last_seen": "2026-12-09T10:00:23.882141+03:00",
+   "last_seen": "2026-12-09T11:00:27.887353+03:00",
    "peak": 1000
   },
   "aek athens f.c. vs galatasaray standings": {
@@ -5581,7 +5605,7 @@
     "source": "NBA.com"
    },
    "source": "google",
-   "last_seen": "2026-12-09T10:00:23.882141+03:00",
+   "last_seen": "2026-12-09T11:00:27.887353+03:00",
    "peak": 200
   },
   "محمد عبده": {
@@ -5597,24 +5621,24 @@
     "source": "جريدة الرياض"
    },
    "source": "google",
-   "last_seen": "2026-12-09T10:00:23.882141+03:00",
+   "last_seen": "2026-12-09T11:00:27.887353+03:00",
    "peak": 200
   },
   "طقس": {
    "first_seen": "2026-12-09T08:00:34.776982+03:00",
    "text": "طقس",
-   "count": 200,
+   "count": 500,
    "started": "2026-12-09T07:00:00+03:00",
    "lang": "ar",
    "cat": "General",
    "news": {
-    "title": "ذروة البرد تضرب مصر.. أمطار وتحذيرات عاجلة للسائقين",
-    "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/09/%D9%85%D8%B5%D8%B1-%D9%81%D9%8A-%D9%82%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%A9-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D8%AF%D8%A9-%D8%A7%D9%85%D8%B7%D8%A7%D8%B1-%D8%AA%D9%85%D8%AA%D8%AF-%D9%84%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%B5%D8%B9%D9%8A%D8%AF",
-    "source": "العربية"
+    "title": "أجواء شديدة البرودة .. تحذير عاجل من الأرصاد بسبب حالة الطقس لهذا السبب",
+    "url": "https://www.youm7.com/story/2026/12/9/%D8%A3%D8%AC%D9%88%D8%A7%D8%A1-%D8%B4%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D8%AF%D8%A9-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D8%B9%D8%A7%D8%AC%D9%84-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B7%D9%82%D8%B3/7648533",
+    "source": "اليوم السابع"
    },
    "source": "google",
-   "last_seen": "2026-12-09T10:00:23.882141+03:00",
-   "peak": 200
+   "last_seen": "2026-12-09T11:00:27.887353+03:00",
+   "peak": 500
   },
   "كرة القدم": {
    "first_seen": "2026-12-09T08:00:34.776982+03:00",
@@ -5667,7 +5691,7 @@
   "مجلس الشيوخ": {
    "first_seen": "2026-12-09T08:51:05.702840+03:00",
    "text": "مجلس الشيوخ",
-   "count": 1000,
+   "count": 2000,
    "started": "2026-12-09T08:10:00+03:00",
    "lang": "ar",
    "cat": "General",
@@ -5677,24 +5701,24 @@
     "source": "الجزيرة نت"
    },
    "source": "google",
-   "last_seen": "2026-12-09T10:00:23.882141+03:00",
-   "peak": 1000
+   "last_seen": "2026-12-09T11:00:27.887353+03:00",
+   "peak": 2000
   },
   "uganda vs jersey": {
    "first_seen": "2026-12-09T08:51:05.702840+03:00",
    "text": "uganda vs jersey",
-   "count": 100,
+   "count": 200,
    "started": "2026-12-09T08:00:00+03:00",
    "lang": "en",
    "cat": "Cricket",
    "news": {
-    "title": "JER vs UGA, 10th Match, ICC Cricket World Cup Qualifier Play-off 2026 - Commentary",
-    "url": "https://m.cricbuzz.com/live-cricket-scores/178283/uga-vs-jer-10th-match-icc-cricket-world-cup-qualifier-play-off-2026",
+    "title": "JER 26/0 (3) vs UGA 291/8 (Julius Sumerauer 14(6) Patrick Gouge 10(12)) | Jersey vs Uganda, 10th Match, ICC Cricket World Cup Qualifier Play-off 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & C",
+    "url": "https://www.cricbuzz.com/live-cricket-scores/178283/jer-vs-uga-10th-match-icc-cricket-world-cup-qualifier-play-off-2026",
     "source": "Cricbuzz"
    },
    "source": "google",
-   "last_seen": "2026-12-09T10:00:23.882141+03:00",
-   "peak": 100
+   "last_seen": "2026-12-09T11:00:27.887353+03:00",
+   "peak": 200
   },
   "هنادى مهنا": {
    "first_seen": "2026-12-09T10:00:23.882141+03:00",
@@ -5725,13 +5749,13 @@
     "source": "Crude Oil Prices Today | OilPrice.com"
    },
    "source": "google",
-   "last_seen": "2026-12-09T10:00:23.882141+03:00",
+   "last_seen": "2026-12-09T11:00:27.887353+03:00",
    "peak": 100
   },
   "box office": {
    "first_seen": "2026-12-09T10:00:23.882141+03:00",
    "text": "box office",
-   "count": 100,
+   "count": 200,
    "started": "2026-12-09T08:00:00+03:00",
    "lang": "en",
    "cat": "General",
@@ -5741,9 +5765,25 @@
     "source": "NDTV"
    },
    "source": "google",
-   "last_seen": "2026-12-09T10:00:23.882141+03:00",
-   "peak": 100
+   "last_seen": "2026-12-09T11:00:27.887353+03:00",
+   "peak": 200
+  },
+  "steve smith": {
+   "first_seen": "2026-12-09T11:00:27.887353+03:00",
+   "text": "steve smith",
+   "count": 500,
+   "started": "2026-12-09T07:10:00+03:00",
+   "lang": "en",
+   "cat": "General",
+   "news": {
+    "title": "Head reflects on magical Perth ton as Kiwis await",
+    "url": "https://www.abc.net.au/news/2026-12-07/head-reflects-on-magical-perth-ton-as-kiwis-await/107468664",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+   },
+   "source": "google",
+   "last_seen": "2026-12-09T11:00:27.887353+03:00",
+   "peak": 500
   }
  },
- "lastUpdatedISO": "2026-12-09T10:00:23.882141+03:00"
+ "lastUpdatedISO": "2026-12-09T11:00:27.887353+03:00"
 }
