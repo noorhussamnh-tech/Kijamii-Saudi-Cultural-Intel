@@ -1,5 +1,5 @@
 {
- "lastUpdated": "Wednesday, 16 December 2026 · 13:00 KSA",
+ "lastUpdated": "Wednesday, 16 December 2026 · 14:00 KSA",
  "days": {
   "2026-12-03": {
    "label": "Thu 03 Dec",
@@ -2103,31 +2103,31 @@
    "trends": [
     {
      "rank": 1,
-     "text": "#صباح_الاشياء_المشرقه",
-     "cat": "General",
+     "text": "#الاهلي_الاتفاق",
+     "cat": "Football",
      "pts": 14
     },
     {
      "rank": 2,
-     "text": "#الاهلي_الاتفاق",
-     "cat": "Football",
+     "text": "#قمه_العشرين_في_السعوديه_2030",
+     "cat": "General",
      "pts": 12
     },
     {
      "rank": 3,
-     "text": "#قمه_العشرين_في_السعوديه_2030",
+     "text": "#صباح_الاشياء_المشرقه",
      "cat": "General",
      "pts": 10
     },
     {
      "rank": 4,
-     "text": "#النفسيه_محتاجه__قهوهه",
+     "text": "ترامب",
      "cat": "General",
      "pts": 8
     },
     {
      "rank": 5,
-     "text": "ترامب",
+     "text": "#النفسيه_محتاجه__قهوهه",
      "cat": "General",
      "pts": 7
     },
@@ -2139,13 +2139,13 @@
     },
     {
      "rank": 7,
-     "text": "اليوم الاربعاء",
+     "text": "السيسي",
      "cat": "General",
      "pts": 6
     },
     {
      "rank": 8,
-     "text": "السيسي",
+     "text": "اليوم الاربعاء",
      "cat": "General",
      "pts": 6
     },
@@ -2163,76 +2163,76 @@
     },
     {
      "rank": 11,
-     "text": "الكويت",
+     "text": "نساء تعز",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 12,
-     "text": "المحافظ المداره",
-     "cat": "General",
+     "text": "الاستثمارات الموجهه",
+     "cat": "Finance / Royalty",
      "pts": 4
     },
     {
      "rank": 13,
-     "text": "اليوم الثلاثاء",
+     "text": "الكويت",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 14,
-     "text": "ولي العهد",
-     "cat": "Politics / Diplomacy",
+     "text": "المحافظ المداره",
+     "cat": "General",
      "pts": 4
     },
     {
      "rank": 15,
-     "text": "الجواب الصحيح",
+     "text": "اليوم الثلاثاء",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 16,
+     "text": "الاستثمارات العالميه",
+     "cat": "Finance / Royalty",
+     "pts": 4
+    },
+    {
+     "rank": 17,
+     "text": "ولي العهد",
+     "cat": "Politics / Diplomacy",
+     "pts": 4
+    },
+    {
+     "rank": 18,
      "text": "القرعه الالكترونيه",
      "cat": "Esports",
      "pts": 4
     },
     {
-     "rank": 17,
-     "text": "الربوع السعيد",
-     "cat": "General",
-     "pts": 4
-    },
-    {
-     "rank": 18,
-     "text": "تولي الحكم",
-     "cat": "General",
-     "pts": 4
-    },
-    {
      "rank": 19,
-     "text": "السنه الثانيه",
+     "text": "الجواب الصحيح",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 20,
-     "text": "نايف مسعود",
+     "text": "الربوع السعيد",
      "cat": "General",
      "pts": 4
     }
    ],
    "hashtags": [
     {
-     "text": "#صباح_الاشياء_المشرقه",
+     "text": "#الاهلي_الاتفاق",
      "score": 100
     },
     {
-     "text": "#الاهلي_الاتفاق",
+     "text": "#قمه_العشرين_في_السعوديه_2030",
      "score": 88
     },
     {
-     "text": "#قمه_العشرين_في_السعوديه_2030",
+     "text": "#صباح_الاشياء_المشرقه",
      "score": 76
     },
     {
@@ -2247,8 +2247,13 @@
    "signals": [
     {
      "icon": "📌",
-     "label": "General (17)",
-     "items": "#صباح_الاشياء_المشرقه · #قمه_العشرين_في_السعوديه_2030 · #النفسيه_محتاجه__قهوهه · ترامب · #المواطن_اولويه_القياده · اليوم الاربعاء · السيسي · التوازن العقاري · محمد بن سلمان · الكويت"
+     "label": "General (15)",
+     "items": "#قمه_العشرين_في_السعوديه_2030 · #صباح_الاشياء_المشرقه · ترامب · #النفسيه_محتاجه__قهوهه · #المواطن_اولويه_القياده · السيسي · اليوم الاربعاء · التوازن العقاري · محمد بن سلمان · نساء تعز"
+    },
+    {
+     "icon": "💰",
+     "label": "Finance / Royalty (2)",
+     "items": "الاستثمارات الموجهه · الاستثمارات العالميه"
     },
     {
      "icon": "⚽",
@@ -2380,7 +2385,7 @@
   "فيسكا بارسا": 4,
   "#قهوه__المساء": 4,
   "الامه النصراويه": 4,
-  "نايف مسعود": 18,
+  "نايف مسعود": 14,
   "رجل النخبه": 4,
   "الهدف الثالث": 4,
   "فوز العالمي": 4,
@@ -2476,7 +2481,7 @@
   "#مسلسل_غريق2": 8,
   "#ادرينالين_الازرق": 7,
   "الاقتصاد العالمي": 6,
-  "ترامب": 13,
+  "ترامب": 14,
   "F-35": 6,
   "الازدهار العالمي": 6,
   "الاتصال المريي": 6,
@@ -2488,9 +2493,9 @@
   "التعاون الدولي": 4,
   "الملاحه البحريه": 4,
   "بن زكري": 4,
-  "السنه الثانيه": 8,
+  "السنه الثانيه": 4,
   "غير النفطي": 4,
-  "#الاهلي_الاتفاق": 26,
+  "#الاهلي_الاتفاق": 28,
   "#شتويه_الانماء": 12,
   "#المواطن_اولويه_القياده": 16,
   "#مجلس_الوزراء": 8,
@@ -2500,29 +2505,41 @@
   "التوازن العقاري": 12,
   "قول ماثيوس": 4,
   "المحافظ المداره": 8,
-  "تولي الحكم": 8,
+  "تولي الحكم": 4,
   "ميدران": 4,
   "علي القحطاني": 4,
   "سعد بالعبيد": 4,
   "السوق العقاري": 4,
   "الاهلي الاول": 4,
   "اللحظات العفويه": 4,
-  "#صباح_الاشياء_المشرقه": 14,
-  "#قمه_العشرين_في_السعوديه_2030": 10,
-  "#النفسيه_محتاجه__قهوهه": 8,
-  "اليوم الاربعاء": 6,
+  "#قمه_العشرين_في_السعوديه_2030": 12,
+  "#صباح_الاشياء_المشرقه": 10,
+  "#النفسيه_محتاجه__قهوهه": 7,
   "السيسي": 6,
+  "اليوم الاربعاء": 6,
   "محمد بن سلمان": 6,
+  "نساء تعز": 4,
+  "الاستثمارات الموجهه": 4,
   "الكويت": 4,
   "اليوم الثلاثاء": 4,
+  "الاستثمارات العالميه": 4,
   "ولي العهد": 4,
-  "الجواب الصحيح": 4,
   "القرعه الالكترونيه": 4,
+  "الجواب الصحيح": 4,
   "الربوع السعيد": 4
  },
  "news": {
   "date": "16 Dec 2026",
   "domestic": [
+   {
+    "headline": "Saudi Arabia says it will host G20 in 2030 - Reuters",
+    "summary": "Saudi Arabia says it will host G20 in 2030 Reuters",
+    "source": "Reuters",
+    "date": "15 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUJJNDRKYVpicVRGaGJZUi1JbFlvRngzajJJYk5ZZzFDU0pVeFZ2MVhxdmdHLUNsdlNuekxkS3VGOWZSQ0tNM29zR2wyOVJfdURYamxKeGEzcFBreUpQRmNWM255QlZibXNLWVZJdlBYc1o4azlyZXZBeHZ2ZENwR1lWLVIyYzRWNnFaTXhuN09zaUtrUGhYMQ?oc=5",
+    "rank": 1
+   },
    {
     "headline": "Saudi Arabia and Israel are moving toward 'covert normalization': Analyst - CNBC",
     "summary": "Saudi Arabia and Israel are moving toward 'covert normalization': Analyst CNBC",
@@ -2530,7 +2547,7 @@
     "date": "16 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVXVqS004MnppZGN4andwaFpNN3BXVy1FWlI4bTRNVDhfV0tsSnA5U3dnQW5BUmlqamxxb3RvaFRscGNmbWFEdW9wZFdDYkxPSElLYUFPS1FPdkM4MERJejZzbXJsN2k0c0J0SEVCUWkxTmNaZm5xNXZaVXZCNU9hbGw1Y3RFQUpKcFZBTzNDc3RhSllvZnM0WnFDeDlQUmJfQUN2LTd4Q24?oc=5",
-    "rank": 1
+    "rank": 2
    },
    {
     "headline": "Saudi Arabia Raises Saudization Requirement to 50% - WR Immigration",
@@ -2539,25 +2556,7 @@
     "date": "16 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcU1YZTlYN0FScHhnUVhxb0JYX0Y5dEVrc0JZY2ZNSk1CNEtfU2lkLWhwMHZMcVZfOUx4b2ZoRUdkUVo0SjRCcU8waXBXSFVwcVg3aWlQTHFvSllCZ0tTTjVZSmQ2ZnJiMTBqMVFJM1dZaVlOWjVJTi1JVVJCMmRYclJJZW1UVGJfQkJFZWM3WGRDX3JoWHlCZWhTYw?oc=5",
-    "rank": 2
-   },
-   {
-    "headline": "How could Israeli companies profit from Saudi Arabia’s $24.3 billion F-35 deal? - explainer - The Jerusalem Post",
-    "summary": "How could Israeli companies profit from Saudi Arabia’s $24.3 billion F-35 deal? - explainer The Jerusalem Post",
-    "source": "The Jerusalem Post",
-    "date": "16 Dec 2026",
-    "tag": "economy",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTd01mUGFBSnI2b0ROczEyb0dGNG56R3dWeWo2Wi1SZjBEeE9jVDFsVGMyWWVtNTlhZ3F1d0d2V2lUNVFWcW5fSkhiR1JmSjB3aHViYlhKYnduVlh1?oc=5",
     "rank": 3
-   },
-   {
-    "headline": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news - AP News",
-    "summary": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news AP News",
-    "source": "AP News",
-    "date": "15 Dec 2026",
-    "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
-    "rank": 4
    },
    {
     "headline": "Yemen's Houthis say launched six attacks on Saudi Arabia - The New Arab",
@@ -2566,34 +2565,52 @@
     "date": "15 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOXRxZUsxaUtId2k3U0VTZWxVR1Bac1RkTXIweGYwcG1xS2xmZVhEenJITjJpbjBRc0h5ZkI3bVc0Z2xDd1h0ZWo1RkptcU5CV1NVbGZWY1hEWnNfemF5MkN1MTg1SVY0RllTS1dnQlJCVTdLMTNMOFlJdG8xNmNsc3NzMk9IM0w50gGOAUFVX3lxTE9IT0tzS0RHclRxN1ExeVFvRzN3NEgtblRTb3VCN3RPVXFuR040ZUpnekhoMXNwZ1F1ckp3cmozdVQ3QVdIWXBvNjFsM0xsZ2NiTjVpTXJ3aHVmTFozRFNSSFI3ckJvdkN5UGp4Q3BCSHlHSnJZRW5yaVBOTUllQ0RlTnlTRXZuX2J3LUZmbGc?oc=5",
+    "rank": 4
+   },
+   {
+    "headline": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news - AP News",
+    "summary": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news AP News",
+    "source": "AP News",
+    "date": "15 Dec 2026",
+    "tag": "security",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
     "rank": 5
    },
    {
-    "headline": "Saudi Arabia says it will host G20 in 2030 - Reuters",
-    "summary": "Saudi Arabia says it will host G20 in 2030 Reuters",
-    "source": "Reuters",
-    "date": "15 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUJJNDRKYVpicVRGaGJZUi1JbFlvRngzajJJYk5ZZzFDU0pVeFZ2MVhxdmdHLUNsdlNuekxkS3VGOWZSQ0tNM29zR2wyOVJfdURYamxKeGEzcFBreUpQRmNWM255QlZibXNLWVZJdlBYc1o4azlyZXZBeHZ2ZENwR1lWLVIyYzRWNnFaTXhuN09zaUtrUGhYMQ?oc=5",
+    "headline": "Syria, Saudi Arabia to launch joint military training courses soon - Anadolu Ajansı",
+    "summary": "Syria, Saudi Arabia to launch joint military training courses soon Anadolu Ajansı",
+    "source": "Anadolu Ajansı",
+    "date": "16 Dec 2026",
+    "tag": "security",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN0hwakJ0dXZveVh6cFFGQk1Odk8wVl96bXlXdF9HWlJkZWRZOTZHQ3RxaVlEVXhDclEwZ2NRcWVETjBTdDQ1ZEppQnVRSmppM1RTQjZfclRJM01MUEhsYUdvdHdaZDdnN0k4OEVCbjVkeDE1LUgydkFFZ3d1djRXdVlGVjhaQWI0aDZVVkZHQUlvZElRd19CUE1KRkFoMS16VG9jVkpMeHdXNl92UW5udg?oc=5",
     "rank": 6
    },
    {
-    "headline": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news - 95.5 WSB",
-    "summary": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news 95.5 WSB",
-    "source": "95.5 WSB",
+    "headline": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news - The Herald Journal",
+    "summary": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news The Herald Journal",
+    "source": "The Herald Journal",
     "date": "16 Dec 2026",
     "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR0liWW1na2ZiaGlhN3dJdktEMEo3NEJOb0Y4WEFfN1luNUNpSGdnMEVxelQ1cFgxQ0FUU1UxNXFsRHhveHZaZGJTeVRIbWxXdXh3RDNZQzBxd2lOVkxqQmxwQUpzbldjLWJxTmJpaGI3cHVpeW5lb2UzbU4xUUFrVG930gGWAUFVX3lxTE9SNkFmUlg5WXlfVDBkZlpNWVV6NmtYT3kyU0hHNjMxV3NqZ2JXSW9uZlVyZzMtVlRTZ2pVb254X09fSzZENnVra3BJS2dvOG1yMHBJTEFSZmJMZXdESXc4Y01qQV9SVzlfYVI1WEpFTkk4VVlJN0c1U2YwekJtX2JvZHNoWEt2V3dGdmx6U3lwTlBtUHdOZw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPODVNdWtJbjZWN2VjOHNZTlNFcnJmaWZYUFJVT19sX28tak1UQ1cwTzVOZWdjV2ZlS1BYeTFXc3N0ZzI0Qk1JMGVjYkJFUkZHMklra1ZtNTFkWU04QmYwQVFyLU9DVEJRRjJmQ05VZGdwV0xQMGNNMmQ0RTNYN3BUV2dzRDU3S2NNOU9oSnJGZGRtc0tVNnlrbWxDVDdyZmY1MkZVM1NSNmpYbWFqcXZRMU9laWxxZGtsTWxMdDE3ZzdsZnNsY0hiTEpnVF9IdUNEbFhUSnZ2V3ZVcURvSzhnSjJ0RGlTWXg5clBTNTVWX05KV2dlcVUyRQ?oc=5",
     "rank": 7
    },
    {
-    "headline": "F-35 sales to Saudi Arabia, Turkey - Israel Hayom",
-    "summary": "F-35 sales to Saudi Arabia, Turkey Israel Hayom",
-    "source": "Israel Hayom",
+    "headline": "Houthis Claim Six Attacks on Saudi Arabia as Regional Escalation Intensifies - Kurdistan24",
+    "summary": "Houthis Claim Six Attacks on Saudi Arabia as Regional Escalation Intensifies Kurdistan24",
+    "source": "Kurdistan24",
     "date": "16 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORHU2cG5ibXlsN2FaVVJZZnVfbVI2RkpHUm12MVRjbEFIRlpLZGtKMTR6dlhUZWw2akpTRWNNcnlVSTR3Q2xHd2JiWHN0R2VYbEhYZXdZYUlJaHpsLW5TMHdiMnNMZVZJckhST2pkZDhRQzhPTU1CLUNoTGp1TXJhQXY4Y0Z3ZlNxNzhVbUdfblVVaVVnNnlkTg?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejhZUHpQZ09hX1dudTMxSlZyTWFEVFFDZUZDSDRDbEMwQzdhZ01OZ0phUTJkN2cyZEhWalpvMGh2cXBHZmJ1V29ScmtuVGRGdWg4VWZUTjV0VmRuZW9GYXl1Q1k1REZwS2lDdUIxZ0VuZHlrTFk4ODdHTEtuRWhISG5xR0JrcV9EaE1ZN0dObl9kcnNJa3JxSW9DRXNhWW9jXzJDSG5tWkdDSk5KUlF4UHlpSk9QVHNYYzNOZg?oc=5",
     "rank": 8
+   },
+   {
+    "headline": "How could Israeli companies profit from Saudi Arabia’s $24.3 billion F-35 deal? - explainer - The Jerusalem Post",
+    "summary": "How could Israeli companies profit from Saudi Arabia’s $24.3 billion F-35 deal? - explainer The Jerusalem Post",
+    "source": "The Jerusalem Post",
+    "date": "16 Dec 2026",
+    "tag": "economy",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTd01mUGFBSnI2b0ROczEyb0dGNG56R3dWeWo2Wi1SZjBEeE9jVDFsVGMyWWVtNTlhZ3F1d0d2V2lUNVFWcW5fSkhiR1JmSjB3aHViYlhKYnduVlh1?oc=5",
+    "rank": 9
    },
    {
     "headline": "Syria says joint military training with Saudi Arabia to begin soon - The National",
@@ -2602,24 +2619,15 @@
     "date": "16 Dec 2026",
     "tag": "security",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPajYzZWx1SjI2NU45MHRkaFFpd1FKbHFIUGxwODUwdExXaXlnWVMwam9zQm44a1dJelhzTldGR3hPYUtmdy1HSW9pcnltNVFRSkNvOFdUTzd3VWpTRDE0ZUhqZUYxZEhubXlQYUtqX3ROQy1seG1vdkdISzEweHRadEZOLVAxRFdsc0ozblZqd20zSjhoQU8wQlU0ejJjeFRxTThfMDA2M3U3aGZ3bHhHM2NHamFHZHpKNHlKTw?oc=5",
-    "rank": 9
-   },
-   {
-    "headline": "Saudi Arabia, US move ahead with $24B F-35 fighter jet sale: What to know - Al-Monitor",
-    "summary": "Saudi Arabia, US move ahead with $24B F-35 fighter jet sale: What to know Al-Monitor",
-    "source": "Al-Monitor",
-    "date": "15 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLUJvMEVWOE1CdVNDMFlBTjVTWGxkMWRvWWQ2MzJTNlYzdFZERjRIMTlkWERpdEFISFJ2cUJuai1TRjhSaHJmMmthLUUxcEJWWVkzMjQ0dGdKSl9CbTlBX0doTV9CbXNZc3M3YmVCUEZpTERNWkNaM2s1ZEVhSzZBaGc3VHFfSk1xeHZRNDVfOVF6dmc4UGROOXI2YWdiR0Noell5QzlBMGhWcTA?oc=5",
     "rank": 10
    },
    {
-    "headline": "السعودية تتولى رئاسة مجموعة العشرين وتستضيف قمة قادتها في 2030 - عكاظ",
-    "summary": "السعودية تتولى رئاسة مجموعة العشرين وتستضيف قمة قادتها في 2030 عكاظ",
-    "source": "عكاظ",
+    "headline": "الرياض تؤكد التزامها بمبادئ حلف مكة الدفاعي - العربية",
+    "summary": "الرياض تؤكد التزامها بمبادئ حلف مكة الدفاعي العربية",
+    "source": "العربية",
     "date": "15 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yaF9pTWxTdU5zYXlPaDgzdmo1ZUtIMXNaMk94N2g0Q3p5NlhmMUF3YnVLLXJpa09rRUNweElWeWRzZUlNTFg5NnNTUUk0SGRjMEHSAVRBVV95cUxNMW1MN0ktMTRHbmtwMDhqX0N3bTRaelVuQkIxbjV5TjlJM1lQNGdSU3lUYm81WHZyR1R5ZlEydE5hN01yM0pqOTRCZGh3X3JpV0JjUXc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOY3ZuUjY3VEhES3hEZVczSGlZUEVTQXYzOElNT0otSnpSQ2dyWl9OSC1JN1JORzA5aWtoOUpUSmVoN0NRUlI1aDlDUkw4RGR5YUo2MmJtLWIweVZGRU5nYVp0anczSHl1aU5PNE9KZ2JVRDVEazlOajNZbDVha09RYjliWEVrc1NDUHVudHdvU3dyUnJBSFA0azRqQTFpa3JMb3FnTlhOdG9yZ3NKajFnS2t1WVY4QTFQZzBkZUpQbndDQWljZnZHcC16TUczcHlPRUdWTnZxVF9UdEgwQkxBdkMydy1RMFhldVI4cE9GSllkVTZEdUktTUtxWnVtdWxHVEp2d2VIaU9CcDh4eGV6WEZqdHFpWFhZd3E1aUVhRXZqdFlzSzJxWjU2NmFXMjVOekxqSENjdFRITU5taEllQTVuZGFDVER1akxONmlOdzRwbVJhUXdUMWdUaDJLZDYwR0NoZEJjSFoyQlc3dE9UejVKQmlBcE5IV3hjTkdKUWhqMzRKS25zYmNrVWZTSWfSAZQDQVVfeXFMT2o2akJPSzFiUE1hWnJQR1NGM294NjJLU1RzS2pSRGlKRmYxZERBakpKdzBNZ0NzaFVJZ2tOQXo3MUhXQnZtZ2pBcHhWYmNWVUVGQ09KOF90UjNHVWVteG1RTC0yOEJHNkRZVmpsQnZuWTVTWFVkTFhkZ3B2cXRsOTlIZ01rb0RheHR4T0xwdDZWX1h0UmxqUmlqMXh0WVZvVnZmMHViblMzUlVWMklpTFM5ZG1OblU2Ync3bGxFMUR6dXJVRXRfNXlybUQyZGRrY0hBczVJd2VQY0JOSkRmdHp2VFZrX21pRlBWNmNVY2hSMUVTakkwdUpsYVRwSVYyem1aTERYUXBfV1g0bGtzcFZHVGFvZndIMHFKdHBsZWwzczNmWWxTVGp3WUVxRzdGWlRhNEx6alhDbWszXzNTUFBwWkxyUWNKTkVpdEhhRXZVSXJ5b2o0MUYwZXpwQW50NFFSQjhfMEpwbnR0Q0RCTnBwaEU3aW9YOWNDZ0xiRWxLek0xOGRQTjYyWW0walNJOF9idnU?oc=5",
     "rank": 11
    },
    {
@@ -2641,22 +2649,13 @@
     "rank": 13
    },
    {
-    "headline": "رئيس مجلس القيادة الرئاسي وقائد القوات المشتركة يناقشان تطورات فجر اليمن - العربية",
-    "summary": "رئيس مجلس القيادة الرئاسي وقائد القوات المشتركة يناقشان تطورات فجر اليمن العربية",
-    "source": "العربية",
-    "date": "15 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMi3ARBVV95cUxPRzM0LXRfaFpKQnZFaXNabjIyVUh2WU5wUjZ2UkdTcXZwNnZsU3k3NTVnTU82X2NDbmphbnowWlJNM0VXZEFFWFBYdkpCOHVzd1dvd3FsNk5mb09ucV9FQ0lYcWZQVjdJZjRSUDR1a2VteTNsakRSVElzTFpEX2dGMEpObEJ6Q3BheGROTTJQR2JPQlI0MFUxVUI5cF9QV012Qng0TWI3Xy1PZ1c0UW5MUF9aYWNqRDk4eE55a0o2NlR1d2lPdFcyQ2tWdE04ampndk1qYm9mOW0yOVVlcVRXeEVNMHc5V0dzUDVkb0k5Y29IZEF5aWJYWGhkZ05ZcWduUFRZaEY0T2NranB0NWpDNFNHeHNvM0J3VzBtTVYxQU9meHN6aWZtN1hJdl92bEpNandUaFZCeHRlVlJYMEhLeFk1TEYtd0c5cVBnbUVYRGdSaEl1REdoY0ZxRGZXVnVzVVd5TG8yWlFISDRMSW1BUWJHZnZoV2E0YTA0OHFPdDdqTGtDS1FOUHFPdTNQdzNXTmNwMFBUdDN1UVVGX2hBeU9LUkh4bWRQX3ZMQjhnbHItU0F0YmthUHlrNkNOOFRqM05uWnR5NjRWMVFtRXVXVkxmcTVDMGxOV2hudHY2QmRnUWpPem80SHRxS2xEWVRpVUdWeW5hNFgtbEJrWHJlR21PM09yWlBUNGNTNTBPWXhCSnlhdVBuQWJiSE5MWEFLTXkzUDJ3WDBBbXhxelpQRDlfOEdNS3luOG90SU9MWmNyM3hTMFlVNGNmcU1qV19NVVE4WXA5TllJWU1k0gHiBEFVX3lxTE5QZUs5Q0dMc1hwdlBnaEplYnRjQ0tQZjJMZmIyeEVsTXQ3ZXZrd1gxTzdVd2JKSEVUdk02SDhCcjRPSHRpemdWU19uVDUtbHdCRFdpdWtYN0ZOV0wyODg1eHBFY2RCXzBPT3hDV281TU5JVzU4S3p4RVFNWEFfVWdqc1hqaE9LZnVHRm4yQ0RyTnZDOHF0Y2pWX3hnNXUyZm1Gc2NQcVVndThQNzQyaXJ4MExBUmUzMDVoMEJ2bFluZ3oxTTBXZUVSaTlxdk9OZnMybU1vUXlRdVQzMVVHMW1WSkRXQWJ6NUFaS1NCNjFGMnNjcV9aMVVLdnN5N3RZZmk1MG5yR3JWYzAwN2tKeFdqZkptYUFxaE9MTGFjZWVjRGNIYm5BX1N0aDVoZE5XQ01xTnJoRHRfdXJmU2dpd3ZPamNHTjc4bHdpcEhsSk5ZV0xubl9LWWFrY2ZscnF0dTZUM1EwX1otQkd0RHZGZVB1bkdFZzhJMnloQm9HSGlUSklZOFFtMm9udWtBcTJWWlVKemhKVk9iT2pEXzFLNG5fM3l0alo5dlNtWnpGMzBCV05oT3FxdTFjaTEyUWxwbXc2WjJuV0dCLVFIazhOWmp1aWlDdVVndUNwNzk4NXJYd2oxRWJoVXFhWHh2T2k1T2g5bkJ1ZWljQUxqQkFWWHNRaE82UTVmLVZxTExjdW90OXN1REFibTJGSHBaVEY3NTRqa3E5OHZRNUxKa1NvS0poNzVqRzhrSVNvQkJCRWRidGJYYjdZQlQ3X0JYTzFMZFFzTTBDQmRxQkFCaTdEVS1IT3c?oc=5",
-    "rank": 14
-   },
-   {
     "headline": "من الحقول إلى الموائد: كيف تعيد الهند والمملكة العربية السعودية صياغة مفهوم الأمن الغذائي - alyaum",
     "summary": "من الحقول إلى الموائد: كيف تعيد الهند والمملكة العربية السعودية صياغة مفهوم الأمن الغذائي alyaum",
     "source": "alyaum",
     "date": "15 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMi1wZBVV95cUxPOG1FWXNGRnQxVzZmRlhvT1dyUkJCQ0J3cm5vZ1EzVHltODVFSExlamk5WnRHV2xRdzlOVjdaSW1MV1g0NlNjNDhSV0U5ZkxOeFFncm01Um1xQ3hrTEhQOTRadVA0U05FWDVPZjJuT3VCNkJBaTZZSWxPSkI1NFdUbjhpQUxzRi1iQUlhc0YxUEtha1RxNC03Uk0zQWpaelZLaE1TejVOVDV0bVNVek1uRjJIRHkyZ01mQjVpUjdxSzRSaHNuTm1nbjFYV1JtdlFBWGNNbW82b2IwWGNKd3lRTmlFUWN6WU8xeThLQTV1bFpsTHc0bXFXQW1XNnIzZk1zU0c4dDRBTmNZZjNRSUFpaXFLYzlnY215eTViMEVadHEzVDBlcEFtTG5YbkpHSTVZUlQ1dnlyakFyc3pSSzM2UnhTQ25Lam9xbDJ6RWpFMlJjVzlzOWIycE1TUXRtLWZPLXJlS1RrelF1cnNOZUN0UGRMaWVjQzFDMnBJcS0tdkZ5ajJMb21LYTdKMmoyLUs1WmpCMUM3T0paZkpWVzBFLUdfbVNFUm9kbDFmSnhaallDa2ZwZW1fbE5vSFYwZnVlTHlBZXppWi1BWk1ndlhpeHd1VE1vRWZXRUpEbGU2cE9fbTZ4QlNFT1MtYWF1T0lzaGc4WnFNd1dVUXpTSzhWV3NCVW95MDRfWDVOTjB3aDJZVVVBZkRabXpMNzNtRXROVFIzaVktbEpkb054Vmk2bkFUUEZTa2o0NUs4NzluQU9BMGtoRlBVZWVsdkVWTUJ1MHQyRmlGWnFyaWZPSG80UFR5WGxzb1FaVkoyUXVUbVNXdzVSd0tGQW9qNURtdDVDNmFZYnUwejdSckx3WlpKNFlfRmVsTk1kWTB0R3huWGRZbV9Jcnk5cFdBZHV2V2dsRC0wcVlGRUV1a3I0TUJqSXlkbllyQ1YzamExeDR5NjVRRy1RWW95eUF5SExfM0hjYWFXQ2dva1duenR2a1hWRk13aTdZUUlITm5jSUVSQWtDYmlZM1Q3cjZxdXZ0ckdMS0hYTjdVQWpMX28yTURTVHdrQXNBVkJjZnlpMjQ0ZmpXSHNpWnExc0h6bnZkVHVaOWNsVVVWXzFWNDh6OEpPVjZ1amxWMG_SAVNBVV95cUxNUzdraU5vOE9sa0JzRTB2NUxpTGI0dU94Rl9hR3pGOEk1bXNDUTYwbVZKZk5CT0pFSUs0dVlkWU5KQWVHRzRLNTUwaklvQU1lWF83MA?oc=5",
-    "rank": 15
+    "rank": 14
    },
    {
     "headline": "السعودية في «العشرين»... ثقل اقتصادي وحضور في صياغة أجندة العالم - الشرق الأوسط",
@@ -2665,6 +2664,15 @@
     "date": "15 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxPb1ZfNDdQQ3B0N3Y2Y1lMZ2NmYmxrbGJzeWh4QkpnbWtOMXl5dmZaYy1nYWJZWDBocklhT1lKQjVEM1lNWDEyWnVtRHAzd2hLUGdUUzdfQ2YtdE1lX2ZONFJZdWllS1VLSlM4OVBSaEJXY0pkWWFWcDdFUlZleENpZ09fazRrZDR6aHhlUWF2ekJkNVMxUy1iczBIMWxDbUQ0b0NIZHA4N0VEdDZUekZmT083VHM5dmRmY1Z4Sm5xQ1NobFVlWU9PU3VHdGZkaTc5ZWNMWVlKX1N0Y0JZNGJ3NGhRSEwxOWdpOVJsendqbFVia1gxaER0eERGRmE5NC1wSTFsa3R1ZXppUlhEZFphM0V6UXJBMXFoUUxmdVRkYUxoMFBqSnB6NDFZZFR1dFRzTDNBZ2J1RzVTdGJPRFcyOHFaTEdVeFdvWTFtU18zNFV1N0tjbUxwTkhkRzE2OEVFbXBudWQxS0xuZldldWF3UFRDVXJEWG9ZY2hLZVI1Z2o5SUx3ZHRRTHJuaUo3UTliREhqc2g1MlUxWndDUDU2ZXZVZnFIeFJWa2NTUzdlNTNSazRuWVVnTFV0Z00xSFJVZXlaUGxHOEJ4M2RaVGRIekRVdzJYYkV5T3h2WDNBeGZqeEF5YVdPLWtOcUNZMGV3S1M0U2VvWGJpLTBPUHBBSWQ3NXZKVEJ6TmVhSGVseU80N291NzlHcE5Rcm9kZw?oc=5",
+    "rank": 15
+   },
+   {
+    "headline": "المملكة العربية السعودية ترحب برئاسة واستضافة قمة العشرين فى 2030 - بوابة الأهرام",
+    "summary": "المملكة العربية السعودية ترحب برئاسة واستضافة قمة العشرين فى 2030 بوابة الأهرام",
+    "source": "بوابة الأهرام",
+    "date": "16 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LdGh5X3NGWDRlYU5ON1FfeXBRdmtEbmxvY3lEMllkM1BLWmxabjZDbGJEQk5PRjFyOWI0ajJPbEJNZW5vaVQtb0RONklyUTNfNnlJODlB?oc=5",
     "rank": 16
    },
    {
@@ -2677,21 +2685,21 @@
     "rank": 17
    },
    {
-    "headline": "جلالة الملك المعظم يبعث رسالة خطية إلى سمو ولي العهد رئيس مجلس الوزراء بالمملكة العربية السعودية الشقيقة - Alayam.com",
-    "summary": "جلالة الملك المعظم يبعث رسالة خطية إلى سمو ولي العهد رئيس مجلس الوزراء بالمملكة العربية السعودية الشقيقة Alayam.com",
-    "source": "Alayam.com",
-    "date": "15 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tNVpNZ3hFT1dGMHNFYnB3d29FMUIyZFE5Q2g4QWx3X2dJem5pcU1idi1zSkczWVhDWlNvZDdsRXdHS0pma0xObnBXWWlVYm0xTmQxSVF6NDhZZ2RhSWhKQVZWMA?oc=5",
-    "rank": 18
-   },
-   {
     "headline": "السعودية.. حين تختبر الاعتداءات صلابة الدولة وتماسك منظومة الأمن الخليجي - جريدة الجزيرة",
     "summary": "السعودية.. حين تختبر الاعتداءات صلابة الدولة وتماسك منظومة الأمن الخليجي جريدة الجزيرة",
     "source": "جريدة الجزيرة",
     "date": "16 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRZXNEZ3oza0JTSHQ5VUZZZVpRZzhJNHpaTE1oNkNPZERHMlY3bFI1NnNmWU1HVU5PWEItTGR2OUJ5Q1ZKNkZlVjlEVHRuRnJPMDNQWS1QUzlYWWU3?oc=5",
+    "rank": 18
+   },
+   {
+    "headline": "السعودية تستضيف قمة مجموعة العشرين للمرة الثانية في تاريخها عام 2030 - www.hiamag.com",
+    "summary": "السعودية تستضيف قمة مجموعة العشرين للمرة الثانية في تاريخها عام 2030 www.hiamag.com",
+    "source": "www.hiamag.com",
+    "date": "16 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMisgRBVV95cUxPaVowMTRfYmVyM295ZENNT01XdlUwLVhkd2JVeElmLVZ0SG5scHlRZkdIYnMxUTNtM3k3d2E2NlpONkJKUzdTMHZpOV9Xek5hNm1qejRSYzRoVnVaamVERjBDaWZRbUF5OF9EbUlpc1ZMZmNjcTBRV3VpeUcxcE1HaUV3WFdLQWNLRHZXSXhvRzlrQnRQeXdnbG5yYTBoSW10ellUbjBuUDJjd2wtYW1vemc5c3BmYmY2aHhsSHhCMTVZNkRHaGxwR2lUb2pnUHFUeWlocjJ4YlNVQWc1eHlxMnJxV1l4V0R1QkhiS1F4MnlCZ21ncmJVcFBBVjZORXRJSmJOUlQ2Rll5S2FJTVpIQzQ1MGY5SXp6NERkRnAtRzdSZWpvTlRlZWhQZ1JLUHNlQTN1R1lUYXFXRHVwVmk5dURfYzh6cHVka3M3RGE4YU42WFlXckdhTjlPal9OZHByaVlqeW0wZkE3WEFqcnlYVVRYY0VYOUVLUDk5WDJZOW5rMTBLeDZmSjVfVGx5c25KTmJnSndGUlA0X1ltcFdrT1R3czhOMmlJZEdCSDA0QXdYTVhxQ1BleWZmM01PVTFpVl9Ed0pDQWNrTzFpMENNejJublRTeWRZLXdiUFRGbHNmMXJaNy1zcnctOUwtSjJrNF9DSzhDbWMycDdpbDlsVUVfR1hFd3RaNFlqUmdsS0VnYmFobHhwVm9zNDRtc3A4YjdYUUY5MXJTZUlmZWxuQktB?oc=5",
     "rank": 19
    },
    {
@@ -2733,13 +2741,22 @@
     "rank": 23
    },
    {
+    "headline": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news - 95.5 WSB",
+    "summary": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news 95.5 WSB",
+    "source": "95.5 WSB",
+    "date": "16 Dec 2026",
+    "tag": "security",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR0liWW1na2ZiaGlhN3dJdktEMEo3NEJOb0Y4WEFfN1luNUNpSGdnMEVxelQ1cFgxQ0FUU1UxNXFsRHhveHZaZGJTeVRIbWxXdXh3RDNZQzBxd2lOVkxqQmxwQUpzbldjLWJxTmJpaGI3cHVpeW5lb2UzbU4xUUFrVG930gGWAUFVX3lxTE9SNkFmUlg5WXlfVDBkZlpNWVV6NmtYT3kyU0hHNjMxV3NqZ2JXSW9uZlVyZzMtVlRTZ2pVb254X09fSzZENnVra3BJS2dvOG1yMHBJTEFSZmJMZXdESXc4Y01qQV9SVzlfYVI1WEpFTkk4VVlJN0c1U2YwekJtX2JvZHNoWEt2V3dGdmx6U3lwTlBtUHdOZw?oc=5",
+    "rank": 24
+   },
+   {
     "headline": "Dentons advises Mihad on its strategic investment in TGCC Middle East - Dentons",
     "summary": "Dentons advises Mihad on its strategic investment in TGCC Middle East Dentons",
     "source": "Dentons",
     "date": "16 Dec 2026",
     "tag": "economy",
     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLVpXUmtMWm1MV3NWR09lbG9mekZUTHQ4d295c2tTOXozdWt5c19tOVJNNmg1dW1oSEFESzhRNVJkZDBQaV9la0Fkd3ljSExRUFZPTGZZejI5SV9hMklqcW5NWkFKUnBIN3RlbDh3SmZRNmtuczRqQTRONU9NZlB5ZFAtTDZMQnNyTGF6dGFsU21fM2I2N1hmMU1VZHJKM0prb3ZnZXFka19WTkJpN3FOVV9DZVhsSTR4NUNpU2FaRmhLSG0wOEtjQW9SYk9LRTA1QlFBQUNHZ2s4WWFzS1VNSjBRODRmOWc?oc=5",
-    "rank": 24
+    "rank": 25
    },
    {
     "headline": "Saudi Arabia to host 2030 G20 leaders' summit | Middle East News - Yeni Safak English",
@@ -2748,25 +2765,7 @@
     "date": "16 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUnAxT2NQeWVvSEE1VlFRWHlaSEFaOTJxSkduWDVieGZMMVRsUVE0Z1NEZ3VHSU44WjRWa2VoSE9ia0JTZDFKcnVxLWNROTUwbUd3THkwc3phOUl1bnUwQ2t5YnF2akliZk1LUXNEbFF4ZThzODNadFM4TWdad1YwTXdWOUhSVUlDbjNR?oc=5",
-    "rank": 25
-   },
-   {
-    "headline": "Israel's new Prime Minister Gadi Eisenkot stirs hopes and reservations in the Middle East - DW.com",
-    "summary": "Israel's new Prime Minister Gadi Eisenkot stirs hopes and reservations in the Middle East DW.com",
-    "source": "DW.com",
-    "date": "15 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT1k4V2Iyb0RaNUNBdE03MEYzeVRNR1NTSjNZZnRKTnE5VHpFRnF5dHJfcTFNZ0wtRTFnT05rQjNtRmotX1lrYnQ1WDBjRW5qUTJtZWw2Q29EcXpGLV9wclM5azgzQzRVVktGMURSR1pyVldBVF9Ic2JHdmU5OGVJZjVicGhGcmZzMWtzbjdaSFhUcC1TMGlvS0liRkh0OENh0gGgAUFVX3lxTFBrdnRxajJNa3Rpb1Frb09nSld0bUNrWXRwTkJqNjdYbzRQV2xVN1E5QzhHQnc4OGlZZG10UVNrVnN3Y0twWjFQVHhRRTBCRTVnUlRyNHh2bHhnZW5xZm90U2ZsR19hamVPdTltRDE0Y1ZKTTZKTzQzTVZTRXNoNE1tSVZxcVJhX2E1bFNMSHQ4N2tHWkdrc2xpb0F0RTFacTc?oc=5",
     "rank": 26
-   },
-   {
-    "headline": "«بوينغ» لـ«الشرق الأوسط»: السعودية تعزّز موقعها مركزاً عالمياً للطيران - الشرق الأوسط",
-    "summary": "«بوينغ» لـ«الشرق الأوسط»: السعودية تعزّز موقعها مركزاً عالمياً للطيران الشرق الأوسط",
-    "source": "الشرق الأوسط",
-    "date": "14 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMi1ARBVV95cUxQc1BQUDlYUk1IZTU5Y2tIT3hkeEJlRVNNWUgzcGpzMXRjcnBEVDJ6b2RyU25LVTQ5UEpvTnVRWGhvc0JkUjlRWGpPUVB0ZENxdFNFX3NLNFZmcnp3Um5GdXhsTGJtQTQ3U3BwT2Rnc1BidUFFQ3ljcmdtVy1JRDF2S2FDVTF2MFU4WkdNTmNaYUJNbVJCd0t0V2d5LTM5RENzR0ZMdXZOVkYxbkhINXFfcUxYZVRCQTRKdG5HY3d2c1hEeEpkVHp1T1ByU3JLdG41WW96VklFOXJkOE5JdGE5NXN3VzNja3lTOF9zZzRMOUlPLThfVlRMU2NrVTlEX1hXYnY4MmhvMzV0QXpJOHU4ckpqdEFnXzB2MUtHT29zNW15VHpiWmtCZnI4MWptZFRXQnlOWE1ETGxGMXU4OGVjT0hvcURodHNaZGlYQXZVRTlITy1YNzM3c2hGR2Q5enZhUHMtNG5WdVJzN3RDLWphOFFLc0FKaDdlOGRRMjVpQzZRYl9VcmRFY0ltdzVPY1M0LVhOMHJMZ1k1ckIyejhjMmtGRjlQMHFwc2NFdUU0cmpKZXlESUxYcWVKb3paLW9rb01DSTBKX2NvaHY5Nk50NEczUEtIVms5SzFGc1BBZUhaR0JvWjJZcFRLMGY1el8tUzJqdWRmb1I3d1NJclJIU0dTVVpCYmZ1SmEwcjhOQ2hJU1pPWVozRDF0Q25SYndsYjB3RHRDVk9kYU9USDBLaGtkZzJZU0k1cHFHbVh6X0FiVURpMVRGZDJ4b2VjdXlYSjNGeg?oc=5",
-    "rank": 27
    },
    {
     "headline": "«السعودية للشحن» لـ«الشرق الأوسط»: الذكاء الاصطناعي يرفع كفاءتنا... ونعد لمضاعفة الأسطول - الشرق الأوسط",
@@ -2775,6 +2774,15 @@
     "date": "15 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMivwVBVV95cUxORTBja3hneUJCRUxFWkJVODNqUXdUaWhHdkpsYUgtWVg3OTFIVHVoc29raGVlV2pSb3RwNjNvbkN0MlhQOVh2V1ptVTR3dzJkZFRlOU81OGR6SFhPeDVTTVhjVWVHTG10VUFQd280NUZndkdLTkFxN2NwUUx1TUVpajBrc0ZEVTdjbzNvWFNZTFFXVVNPUlVZcG1ERWNFaTVodEpmSG1Wc25LWVRiVlVTTnpLVlNkMDI4VDFveDAydkh0ekxwRkJCVVN1eGZFZmVXRjJ3NGVobGJLVlI1ZzU4anVMaGNfa0wySG04NW02QlpNamIycE9Md1pNcVVsUERBU3RQQ3A4X0ZBUTRxck01N1B2OXFvN0Y1ckJSSEJhSUVCT1VvZGtWZnRjV1lYbUMtYU5SNW5DODFTNEkxamN3bEw3bTZlYWFZaFdQQUxQQWFJa0tFeWNzcmtzOXlYblNVQU5Lb1NkQWkxODVtSUl1WUR4X25iQjhlZ1NJWnJzaHFZNlZiMlpTQllsOGpvcENWV0dGbkZuSzVyTTlfSGdUQ2ZkeTF3OTVGYmdrdWN4ZDdBeEMxWXE5TW81eVBoMDdGTVhMaVZHUll3X21CN0I5b3JjVWtaWnU1T0VJb1MzSmo1bk94Y2pONVdrbTNPVHVQeWtqN19QYTVTQkRwMHVidDFTenkxbkVxRkdJdGlXX3hXWGI3OTBNTDFUc0t1QWp5OTB4cG5vcy1qOUt6SFBKbFBuQlNVRHFEVEhPNFlHZlA3dXVadlNqTF92OElLdWZfazJBNkdwSUFsMVJWNXA4NkRCRlprWVFBd3YyWWRNRnJXV0tPanpET3NhanJDSWpOQUItU1JJU2FfX2k1U2dsUjJtbnphaWNNRWp5blRTTU5JakI1S1ZpQ1NaeDZObDBpSklyN3lMclV0V3YyYjhF?oc=5",
+    "rank": 27
+   },
+   {
+    "headline": "السعودية تتصدر مجموعة العشرين في توجيه رؤوس الأموال إلى الخارج - الشرق الأوسط",
+    "summary": "السعودية تتصدر مجموعة العشرين في توجيه رؤوس الأموال إلى الخارج الشرق الأوسط",
+    "source": "الشرق الأوسط",
+    "date": "16 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxPTEI5VDk5TGd0aXVoa29kTjJpel8yaUIxWmNsWTh5bGUzWnN6bGd6RVFVclVrMWRaemdWX0JTZ3dHZjRLei1IUExzQWRZUGdZaDJVeWZIdDVIeDZxMXBzZjRoMWtqdU5JRkREYkRHTnhlZUJpUjRPdHVBdFVnSHFKUmxROHpLdTZUMms4NDl0ZS1Ga1Q2Y0RpQlZXV1BqNjBMTjRrbEtFaUljaUVMVVhCcTh6dVBoc3JtcDdXRHF1ZmNHWmdSN3ZWZzFVSl9xMXRSdTZXNHM2b0g5Qk14UjBjY2FHUWhCTEJyMEZzWjd6YlpleHlMUUplQnhfMy1xOGM2Yy01a1R5eEZTYXhJRk81VnpLZ3FzODVFbnBJRzJPbTFBYVhZQ0xueldzSGUxMEtLZ0VReTVUaDJBaWdXYURVOGZnWjgxYVdRckpoSzFlSzhoRjBteHBxUk5aN2N6N1oyZlY2QzhrQTB6YlpoODBtUFVOVTh1N0oxQzZ2VEVoQ3liSzc1ZDFfaHBjS21meTFDdGlGZXJJVDNDZFY1Q0ZYMU5oS082b0ZQbEZWWmp0VzlEckhJa1k3M1Y1aU1WUGVwbzJCU2s2UTcxTXNpRy15b1FYQWEyQXVsOFBqb3dmeEJ6dGZIckRsZlZ3d3Q3TFY2MlhlQUpQYmIxTGFXTTRueWFYajRPZ2hucU5fcm9BLVZBeHIwYUxDMlBjOG80VkhjVzByS2ttRnRZcF9rNmlZR2R4aU1jdw?oc=5",
     "rank": 28
    },
    {
@@ -2832,12 +2840,12 @@
     "rank": 34
    },
    {
-    "headline": "السعودي سلطان اليامي يتوّج بذهبية الفردي الآسيوي للتنس - الشرق الأوسط",
-    "summary": "السعودي سلطان اليامي يتوّج بذهبية الفردي الآسيوي للتنس الشرق الأوسط",
+    "headline": "مؤشر السوق السعودية يتراجع 1.16 % في التعاملات المبكرة فاقداً 114 نقطة - الشرق الأوسط",
+    "summary": "مؤشر السوق السعودية يتراجع 1.16 % في التعاملات المبكرة فاقداً 114 نقطة الشرق الأوسط",
     "source": "الشرق الأوسط",
     "date": "16 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxQcmE0bFh3TTdJbVdjSjI5RUl6ZTllanBfWEhnWnVWWU1PSkJ4NUFzQlpPRXJXZElXaThRbjVOUHhSOTVoTFlLUnZuTmtnYVptOXdUcXIzYW5DM18tQTh4VUZQOVBrd1loNWgyQWxWVWJmVEdBb19KTHBEMktRR2plWnYyel9ULVJzbklGbkVHOUhSVDc5RVp2UEVCUkFhRE41eXVMdC14eFZuWVBUajM0TmFXQTZnOHA5T0VrN2xWNTh5UXpvUEtnUlJHT195azdXZTcyWU5kaUtJZ3NUQzR1R1dfUEloNmlwMThwZjVMd0N6TTRoRlB2R2pDYU1FaU90LXBKd2VnaWswRWh2Qlp1Wm9SdXlpVkg4X1VuckZydEMtQ25TVkoxbXBmX3JjWlRRdHdNaUxISjJIcy1mX2NpemtlN2dURFdlMlhyZzVIUHhWb1NZWnJPWnBudlJhRnVSclFWbGJxM1BrcVVQbF8zRFB1MUhaanZaeWYxUkVzR0RDbHdyck9YRE9lYW5TLUQ4LXNKS3ctSllEYkhZMFBIbmk3SzBISkVzR2w2U0k3NzNLTXJ5M3d5aExWekx2a3BmWHBzak5lSWhGZHlhUFNYcFRURVJwMnlPMXZzNEkwR1lwTHRVZWl5elluRy1abVRJTWduS1lUbDc3VGRYYmhtQ2tyRnBzX3BBTFV2dkZsVW5hcjJhZ0tDTmRQeG16Q3hvbk1jU1Q0YzNGQlh2ZDZEVUZxOU10VUh6M1dWLUliM2hnYnpyLUs3UU9vVU92THppU0FMMDNR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxQT0xZQl8wbW1VN1J5UkNZSktrbXdkYXJ2NzRPUXY4RlA1U2FmWlpWWkJoMVdZYlNVY2g3ZDcxcHdjcDh1MkhOOGdHUkFOZC1QMFhrQzdKQjgtYkNNQlpDdURkekRfRm01S2RRa1d3a3J3dnktUnNnR0w4MjNtQUtJSHJuVFFuZWl6TUpLaUJrLWFQZVRGMW5VQXpoV0dMX3FLdW9VRk5QSVI0aUZPTnZPRXJWTnkwMTlkWkZtaW5FWEtyajR1aDZlY2hxRFgtOENsOWlyVXJNOXgyWTdKaEFBRDl2TVRhV004eHBaRG04RmpuUXlyMXJvQ0RPWUJnU2ZLdFpCbWNCeDZnZ3M4czNOcmlFSE9UZ0RxQlJLYldBbW5UdmNNUUtRQ3M1ZTBvWTJ2Zk5HYnBJcVE0SWZjRC03eXJ4TlVaTDIzU2IxME1MdDdESU9zZzhHcW1XNTkwbFNYUEJudk54NUlJRDJWSFdxdU5xb3JLM3ZKMURlNktlZlBkNDl3RWZjeG5xaXNRR1UwZzhZRTFrVGlacWFmWnEyRmQ1ZXVJUWRCWXJ6ZVoxRDVodEJjMUx2QVZlaW5pem5wYmJwUEtnTGNwQVhxNERCblc5MFQ4Qkt6VldKai13VlAxc3RpellzQnZwbGkzVm5TX0tIWXAtUGJ4R1ZuLVlIU3VtRG5tSDVnbHYzTDRJWjFZRS0weG1wdE9hZENpaE9iUkpqelQzRy1YR0tEY04w?oc=5",
     "rank": 35
    }
   ]
@@ -3854,38 +3862,6 @@
    "last_seen": "2026-12-16T02:00:29.726062+03:00",
    "peak": 500
   },
-  "സൗദി അറേബ്യ": {
-   "first_seen": "2026-12-15T14:00:29.341526+03:00",
-   "text": "സൗദി അറേബ്യ",
-   "count": 100,
-   "started": "2026-12-15T13:30:00+03:00",
-   "lang": "other",
-   "cat": "General",
-   "news": {
-    "title": "'നിരാശ': അന്‍സാറുല്ലയ്‌ക്കെതിരെ സൗദി അറേബ്യ സഹായം തേടുമ്പോള്‍ ഇസ്രായേല്‍ സാധാരണവല്‍ക്കരണത്തിന്...",
-    "url": "https://www.thejasnews.com/latestnews/disappointment-saudi-arabia-wants-help-against-houthis-as-trump-presses-israel-normalisation-278032",
-    "source": "Thejas News"
-   },
-   "source": "google",
-   "last_seen": "2026-12-15T16:00:24.624487+03:00",
-   "peak": 100
-  },
-  "বাংলাদেশী টাকা": {
-   "first_seen": "2026-12-15T14:00:29.341526+03:00",
-   "text": "বাংলাদেশী টাকা",
-   "count": 100,
-   "started": "2026-12-15T13:20:00+03:00",
-   "lang": "other",
-   "cat": "General",
-   "news": {
-    "title": "দেশে আজ যে দামে বিক্রি হচ্ছে সোনার ভরি",
-    "url": "https://www.kalerkantho.com/online/business/2026/12/15/1780684",
-    "source": "কালের কণ্ঠ"
-   },
-   "source": "google",
-   "last_seen": "2026-12-15T15:00:26.676544+03:00",
-   "peak": 100
-  },
   "حصار": {
    "first_seen": "2026-12-15T15:00:26.676544+03:00",
    "text": "حصار",
@@ -3934,54 +3910,6 @@
    "last_seen": "2026-12-15T16:00:24.624487+03:00",
    "peak": 200
   },
-  "جامعة القصيم": {
-   "first_seen": "2026-12-15T15:00:26.676544+03:00",
-   "text": "جامعة القصيم",
-   "count": 200,
-   "started": "2026-12-15T14:00:00+03:00",
-   "lang": "ar",
-   "cat": "General",
-   "news": {
-    "title": "جامعة القصيم تفتح التقديم على 15 برنامج دبلوم عن بُعد",
-    "url": "https://sabq.org/article/74lw3w4",
-    "source": "صحيفة سبق الإلكترونية"
-   },
-   "source": "google",
-   "last_seen": "2026-12-15T16:00:24.624487+03:00",
-   "peak": 200
-  },
-  "thiruvananthapuram international airport": {
-   "first_seen": "2026-12-15T15:00:26.676544+03:00",
-   "text": "thiruvananthapuram international airport",
-   "count": 200,
-   "started": "2026-12-15T13:40:00+03:00",
-   "lang": "en",
-   "cat": "General",
-   "news": {
-    "title": "NSG, Kerala Police conduct joint counter-hijack drill at Thiruvananthapuram airport",
-    "url": "https://www.thehindu.com/news/national/kerala/nsg-kerala-police-conduct-joint-counter-hijack-drill-at-thiruvananthapuram-airport/article71810845.ece",
-    "source": "The Hindu"
-   },
-   "source": "google",
-   "last_seen": "2026-12-15T16:00:24.624487+03:00",
-   "peak": 200
-  },
-  "pif fund managers framework agreements": {
-   "first_seen": "2026-12-15T15:00:26.676544+03:00",
-   "text": "pif fund managers framework agreements",
-   "count": 100,
-   "started": "2026-12-15T13:20:00+03:00",
-   "lang": "en",
-   "cat": "General",
-   "news": {
-    "title": "PIF partners with 18 fund managers to facilitate investment in Saudi real estate",
-    "url": "https://www.arabnews.com/business/pif-partners-with-18-fund-managers-to-facilitate-investment-in-saudi-real-estate-3016428",
-    "source": "Arab News"
-   },
-   "source": "google",
-   "last_seen": "2026-12-15T15:00:26.676544+03:00",
-   "peak": 100
-  },
   "sydney sixers vs brisbane heat standings": {
    "first_seen": "2026-12-15T16:00:24.624487+03:00",
    "text": "sydney sixers vs brisbane heat standings",
@@ -4029,22 +3957,6 @@
    "source": "google",
    "last_seen": "2026-12-15T17:00:29.747465+03:00",
    "peak": 200
-  },
-  "മമ്മൂട്ടി": {
-   "first_seen": "2026-12-15T16:00:24.624487+03:00",
-   "text": "മമ്മൂട്ടി",
-   "count": 100,
-   "started": "2026-12-15T14:00:00+03:00",
-   "lang": "other",
-   "cat": "General",
-   "news": {
-    "title": "സീരിയലുകളിലെ നിറസാന്നിധ്യമായ സുന്ദരി, സിനിമയിൽ തുടക്കം മമ്മൂട്ടിക്കൊപ്പം; നടി രാജി.പി.മേനോൻ ഇപ്പോൾ എവിടെ?",
-    "url": "https://www.manoramaonline.com/movies/movie-news/2026/12/14/actress-raji-p-menon-acting-career-journey.html",
-    "source": "Manorama Online"
-   },
-   "source": "google",
-   "last_seen": "2026-12-15T16:00:24.624487+03:00",
-   "peak": 100
   },
   "التحالف": {
    "first_seen": "2026-12-15T17:00:29.747465+03:00",
@@ -5533,17 +5445,17 @@
   "adelaide strikers vs sydney thunder": {
    "first_seen": "2026-12-16T13:00:46.561549+03:00",
    "text": "adelaide strikers vs sydney thunder",
-   "count": 200,
+   "count": 100,
    "started": "2026-12-16T12:40:00+03:00",
    "lang": "en",
-   "cat": "Cricket",
+   "cat": "Football",
    "news": {
-    "title": "Big Bash League 2026-27 LIVE: Sydney Thunder vs Adelaide Strikers - cricket score & commentary",
-    "url": "https://www.bbc.com/sport/cricket/live/cj20q4ke1vxzt",
-    "source": "BBC"
+    "title": "BBL previews: Stokes vs Warner to start Strikers, Thunder seasons",
+    "url": "https://www.cricinfo.com/story/bbl-previews-ben-stokes-vs-david-warner-to-start-adelaide-strikers-sydney-thunder-seasons-1566504",
+    "source": "Cricinfo"
    },
    "source": "google",
-   "last_seen": "2026-12-16T13:00:46.561549+03:00",
+   "last_seen": "2026-12-16T14:00:37.875633+03:00",
    "peak": 200
   },
   "washington sundar": {
@@ -5565,14 +5477,14 @@
   "persija jakarta vs madura united": {
    "first_seen": "2026-12-16T13:00:46.561549+03:00",
    "text": "persija jakarta vs madura united",
-   "count": 100,
+   "count": 200,
    "started": "2026-12-16T12:30:00+03:00",
    "lang": "en",
    "cat": "Football",
    "news": null,
    "source": "google",
-   "last_seen": "2026-12-16T13:00:46.561549+03:00",
-   "peak": 100
+   "last_seen": "2026-12-16T14:00:37.875633+03:00",
+   "peak": 200
   },
   "icc": {
    "first_seen": "2026-12-16T13:00:46.561549+03:00",
@@ -5582,12 +5494,12 @@
    "lang": "en",
    "cat": "Cricket",
    "news": {
-    "title": "Class Is Permanent : Anushka Sharma Cheers Virat Kohli After 56th ODI Century",
-    "url": "https://www.deccanchronicle.com/entertainment/class-is-permanent-anushka-sharma-cheers-virat-kohli-after-56th-odi-century-2013668",
-    "source": "Deccan Chronicle"
+    "title": "Kohli closes in No.1 ranking following Vizag ODI century",
+    "url": "https://www.icc-cricket.com/news/kohli-closes-in-no-1-ranking-following-vizag-odi-century",
+    "source": "ICC"
    },
    "source": "google",
-   "last_seen": "2026-12-16T13:00:46.561549+03:00",
+   "last_seen": "2026-12-16T14:00:37.875633+03:00",
    "peak": 200
   },
   "mohammed siraj": {
@@ -5621,7 +5533,103 @@
    "source": "google",
    "last_seen": "2026-12-16T13:00:46.561549+03:00",
    "peak": 200
+  },
+  "برد": {
+   "first_seen": "2026-12-16T14:00:37.875633+03:00",
+   "text": "برد",
+   "count": 500,
+   "started": "2026-12-16T13:30:00+03:00",
+   "lang": "ar",
+   "cat": "General",
+   "news": {
+    "title": "طقس غير مستقر في مصر.. أمطار رعدية وانخفاض الحرارة إلى 8 درجات",
+    "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/15/%D8%B7%D9%82%D8%B3-%D8%BA%D9%8A%D8%B1-%D9%85%D8%B3%D8%AA%D9%82%D8%B1-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%85%D8%B7%D8%A7%D8%B1-%D8%B1%D8%B9%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%89-8-%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-",
+    "source": "العربية"
+   },
+   "source": "google",
+   "last_seen": "2026-12-16T14:00:37.875633+03:00",
+   "peak": 500
+  },
+  "حافز": {
+   "first_seen": "2026-12-16T14:00:37.875633+03:00",
+   "text": "حافز",
+   "count": 200,
+   "started": "2026-12-16T13:00:00+03:00",
+   "lang": "ar",
+   "cat": "General",
+   "news": {
+    "title": "مصر تطور آليات تفضيل المنتج المحلي في المشتريات والتعاقدات الحكومية | أموال الغد",
+    "url": "https://www.akhbarak.net/news/details/49611084/4/%D9%85%D8%B5%D8%B1-%D8%AA%D8%B7%D9%88%D8%B1-%D8%A2%D9%84%D9%8A%D8%A7%D8%AA-%D8%AA%D9%81%D8%B6%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%8A%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%82%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%BA%D8%AF",
+    "source": "اخبارك نت"
+   },
+   "source": "google",
+   "last_seen": "2026-12-16T14:00:37.875633+03:00",
+   "peak": 200
+  },
+  "افغانستان": {
+   "first_seen": "2026-12-16T14:00:37.875633+03:00",
+   "text": "افغانستان",
+   "count": 100,
+   "started": "2026-12-16T12:40:00+03:00",
+   "lang": "ar",
+   "cat": "General",
+   "news": {
+    "title": "تقرير أممي يكشف اتساع رقعة المعارضة المسلحة في أفغانستان",
+    "url": "https://www.alarabiya.net/arab-and-world/2026/12/15/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%A7%D9%85%D9%85%D9%8A-%D9%8A%D9%83%D8%B4%D9%81-%D8%A7%D8%AA%D8%B3%D8%A7%D8%B9-%D8%B1%D9%82%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D8%B6%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD%D8%A9-%D9%81%D9%8A-%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86",
+    "source": "العربية"
+   },
+   "source": "google",
+   "last_seen": "2026-12-16T14:00:37.875633+03:00",
+   "peak": 100
+  },
+  "বিজয় দিবস (বাংলাদেশ)": {
+   "first_seen": "2026-12-16T14:00:37.875633+03:00",
+   "text": "বিজয় দিবস (বাংলাদেশ)",
+   "count": 100,
+   "started": "2026-12-16T12:30:00+03:00",
+   "lang": "other",
+   "cat": "General",
+   "news": {
+    "title": "বাংলাদেশের বিজয় দিবস: সোশ্যাল মিডিয়ায় মোদির ভিন্ন বার্তা",
+    "url": "https://www.banglatribune.com/foreign/987730/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%9F-%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8-%E0%A6%B8%E0%A7%8B%E0%A6%B6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2-%E0%A6%AE%E0%A6%BF%E0%A6%A1%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%8B%E0%A6%A6%E0%A6%BF%E0%A6%B0-%E0%A6%AD%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A8",
+    "source": "Bangla Tribune"
+   },
+   "source": "google",
+   "last_seen": "2026-12-16T14:00:37.875633+03:00",
+   "peak": 100
+  },
+  "نيسان سكايلاين": {
+   "first_seen": "2026-12-16T14:00:37.875633+03:00",
+   "text": "نيسان سكايلاين",
+   "count": 100,
+   "started": "2026-12-16T12:20:00+03:00",
+   "lang": "ar",
+   "cat": "General",
+   "news": {
+    "title": "\"نيسان\" تراهن على الجيل الجديد من سيارات \"سكاي لاين\" للخروج من أزمتها المالية",
+    "url": "https://www.alarabiya.net/aswaq/cars/2026/12/14/%D9%86%D9%8A%D8%B3%D8%A7%D9%86-%D8%AA%D8%B1%D8%A7%D9%87%D9%86-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%85%D9%86-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B3%D9%83%D8%A7%D9%8A-%D9%84%D8%A7%D9%8A%D9%86-%D9%84%D9%84%D8%AE%D8%B1%D9%88%D8%AC-%D9%85%D9%86-%D8%A7%D8%B2%D9%85%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9",
+    "source": "العربية"
+   },
+   "source": "google",
+   "last_seen": "2026-12-16T14:00:37.875633+03:00",
+   "peak": 100
+  },
+  "ওয়াকার-উজ-জামান": {
+   "first_seen": "2026-12-16T14:00:37.875633+03:00",
+   "text": "ওয়াকার-উজ-জামান",
+   "count": 100,
+   "started": "2026-12-16T12:10:00+03:00",
+   "lang": "other",
+   "cat": "General",
+   "news": {
+    "title": "ব্যক্তিগত সফরে সিঙ্গাপুর গেলেন সেনাপ্রধান",
+    "url": "https://dailyinqilab.com/national/news/975019",
+    "source": "দৈনিক ইনকিলাব"
+   },
+   "source": "google",
+   "last_seen": "2026-12-16T14:00:37.875633+03:00",
+   "peak": 100
   }
  },
- "lastUpdatedISO": "2026-12-16T13:00:46.561549+03:00"
+ "lastUpdatedISO": "2026-12-16T14:00:37.875633+03:00"
 }
