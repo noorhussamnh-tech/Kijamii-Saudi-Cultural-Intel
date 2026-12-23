@@ -1,5 +1,5 @@
 {
- "lastUpdated": "Wednesday, 23 December 2026 · 20:00 KSA",
+ "lastUpdated": "Wednesday, 23 December 2026 · 20:23 KSA",
  "days": {
   "2026-12-10": {
    "label": "Thu 10 Dec",
@@ -2104,67 +2104,67 @@
     },
     {
      "rank": 2,
-     "text": "#ذا_شفز",
+     "text": "ميندي",
      "cat": "General",
      "pts": 12
     },
     {
      "rank": 3,
-     "text": "الأهلي",
+     "text": "الشوط الثاني",
      "cat": "General",
      "pts": 10
     },
     {
      "rank": 4,
-     "text": "للنصر",
+     "text": "راكان الغامدي",
      "cat": "General",
      "pts": 8
     },
     {
      "rank": 5,
-     "text": "فوز الاهلي",
-     "cat": "Football",
+     "text": "ايمن يحيى",
+     "cat": "General",
      "pts": 7
     },
     {
      "rank": 6,
-     "text": "فوز النصر",
-     "cat": "Football",
+     "text": "كرت مجاني",
+     "cat": "General",
      "pts": 6
     },
     {
      "rank": 7,
-     "text": "#السعوديه_لنا_جونا",
+     "text": "ابو بكر",
      "cat": "General",
      "pts": 6
     },
     {
      "rank": 8,
-     "text": "ايمن يحيى",
+     "text": "#ذا_شفز",
      "cat": "General",
      "pts": 6
     },
     {
      "rank": 9,
-     "text": "البيوت القاسيه",
+     "text": "زكريا",
      "cat": "General",
      "pts": 6
     },
     {
      "rank": 10,
-     "text": "#نهايي_السوبر_السعودي",
+     "text": "فراس",
      "cat": "General",
      "pts": 6
     },
     {
      "rank": 11,
-     "text": "#كاس_السوبر_بالكويت",
+     "text": "محرز",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 12,
-     "text": "نصر منتصر",
+     "text": "ساديو",
      "cat": "General",
      "pts": 4
     },
@@ -2176,43 +2176,43 @@
     },
     {
      "rank": 14,
-     "text": "النصر اليوم",
-     "cat": "Football",
-     "pts": 4
-    },
-    {
-     "rank": 15,
-     "text": "دفاع النصر",
-     "cat": "Football",
-     "pts": 4
-    },
-    {
-     "rank": 16,
-     "text": "كاس السوبر",
-     "cat": "General",
-     "pts": 4
-    },
-    {
-     "rank": 17,
-     "text": "النصر الليله",
-     "cat": "Football",
-     "pts": 4
-    },
-    {
-     "rank": 18,
-     "text": "الاهلي اليوم",
-     "cat": "Football",
-     "pts": 4
-    },
-    {
-     "rank": 19,
      "text": "كومان",
      "cat": "General",
      "pts": 4
     },
     {
+     "rank": 15,
+     "text": "#نهايي_السوبر_السعودي",
+     "cat": "General",
+     "pts": 4
+    },
+    {
+     "rank": 16,
+     "text": "#السعوديه_لنا_جونا",
+     "cat": "General",
+     "pts": 4
+    },
+    {
+     "rank": 17,
+     "text": "#كاس_السوبر_بالكويت",
+     "cat": "General",
+     "pts": 4
+    },
+    {
+     "rank": 18,
+     "text": "البيوت القاسيه",
+     "cat": "General",
+     "pts": 4
+    },
+    {
+     "rank": 19,
+     "text": "فارس عوض",
+     "cat": "General",
+     "pts": 4
+    },
+    {
      "rank": 20,
-     "text": "تركي الاول",
+     "text": "الفرص الضايعه",
      "cat": "General",
      "pts": 4
     }
@@ -2227,11 +2227,11 @@
      "score": 88
     },
     {
-     "text": "#السعوديه_لنا_جونا",
+     "text": "#نهايي_السوبر_السعودي",
      "score": 76
     },
     {
-     "text": "#نهايي_السوبر_السعودي",
+     "text": "#السعوديه_لنا_جونا",
      "score": 64
     },
     {
@@ -2242,13 +2242,13 @@
    "signals": [
     {
      "icon": "📌",
-     "label": "General (13)",
-     "items": "#ذا_شفز · الأهلي · للنصر · #السعوديه_لنا_جونا · ايمن يحيى · البيوت القاسيه · #نهايي_السوبر_السعودي · #كاس_السوبر_بالكويت · نصر منتصر · سالم النجدي"
+     "label": "General (19)",
+     "items": "ميندي · الشوط الثاني · راكان الغامدي · ايمن يحيى · كرت مجاني · ابو بكر · #ذا_شفز · زكريا · فراس · محرز"
     },
     {
      "icon": "⚽",
-     "label": "Football (7)",
-     "items": "#النصر_الاهلي · فوز الاهلي · فوز النصر · النصر اليوم · دفاع النصر · النصر الليله · الاهلي اليوم"
+     "label": "Football (1)",
+     "items": "#النصر_الاهلي"
     }
    ]
   }
@@ -2277,7 +2277,7 @@
   "#الاتحاد_الاهلي": 14,
   "#الهلال_الخلود": 12,
   "انزاغي": 10,
-  "ميندي": 12,
+  "ميندي": 24,
   "فارس عابدي": 14,
   "احمد الغامدي": 12,
   "الحكم المحلي": 13,
@@ -2356,7 +2356,7 @@
   "#شتويه_الانماء": 12,
   "#المواطن_اولويه_القياده": 10,
   "#مجلس_الوزراء": 8,
-  "زكريا": 7,
+  "زكريا": 13,
   "#نينجا_عند_الباب": 6,
   "قول توني": 12,
   "التوازن العقاري": 6,
@@ -2380,9 +2380,9 @@
   "فوز العالمي": 6,
   "سامو كوستا": 6,
   "الهدف الالف": 4,
-  "ساديو": 8,
+  "ساديو": 12,
   "الهدف الرابع": 8,
-  "ايمن يحيى": 14,
+  "ايمن يحيى": 15,
   "علي الالفيه": 4,
   "نواف بوشل": 8,
   "صن داونز": 4,
@@ -2431,12 +2431,12 @@
   "#الوسم42": 12,
   "دوناروما": 10,
   "راموس": 8,
-  "ابو بكر": 7,
+  "ابو بكر": 13,
   "توتنهام": 6,
   "#السوبر_في_الكويت": 6,
   "#DonnarummaOut": 4,
   "الامه الاهلاويه": 4,
-  "فراس": 4,
+  "فراس": 10,
   "رودجرز": 4,
   "علي النهايي": 4,
   "علي الخلود": 4,
@@ -2464,7 +2464,7 @@
   "دفاع الاتحاد": 6,
   "العويس": 4,
   "#بلال_الجهماني_يتيم_قريش": 4,
-  "فارس عوض": 4,
+  "فارس عوض": 8,
   "#TaizNeedsTheWorld": 4,
   "يوسف النصيري": 4,
   "بيريرا": 4,
@@ -2479,7 +2479,7 @@
   "الحكم الهولندي": 6,
   "جواو بينهيرو": 6,
   "ابو مرسال": 6,
-  "فوز الاهلي": 11,
+  "فوز الاهلي": 4,
   "نايف حمدان": 4,
   "مطار القاهره": 4,
   "ديل ماركت": 4,
@@ -2489,22 +2489,17 @@
   "نوره بنت عبدالرحمن": 4,
   "المصلحه العامه": 4,
   "#النصر_الاهلي": 14,
-  "#ذا_شفز": 12,
-  "الأهلي": 10,
-  "للنصر": 8,
-  "فوز النصر": 6,
-  "#السعوديه_لنا_جونا": 6,
-  "البيوت القاسيه": 6,
-  "#نهايي_السوبر_السعودي": 6,
-  "#كاس_السوبر_بالكويت": 4,
-  "نصر منتصر": 4,
+  "الشوط الثاني": 10,
+  "راكان الغامدي": 8,
+  "كرت مجاني": 6,
+  "#ذا_شفز": 6,
+  "محرز": 4,
   "سالم النجدي": 4,
-  "النصر اليوم": 4,
-  "دفاع النصر": 4,
-  "كاس السوبر": 4,
-  "النصر الليله": 4,
-  "الاهلي اليوم": 4,
-  "تركي الاول": 4
+  "#نهايي_السوبر_السعودي": 4,
+  "#السعوديه_لنا_جونا": 4,
+  "#كاس_السوبر_بالكويت": 4,
+  "البيوت القاسيه": 4,
+  "الفرص الضايعه": 4
  },
  "news": {
   "date": "23 Dec 2026",
@@ -2564,13 +2559,22 @@
     "rank": 6
    },
    {
+    "headline": "Saudi Arabia’s Fashion and Beauty Sales To Top $40 Billion By 2030 - The Business of Fashion",
+    "summary": "Saudi Arabia’s Fashion and Beauty Sales To Top $40 Billion By 2030 The Business of Fashion",
+    "source": "The Business of Fashion",
+    "date": "23 Dec 2026",
+    "tag": "economy",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjBCQk44cWlGRVFMaHZQc1NDU0x2SEFDZmlRYTBuanBTNmgwRFlEaXBTZ0RmT091bExVNXh0VExBbS1USC1jMkV0d0RSOXpqUFZ6bW5nNWN0WTNTeVBQVHk3UVdvMVdIWGhaWHFmYkg3STBSVUFTbjJ4MUJWR3RjZWRCdS1xUTJTcjJTS2FMbV9raHdWRnVBYkI5blA2NkRLVmxxY0UxYmlGbmtSSzNuUWJSVFQ3ZU5NVl9N?oc=5",
+    "rank": 7
+   },
+   {
     "headline": "Turkey, Saudi Arabia seek joint production of fighter jets and drones - Turkish Minute",
     "summary": "Turkey, Saudi Arabia seek joint production of fighter jets and drones Turkish Minute",
     "source": "Turkish Minute",
     "date": "23 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1URlpOSUFOM0EzSXZEZGlZQXY4SDFITDJOS3BvcDFTSnNZWXVqY01hSDZfOVhfVUJqLVpnR1Q5aWhvcVlxUXF0aVhMNmpDNW5X0gG0AUFVX3lxTE5SejVtTE5aMFJ2ZldNZkJLc1JGamVlV01TZzRVV0FkQmUtd29fU1VubnBJYzVINWN2c2NubDRHMHV2bHZZaXAwOW03eHJvVnpyblhpdy1leHREb21ZQ1BSNkxQcFhvdTNNNDJvaHdyaF83WFB4WlFFaFVCYU1PU0daLUpza0pjb3d2UlMyZVpsczE3NnJlLUJLSkZxRGcwa3lYOVVrUDBSRTV2c21DNHNYWEMwbQ?oc=5",
-    "rank": 7
+    "rank": 8
    },
    {
     "headline": "State Street Looks to Saudi Arabia’s Wealthy to Drive Expansion - Bloomberg.com",
@@ -2579,7 +2583,7 @@
     "date": "23 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRVN0SWdPWENQWm8zR016Y0lsaHFBU0JrZWRNY0ZRaWpCNENyNFJpb2w1RHVKd09MZVZocnNINXgzVEpSajgzSWFLQkcxRjdGYU13Mk9nUDA4N1J6UXptVENxV3cyWW02bzhPUVNzdkJzU0xocUluVzdsN2dYc25idW5kQTA1ZUpYYWxEZkVNZGpJTzlQeGN3ZG5yb3J5WWNZMG5MM2x2cnlQWGUyWEk1RjZpTkI?oc=5",
-    "rank": 8
+    "rank": 9
    },
    {
     "headline": "Security Alert: U.S. Mission Saudi Arabia – December 22, 2026 - U.S. Embassy & Consulates in Saudi Arabia (.gov)",
@@ -2588,15 +2592,6 @@
     "date": "22 Dec 2026",
     "tag": "security",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM3dzQWxyVVFZcE1GOS1jeXpycTR4QUdZNlg0Rk94NUsxRTJaamVrRS10WFEzMWtpb0FRNEpsM1VwREFoSTJiZEVCWl9FaE1BeF9BeFF0RDV5bGRoUGxaQXFENXVscjJiaFdaN1JueWFtSllYSUxZai1JdVhDTFVPMzhHZWVQbU9MUkE?oc=5",
-    "rank": 9
-   },
-   {
-    "headline": "US approves possible $12bn missile warning system sale to Saudi Arabia - Middle East Online",
-    "summary": "US approves possible $12bn missile warning system sale to Saudi Arabia Middle East Online",
-    "source": "Middle East Online",
-    "date": "23 Dec 2026",
-    "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTjRsTnhiUW1oZWxhR0YzM0JSN1Z4Tjk0NDFSYjA0SHdIOHVZUS1NVmRuVjVjUExzTnByWHJtbnJwZFZzUFBkX3pPWG1ZdnlzNFNfRGJwRmhZZEZZemZvNmo4b1FBZjVydmVGaW1WSkhNNXVFY2ljZS1ONzZMQ1VqcjRJR0hzOUxLQnRlRzRkWnE1OThFSGQzZkRxdlBEek0tRUE?oc=5",
     "rank": 10
    },
    {
@@ -2889,7 +2884,7 @@
  "_apify": {
   "google": "2026-11-24T13:59:49.897794+03:00",
   "tiktok:tried": "2026-12-17T22:00:32.200369+03:00",
-  "tiktok_direct": "2026-12-23T14:00:40.872817+03:00"
+  "tiktok_direct": "2026-12-23T20:23:41.496423+03:00"
  },
  "google": {
   "date": "23 Dec 2026",
@@ -3136,6 +3131,21 @@
     "rank": 16
    },
    {
+    "text": "rakan khalid al-ghamdi",
+    "count": 2000,
+    "started": "2026-12-23T19:10:00+03:00",
+    "lang": "en",
+    "cat": "General",
+    "news": {
+     "title": "Al-Ahli, Al-Nassr Set for Saudi Super Cup Final Showdown in Kuwait",
+     "url": "https://www.spa.gov.sa/en/N2762999",
+     "source": "وكالة الأنباء السعودية"
+    },
+    "source": "google",
+    "peak": 2000,
+    "rank": 17
+   },
+   {
     "text": "غزل المحلة ضد المقاولون",
     "count": 1000,
     "started": "2026-12-22T20:50:00+03:00",
@@ -3148,7 +3158,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 17
+    "rank": 18
    },
    {
     "text": "clint eastwood",
@@ -3163,7 +3173,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 18
+    "rank": 19
    },
    {
     "text": "كلينت إيستوود",
@@ -3178,7 +3188,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 19
+    "rank": 20
    },
    {
     "text": "محمد بن سلمان",
@@ -3193,7 +3203,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 20
+    "rank": 21
    },
    {
     "text": "صحة",
@@ -3208,7 +3218,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 21
+    "rank": 22
    },
    {
     "text": "هجوم جوي",
@@ -3223,7 +3233,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 22
+    "rank": 23
    },
    {
     "text": "رئيسة الجهاز الرئاسي اوزباكستان",
@@ -3238,7 +3248,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 23
+    "rank": 24
    },
    {
     "text": "مباراة اليوم",
@@ -3253,7 +3263,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 24
+    "rank": 25
    },
    {
     "text": "الكويت",
@@ -3268,7 +3278,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 25
+    "rank": 26
    },
    {
     "text": "عجمان ضد الوصل",
@@ -3283,7 +3293,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 26
+    "rank": 27
    },
    {
     "text": "ثمانية",
@@ -3298,7 +3308,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 27
+    "rank": 28
    },
    {
     "text": "al nassr",
@@ -3313,7 +3323,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 28
+    "rank": 29
    },
    {
     "text": "كورة",
@@ -3322,13 +3332,28 @@
     "lang": "ar",
     "cat": "Football",
     "news": {
-     "title": "التجديد ليس أولوية.. رودريجو يجهز مفاجأة مدهشة لجماهير ريال مدريد",
-     "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%8A%D8%B3-%D8%A7%D9%94%D9%88%D9%84%D9%88%D9%8A%D8%A9--%D8%B1%D9%88%D8%AF%D8%B1%D9%8A%D8%AC%D9%88-%D9%8A%D8%AC%D9%87%D8%B2-%D9%85%D9%81%D8%A7%D8%AC%D8%A7%D9%94%D8%A9-%D9%85%D8%AF%D9%87%D8%B4%D8%A9-%D9%84%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF/bltdbeffa961e02a9da",
+     "title": "إنريكي يرد على هجمات مورينيو.. ويستبعد العودة إلى برشلونة",
+     "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%95%D9%86%D8%B1%D9%8A%D9%83%D9%8A-%D9%8A%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D9%85%D9%88%D8%B1%D9%8A%D9%86%D9%8A%D9%88--%D9%88%D9%8A%D8%B3%D8%AA%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%95%D9%84%D9%89-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9/blt90967417f78164f3",
      "source": "Kooora"
     },
     "source": "google",
     "peak": 1000,
-    "rank": 29
+    "rank": 30
+   },
+   {
+    "text": "طائرة",
+    "count": 1000,
+    "started": "2026-12-23T20:00:00+03:00",
+    "lang": "ar",
+    "cat": "Culture / Society",
+    "news": {
+     "title": "اختراق جوي من الشرق.. فنلندا تسقط مسيّرة مجهولة",
+     "url": "https://www.alarabiya.net/arab-and-world/2026/12/23/-%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D8%AC%D9%88%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D9%81%D9%86%D9%84%D9%86%D8%AF%D8%A7-%D8%AA%D8%B3%D9%82%D8%B7-%D9%85%D8%B3%D9%8A-%D8%B1%D8%A9-%D9%85%D8%AC%D9%87%D9%88%D9%84%D8%A9",
+     "source": "العربية"
+    },
+    "source": "google",
+    "peak": 1000,
+    "rank": 31
    },
    {
     "text": "fenerbahçe - 24 erzincanspor",
@@ -3343,7 +3368,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 30
+    "rank": 32
    },
    {
     "text": "supercoppa italiana",
@@ -3358,7 +3383,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 31
+    "rank": 33
    },
    {
     "text": "صحيفة",
@@ -3373,7 +3398,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 32
+    "rank": 34
    },
    {
     "text": "ملكية",
@@ -3388,7 +3413,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 33
+    "rank": 35
    },
    {
     "text": "الضمان الاجتماعي المطور",
@@ -3403,7 +3428,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 34
+    "rank": 36
    },
    {
     "text": "اصاله عن محمد منير",
@@ -3418,7 +3443,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 35
+    "rank": 37
    },
    {
     "text": "warriors vs mavericks",
@@ -3433,7 +3458,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 36
+    "rank": 38
    },
    {
     "text": "mohamed mounir",
@@ -3448,7 +3473,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 37
+    "rank": 39
    },
    {
     "text": "حكم",
@@ -3460,36 +3485,6 @@
      "title": "أول رد رسمي.. هل تم تغيير حكم نهائي السوبر السعودي في ليلة المباراة؟",
      "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%94%D9%88%D9%84-%D8%B1%D8%AF-%D8%B1%D8%B3%D9%85%D9%8A--%D9%87%D9%84-%D8%AA%D9%85-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D8%AD%D9%83%D9%85-%D9%86%D9%87%D8%A7%D9%8A%D9%94%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%81%D9%8A-%D9%84%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/bltfdab882f2862dd29",
      "source": "Kooora"
-    },
-    "source": "google",
-    "peak": 500,
-    "rank": 38
-   },
-   {
-    "text": "نجم",
-    "count": 500,
-    "started": "2026-12-23T15:40:00+03:00",
-    "lang": "ar",
-    "cat": "General",
-    "news": {
-     "title": "نجوم تفوق الشمس كتلة بـ100 مرة تكشف أسرار الكون المبكر",
-     "url": "https://www.aljazeera.net/science/2026/12/20/%D8%AC%D9%8A%D9%85%D8%B3-%D9%88%D9%8A%D8%A8-%D9%8A%D8%B1%D8%B5%D8%AF-%D8%A3%D8%AF%D9%84%D8%A9-%D8%B9%D9%84%D9%89-%D9%88%D8%AC%D9%88%D8%AF-%D9%86%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%8A%D9%84",
-     "source": "الجزيرة نت"
-    },
-    "source": "google",
-    "peak": 500,
-    "rank": 39
-   },
-   {
-    "text": "محمد عبد الله الجدعان",
-    "count": 500,
-    "started": "2026-12-23T17:20:00+03:00",
-    "lang": "ar",
-    "cat": "General",
-    "news": {
-     "title": "الموافقة على اللائحة التنفيذية لنظام نزع ملكية العقارات للمصلحة العامة ووضع اليد المؤقت عليها",
-     "url": "https://www.okaz.com.sa/local/na/2282008",
-     "source": "عكاظ"
     },
     "source": "google",
     "peak": 500,
@@ -4979,7 +4974,7 @@
     "source": "صحيفة الرياضية"
    },
    "source": "google",
-   "last_seen": "2026-12-23T20:00:29.557985+03:00",
+   "last_seen": "2026-12-23T20:23:41.496423+03:00",
    "peak": 100
   },
   "لايف": {
@@ -4995,7 +4990,7 @@
     "source": "懂球帝"
    },
    "source": "google",
-   "last_seen": "2026-12-23T20:00:29.557985+03:00",
+   "last_seen": "2026-12-23T20:23:41.496423+03:00",
    "peak": 100
   },
   "ساديو ماني": {
@@ -5011,7 +5006,7 @@
     "source": "Goal.com"
    },
    "source": "google",
-   "last_seen": "2026-12-23T20:00:29.557985+03:00",
+   "last_seen": "2026-12-23T20:23:41.496423+03:00",
    "peak": 100
   },
   "al nassr vs al ahli": {
@@ -5043,7 +5038,7 @@
     "source": "العربية"
    },
    "source": "google",
-   "last_seen": "2026-12-23T20:00:29.557985+03:00",
+   "last_seen": "2026-12-23T20:23:41.496423+03:00",
    "peak": 100
   },
   "كووورة": {
@@ -5054,12 +5049,12 @@
    "lang": "ar",
    "cat": "Football",
    "news": {
-    "title": "حقيقة مزاعم استبعاد برشلونة من دوري أبطال أوروبا",
-    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D9%85%D8%B2%D8%A7%D8%B9%D9%85-%D8%A7%D8%B3%D8%AA%D8%A8%D8%B9%D8%A7%D8%AF-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%85%D9%86-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%94%D8%A8%D8%B7%D8%A7%D9%84-%D8%A7%D9%94%D9%88%D8%B1%D9%88%D8%A8%D8%A7/bltb5d1580419cc2e97",
+    "title": "مطلوب في برشلونة.. آرسنال يحصن نجمه رسميا بعقد طويل الأمد",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%81%D9%8A-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9--%D8%A7%D9%93%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D9%8A%D8%AD%D8%B5%D9%86-%D9%86%D8%AC%D9%85%D9%87-%D8%B1%D8%B3%D9%85%D9%8A%D8%A7-%D8%A8%D8%B9%D9%82%D8%AF-%D8%B7%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D9%94%D9%85%D8%AF/bltf20fc5f40f0e167a",
     "source": "Kooora"
    },
    "source": "google",
-   "last_seen": "2026-12-23T20:00:29.557985+03:00",
+   "last_seen": "2026-12-23T20:23:41.496423+03:00",
    "peak": 200
   },
   "كورة": {
@@ -5070,12 +5065,12 @@
    "lang": "ar",
    "cat": "Football",
    "news": {
-    "title": "التجديد ليس أولوية.. رودريجو يجهز مفاجأة مدهشة لجماهير ريال مدريد",
-    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%8A%D8%B3-%D8%A7%D9%94%D9%88%D9%84%D9%88%D9%8A%D8%A9--%D8%B1%D9%88%D8%AF%D8%B1%D9%8A%D8%AC%D9%88-%D9%8A%D8%AC%D9%87%D8%B2-%D9%85%D9%81%D8%A7%D8%AC%D8%A7%D9%94%D8%A9-%D9%85%D8%AF%D9%87%D8%B4%D8%A9-%D9%84%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF/bltdbeffa961e02a9da",
+    "title": "إنريكي يرد على هجمات مورينيو.. ويستبعد العودة إلى برشلونة",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%95%D9%86%D8%B1%D9%8A%D9%83%D9%8A-%D9%8A%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D9%85%D9%88%D8%B1%D9%8A%D9%86%D9%8A%D9%88--%D9%88%D9%8A%D8%B3%D8%AA%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%95%D9%84%D9%89-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9/blt90967417f78164f3",
     "source": "Kooora"
    },
    "source": "google",
-   "last_seen": "2026-12-23T20:00:29.557985+03:00",
+   "last_seen": "2026-12-23T20:23:41.496423+03:00",
    "peak": 1000
   },
   "الهلال والنصر": {
@@ -5125,7 +5120,71 @@
    "source": "google",
    "last_seen": "2026-12-23T20:00:29.557985+03:00",
    "peak": 1000
+  },
+  "اليمنيين في مصر": {
+   "first_seen": "2026-12-23T20:23:41.496423+03:00",
+   "text": "اليمنيين في مصر",
+   "count": 200,
+   "started": "2026-12-23T20:10:00+03:00",
+   "lang": "ar",
+   "cat": "Politics / Diplomacy",
+   "news": {
+    "title": "مصر تفرض ضوابط جديدة لدخول اليمنيين اعتباراً من يناير 2027",
+    "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/23/%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7-%D9%85%D9%86-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D8%B6%D9%88%D8%A7%D8%A8%D8%B7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D8%AF%D8%AE%D9%88%D9%84-%D9%88%D8%A7%D9%82%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1",
+    "source": "العربية"
+   },
+   "source": "google",
+   "last_seen": "2026-12-23T20:23:41.496423+03:00",
+   "peak": 200
+  },
+  "طائرة": {
+   "first_seen": "2026-12-23T20:23:41.496423+03:00",
+   "text": "طائرة",
+   "count": 1000,
+   "started": "2026-12-23T20:00:00+03:00",
+   "lang": "ar",
+   "cat": "Culture / Society",
+   "news": {
+    "title": "اختراق جوي من الشرق.. فنلندا تسقط مسيّرة مجهولة",
+    "url": "https://www.alarabiya.net/arab-and-world/2026/12/23/-%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D8%AC%D9%88%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D9%81%D9%86%D9%84%D9%86%D8%AF%D8%A7-%D8%AA%D8%B3%D9%82%D8%B7-%D9%85%D8%B3%D9%8A-%D8%B1%D8%A9-%D9%85%D8%AC%D9%87%D9%88%D9%84%D8%A9",
+    "source": "العربية"
+   },
+   "source": "google",
+   "last_seen": "2026-12-23T20:23:41.496423+03:00",
+   "peak": 1000
+  },
+  "محمد سيماكان": {
+   "first_seen": "2026-12-23T20:23:41.496423+03:00",
+   "text": "محمد سيماكان",
+   "count": 200,
+   "started": "2026-12-23T20:00:00+03:00",
+   "lang": "ar",
+   "cat": "Football",
+   "news": {
+    "title": "النصر السعودي يحبط خطة مانشستر يونايتد في ميركاتو الشتاء",
+    "url": "https://www.eremnews.com/sports/ig8k5n5",
+    "source": "إرم نيوز"
+   },
+   "source": "google",
+   "last_seen": "2026-12-23T20:23:41.496423+03:00",
+   "peak": 200
+  },
+  "rakan khalid al-ghamdi": {
+   "first_seen": "2026-12-23T20:23:41.496423+03:00",
+   "text": "rakan khalid al-ghamdi",
+   "count": 2000,
+   "started": "2026-12-23T19:10:00+03:00",
+   "lang": "en",
+   "cat": "General",
+   "news": {
+    "title": "Al-Ahli, Al-Nassr Set for Saudi Super Cup Final Showdown in Kuwait",
+    "url": "https://www.spa.gov.sa/en/N2762999",
+    "source": "وكالة الأنباء السعودية"
+   },
+   "source": "google",
+   "last_seen": "2026-12-23T20:23:41.496423+03:00",
+   "peak": 2000
   }
  },
- "lastUpdatedISO": "2026-12-23T20:00:29.557985+03:00"
+ "lastUpdatedISO": "2026-12-23T20:23:41.496423+03:00"
 }
