@@ -1,5 +1,5 @@
 {
- "lastUpdated": "Friday, 25 December 2026 · 09:00 KSA",
+ "lastUpdated": "Friday, 25 December 2026 · 10:00 KSA",
  "days": {
   "2026-12-12": {
    "label": "Sat 12 Dec",
@@ -2117,13 +2117,13 @@
     },
     {
      "rank": 5,
-     "text": "#تطبيق_سنترال_نفخر_به",
+     "text": "christmas",
      "cat": "General",
      "pts": 7
     },
     {
      "rank": 6,
-     "text": "christmas",
+     "text": "#تطبيق_سنترال_نفخر_به",
      "cat": "General",
      "pts": 6
     },
@@ -2147,19 +2147,19 @@
     },
     {
      "rank": 10,
-     "text": "رونالدو",
+     "text": "الممر الشرفي",
      "cat": "General",
      "pts": 6
     },
     {
      "rank": 11,
-     "text": "الممر الشرفي",
+     "text": "اليوم الفضيل",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 12,
-     "text": "اليوم الفضيل",
+     "text": "اليوم المبارك",
      "cat": "General",
      "pts": 4
     },
@@ -2171,44 +2171,44 @@
     },
     {
      "rank": 14,
-     "text": "اليوم المبارك",
-     "cat": "General",
-     "pts": 4
-    },
-    {
-     "rank": 15,
      "text": "اليوم الخميس",
      "cat": "General",
      "pts": 4
     },
     {
-     "rank": 16,
-     "text": "1 يناير",
-     "cat": "General",
-     "pts": 4
-    },
-    {
-     "rank": 17,
+     "rank": 15,
      "text": "مشاعل بنت عبدالعزيز",
      "cat": "General",
      "pts": 4
     },
     {
-     "rank": 18,
+     "rank": 16,
      "text": "الاردن",
      "cat": "General",
      "pts": 4
     },
     {
+     "rank": 17,
+     "text": "1 يناير",
+     "cat": "General",
+     "pts": 4
+    },
+    {
+     "rank": 18,
+     "text": "جيب رانجلر",
+     "cat": "General",
+     "pts": 4
+    },
+    {
      "rank": 19,
-     "text": "نور مابين الجمعتين",
+     "text": "قصر المربع",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 20,
-     "text": "السمو الملكي الاميره",
-     "cat": "Politics / Diplomacy",
+     "text": "رياض الجنه",
+     "cat": "General",
      "pts": 4
     }
    ],
@@ -2237,18 +2237,13 @@
    "signals": [
     {
      "icon": "📌",
-     "label": "General (17)",
-     "items": "#يوم_الجمعه · #انيس_مطلب_الشتاء · #تطبيق_سنترال_نفخر_به · christmas · #٢٠٣٠_بلا_نقاب86 · هوم فايبر · جواو · رونالدو · الممر الشرفي · اليوم الفضيل"
+     "label": "General (18)",
+     "items": "#يوم_الجمعه · #انيس_مطلب_الشتاء · christmas · #تطبيق_سنترال_نفخر_به · #٢٠٣٠_بلا_نقاب86 · هوم فايبر · جواو · الممر الشرفي · اليوم الفضيل · اليوم المبارك"
     },
     {
      "icon": "⚽",
      "label": "Football (2)",
      "items": "#النصر_الاهلي · النصر"
-    },
-    {
-     "icon": "🏛️",
-     "label": "Politics / Diplomacy (1)",
-     "items": "السمو الملكي الاميره"
     }
    ]
   }
@@ -2260,7 +2255,7 @@
   "الشمراني": 8,
   "الحكم المحلي": 7,
   "جواو": 24,
-  "رونالدو": 12,
+  "رونالدو": 6,
   "العمري": 6,
   "كاراسكو": 18,
   "اندرسون": 6,
@@ -2479,8 +2474,8 @@
   "#الوسم47": 8,
   "#انقذوا_ماتبقي_من_الرايد": 7,
   "هوم فايبر": 12,
-  "christmas": 12,
-  "قصر المربع": 6,
+  "christmas": 13,
+  "قصر المربع": 10,
   "القصر التاريخي": 6,
   "راشد الماجد": 6,
   "ادواردو": 4,
@@ -2496,16 +2491,16 @@
   "#يوم_الجمعه": 14,
   "النصر": 10,
   "#انيس_مطلب_الشتاء": 8,
-  "#تطبيق_سنترال_نفخر_به": 7,
+  "#تطبيق_سنترال_نفخر_به": 6,
   "#٢٠٣٠_بلا_نقاب86": 6,
-  "الممر الشرفي": 4,
+  "الممر الشرفي": 6,
   "اليوم الفضيل": 4,
   "اليوم المبارك": 4,
   "اليوم الخميس": 4,
   "مشاعل بنت عبدالعزيز": 4,
   "الاردن": 4,
-  "نور مابين الجمعتين": 4,
-  "السمو الملكي الاميره": 4
+  "جيب رانجلر": 4,
+  "رياض الجنه": 4
  },
  "news": {
   "date": "25 Dec 2026",
@@ -2538,21 +2533,21 @@
     "rank": 3
    },
    {
+    "headline": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news - RiverBender.com",
+    "summary": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news RiverBender.com",
+    "source": "RiverBender.com",
+    "date": "25 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iVFNvZHV0OVFTUENZMUFfMGg2LWN6X2NEUTJqR3FZZ3h2SkR2Sk40T25jcm43WGhLbkxBVjh1M3N3aVo5VHRib3R0cEpWVDV4X0xDVF9Rd3oyODBjRG9ydk56RzR6Z25P?oc=5",
+    "rank": 4
+   },
+   {
     "headline": "Dakar Rally Leaves Saudi Arabia for 2027, Returns to Africa - Rider Magazine",
     "summary": "Dakar Rally Leaves Saudi Arabia for 2027, Returns to Africa Rider Magazine",
     "source": "Rider Magazine",
     "date": "24 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT2dPY1dIaUVFZVk3TmRreGpOVnZDSzFLSVNLeWtpMDVzbnFqTjlCeXhRT21VMkNZcUxfLVJTWGNNMEFFaDR6RGdWbWJzS2d3Tks4S0hySFk0Y3NqcGhUZElLbThtNXdiSG5JMUZaWjg5YnVIN00tWWlxcm9fVUVxcmsyUEN4Y0F1NUgtTFBn?oc=5",
-    "rank": 4
-   },
-   {
-    "headline": "Chinese Film Night in Jeddah 2026 kicks off in Saudi Arabia - Global Times",
-    "summary": "Chinese Film Night in Jeddah 2026 kicks off in Saudi Arabia Global Times",
-    "source": "Global Times",
-    "date": "25 Dec 2026",
-    "tag": "culture",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0N09CdkhTbnBrbTYxbnhRcTh4WVpfamFNUEtxYUFha1Q2QjdnLTlMX0dETE5sbVotMF9fRFNsalBMeUwxeWF1cy1hTFJXQUZ6S3B3aW0tVjJfY0J1Y0Y1Sjd3?oc=5",
     "rank": 5
    },
    {
@@ -2565,21 +2560,21 @@
     "rank": 6
    },
    {
+    "headline": "Chinese Film Night in Jeddah 2026 kicks off in Saudi Arabia - Global Times",
+    "summary": "Chinese Film Night in Jeddah 2026 kicks off in Saudi Arabia Global Times",
+    "source": "Global Times",
+    "date": "25 Dec 2026",
+    "tag": "culture",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0N09CdkhTbnBrbTYxbnhRcTh4WVpfamFNUEtxYUFha1Q2QjdnLTlMX0dETE5sbVotMF9fRFNsalBMeUwxeWF1cy1hTFJXQUZ6S3B3aW0tVjJfY0J1Y0Y1Sjd3?oc=5",
+    "rank": 7
+   },
+   {
     "headline": "Saudi Arabia, China discuss expanding defence cooperation - TradeArabia",
     "summary": "Saudi Arabia, China discuss expanding defence cooperation TradeArabia",
     "source": "TradeArabia",
     "date": "25 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaXNYSVo2ejk5V1Rjb210TTNvbjhvUWYtbEJ4TXJtNDdBYkllOV8xbVdPNE5YX3JjcElnY1I0bXRzT3RZOXlCTk91X1NraXdJOEpsdUFCQ0szNVF4bndkbWR0QlI1WUZNWTAxdl9yV1ZKRFZvLVUxcDh3emF4Wk8wSkdWWk94cTFsSHAxR2xGdmtFZ091UHU4ZUlsRnM?oc=5",
-    "rank": 7
-   },
-   {
-    "headline": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news - The Killeen Daily Herald",
-    "summary": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news The Killeen Daily Herald",
-    "source": "The Killeen Daily Herald",
-    "date": "24 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOdFVRN3VyeHltR1BTM1N5eEFRMlh4XzR4N1g3b0M3WUtVZ2d0NmxvYjFtbkJRalZWNm85Z0NBTmc5Tnh3d1RtdEI5bDJpclFpaHRXU0RIZzZOUnlUU21WWkwtZWtVLVhIdUJENloySEc5RDd3NzJldGdKTkdSTjVPeFZuZFhTVFc0RldHRy1YQW1WaVlKWHNaTlRNYzZXZGVUZDdYNWxFQ241WkYzcWQ2TnBnMHJ4a3R5VmxCQmxjYm1oVkJ5MGxHUF9hTmx5aXVWUlpYMThDQ0JUVHdpRmsxcVpFc2F1SmFyNG1QWkpXQ0o1VHE5LVZBZklna1Fha3ZRNDNj?oc=5",
     "rank": 8
    },
    {
@@ -2592,12 +2587,12 @@
     "rank": 9
    },
    {
-    "headline": "Attacks hit Gaza and Saudi Arabia as Christmas celebrations start, and other Mideast news - Trentonian",
-    "summary": "Attacks hit Gaza and Saudi Arabia as Christmas celebrations start, and other Mideast news Trentonian",
-    "source": "Trentonian",
+    "headline": "Saudi forces down missile, drones as Houthis claim hits on energy sites - Al Jazeera",
+    "summary": "Saudi forces down missile, drones as Houthis claim hits on energy sites Al Jazeera",
+    "source": "Al Jazeera",
     "date": "24 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMnh0U2pOVUZGXzN3RmtmUkhBaVN4TGVOWmRaZlVsdlJzal9KamFhS1VTa0hKZkZsekNWWUluNEpQQTJmZ3FZdmRFNmRUVkVQQzRvR2t5QkY1cFgxaWtCbmg2cjBEdEpYOUVQczhzdkNSeXBJS0VzWXdReVdHS0h4X0k5MmJfamFnUjdrT3Y5ckJCZ3hTSm9QTWx0YkRGd05xX1dveF82cmJPZnctM3BfeWxNajNNX19YYlMwbmQtdUlqUHlDLVE?oc=5",
+    "tag": "security",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjMwenUwdjlxckc2UjRuUldjNFl4WTI4VjltX3ptVHg5QW9SN255X0VvR0pBdUU1OGVJVmg1XzF5bTlkSjF4RzVLU1VuN3M4aHhsRjVaTnVrLUlabUpraTIwTE9rU2YtVGoxT280UWI1eFpmLXJQVDRwNl91NW51TUswVmRiNmE4YVRXRkJRdFpldVc3czA2RkNNTFVnQWVObkJ6TGlyVjFTTFFvN25ZMXR30gG3AUFVX3lxTE1QT2RNVmNoN2Nnc0taTWRlVHBWV194MjFQRldOWHNUR1NUWnM1UnYxcGhjVGtpTlJxWWJzOWpJWHllV2htVk9PaXBtSWdGemgxXzR5cEV6SVF3SV85TmU5Yi0tODBmTTF3dlZNc1Fva1VFUV9qZ1c4SGotenQtSGNnTzhMYmdUX1ozNnlxaUdGTTFLcmMwb0F1MWVzTDFYVFdqUDBZN2lOZ01HdFNUQklvSl96UXQ1RQ?oc=5",
     "rank": 10
    },
    {
@@ -2619,21 +2614,21 @@
     "rank": 12
    },
    {
-    "headline": "الخارجية السعودية تدين انفجار حي المزة في دمشق - العربية",
-    "summary": "الخارجية السعودية تدين انفجار حي المزة في دمشق العربية",
-    "source": "العربية",
-    "date": "24 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxNM0ZjN1JYQWxYYTUzdmdJd21yNEZ1VkxZbjlJNm5LUkVNZlVaMDlKWVNsTnFfcFJ1aXNEdXZZWkNPZEdDU083Ty1lSTFSR29HbjRVMlRhQVktZTJueUxiYjdFY0R3LXFMYXN4NDAwUDVxbnJPS20wYTFXcTd5MElLX2lKRng4WFc5TEFicFQxbnpERGNVN1FMaFc0b19fMTZPRS1BN1NOTHRzWHdKaVVvbktBYm8yQXFPQWZ4VExwZ3NDUkpvelBOeTljandmR1lWWFNPNkdQdjE1R2diUUs5bFNuUlpDd29fQjl4eXl3d1R0S29TSHZtZEU3VWhaM2h0Q01EM04wUkRRWHlnZUF6b0d2SWZqU1dNZWk0WF9SeTZVb3B1LTE3ZFk4aGwtNnRSalFndWVwbWpUWFJOS1RXYzVFR1J2Q0Q3bzVrNlpKdEd6NjhyZ2c0LWxPbGpUOG82RjJmTDZfTXNpSWY5OEc3akdVZWMyVFZRaV9iVF9xaXlUMDZ5bnUwbHpJcWkycC1GWU5DdFNWTWJpRWZXc081SmU0WGJ6d2FLWE1qVnpmdHYyMGtydUc2SnZ4aEFEQXhiVnNrYjlLRXFSU0VuSTRhLUlEU2xXQ3pnVkxjQlVIRUhKQTFBc0trbzkxdmRFdk9Z0gH2A0FVX3lxTE1rbklwWXdxMUJPcG12djgtWl9ROC1UMGVyZ0RmNjc2c080RnRCT2FfZ19ORkV4R1J5NlNtaG4wcVFjdGwtSzRTS3ExTzMxa014SGhUQmxvaXRtZnpncDVpWlhERnlyMWJ4dl9iTEczNXQ2Y3Job2RxZXlOS3FaNzNKRWJ5ZjN0U1hnTDN5WWF0aUMyZ0QteFpIdjE0Rk1sWlVRRk04VVdiWlo5YXRiRVZVcDBvZFgwRFBVdWlwRWZsTDRqdjVsM3ZpOWVYLWh4NE1aazFrZGU0U2ZJV3NacnhjZF9JZEFfVW9KVVFRSHNTa2JVLWtZTU5iSjg2X0s5MGlyQUZyZ0xkajlhRlRVcV94SzdEMUd5cS03c0tEMjljZFNvRmVaSGxwNEl3MEt2LWhnZU5NOU9MQUl0WkxmTDFhRHRDanhnNGZsTUM3QklhM0dwelBORE5SM1FydnEyeXcyNi1qdHZGc3JrZGdrOVZvckc5amdHOE9iYXNaV2M0cUlUQ0xBOHB0UE5JbGdFckZvVXZTQ1FUOEx1YURoZG1raTVvRXNTYmVuRVktRVBxLWhBdFJ0OGFXZ3NRUUg2d0laeUVWSGFwT0N6S3NuY3NaNF8xTW5SazlPbU00amhTNGlxa0QxUW5FYWI1cF9hUm9UeGQwbEE?oc=5",
-    "rank": 13
-   },
-   {
     "headline": "سياسي / وزارة الخارجية: المملكة تدين وتستنكر الانفجار الذي استهدف حاجزًا أمنيًا في حي المزة غرب العاصمة السورية دمشق - وكالة الأنباء السعودية",
     "summary": "سياسي / وزارة الخارجية: المملكة تدين وتستنكر الانفجار الذي استهدف حاجزًا أمنيًا في حي المزة غرب العاصمة السورية دمشق وكالة الأنباء السعودية",
     "source": "وكالة الأنباء السعودية",
     "date": "25 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE04UGEzZXR2cFhJa21lOXloMFUzQmdyUWRxSGo3TS0wUndYVHZFZVNidmpTVFFhVXBoZm5DRjk4Qm94UXRWVEtIQnBn?oc=5",
+    "rank": 13
+   },
+   {
+    "headline": "الخارجية السعودية تدين انفجار حي المزة في دمشق - العربية",
+    "summary": "الخارجية السعودية تدين انفجار حي المزة في دمشق العربية",
+    "source": "العربية",
+    "date": "24 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxNM0ZjN1JYQWxYYTUzdmdJd21yNEZ1VkxZbjlJNm5LUkVNZlVaMDlKWVNsTnFfcFJ1aXNEdXZZWkNPZEdDU083Ty1lSTFSR29HbjRVMlRhQVktZTJueUxiYjdFY0R3LXFMYXN4NDAwUDVxbnJPS20wYTFXcTd5MElLX2lKRng4WFc5TEFicFQxbnpERGNVN1FMaFc0b19fMTZPRS1BN1NOTHRzWHdKaVVvbktBYm8yQXFPQWZ4VExwZ3NDUkpvelBOeTljandmR1lWWFNPNkdQdjE1R2diUUs5bFNuUlpDd29fQjl4eXl3d1R0S29TSHZtZEU3VWhaM2h0Q01EM04wUkRRWHlnZUF6b0d2SWZqU1dNZWk0WF9SeTZVb3B1LTE3ZFk4aGwtNnRSalFndWVwbWpUWFJOS1RXYzVFR1J2Q0Q3bzVrNlpKdEd6NjhyZ2c0LWxPbGpUOG82RjJmTDZfTXNpSWY5OEc3akdVZWMyVFZRaV9iVF9xaXlUMDZ5bnUwbHpJcWkycC1GWU5DdFNWTWJpRWZXc081SmU0WGJ6d2FLWE1qVnpmdHYyMGtydUc2SnZ4aEFEQXhiVnNrYjlLRXFSU0VuSTRhLUlEU2xXQ3pnVkxjQlVIRUhKQTFBc0trbzkxdmRFdk9Z0gH2A0FVX3lxTE1rbklwWXdxMUJPcG12djgtWl9ROC1UMGVyZ0RmNjc2c080RnRCT2FfZ19ORkV4R1J5NlNtaG4wcVFjdGwtSzRTS3ExTzMxa014SGhUQmxvaXRtZnpncDVpWlhERnlyMWJ4dl9iTEczNXQ2Y3Job2RxZXlOS3FaNzNKRWJ5ZjN0U1hnTDN5WWF0aUMyZ0QteFpIdjE0Rk1sWlVRRk04VVdiWlo5YXRiRVZVcDBvZFgwRFBVdWlwRWZsTDRqdjVsM3ZpOWVYLWh4NE1aazFrZGU0U2ZJV3NacnhjZF9JZEFfVW9KVVFRSHNTa2JVLWtZTU5iSjg2X0s5MGlyQUZyZ0xkajlhRlRVcV94SzdEMUd5cS03c0tEMjljZFNvRmVaSGxwNEl3MEt2LWhnZU5NOU9MQUl0WkxmTDFhRHRDanhnNGZsTUM3QklhM0dwelBORE5SM1FydnEyeXcyNi1qdHZGc3JrZGdrOVZvckc5amdHOE9iYXNaV2M0cUlUQ0xBOHB0UE5JbGdFckZvVXZTQ1FUOEx1YURoZG1raTVvRXNTYmVuRVktRVBxLWhBdFJ0OGFXZ3NRUUg2d0laeUVWSGFwT0N6S3NuY3NaNF8xTW5SazlPbU00amhTNGlxa0QxUW5FYWI1cF9hUm9UeGQwbEE?oc=5",
     "rank": 14
    },
    {
@@ -2711,21 +2706,21 @@
     "rank": 22
    },
    {
+    "headline": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news - Clinton Herald",
+    "summary": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news Clinton Herald",
+    "source": "Clinton Herald",
+    "date": "25 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNdW9FNlFPdXlQbDFfak5PbjhLeFJ4eVlqeGp1R1BvRldfdHh3cG9wRjlNMHVpTkZxVzByQTUxeVk5Zm1MdVlvSE1fNDZlR0RHb0MwZXI5dmlxTEpTNWF2ZWFtVDdjN183ZGZlOUJJN1BfbXBBRXhRRWFNRk5PNi1TZWhsQ3JNWGJJcTZyNURZR2xqV1YxUEtFLTFCUFZvMWRUM2luZHJSTDB1OGtxOTBNYkIxQjlBMV9hWFppSVdPWC0ycndIeVRuLUg4bmtqbzFoUFNqR3d6ejV4djZSbXBBcFNiUDBBejNTQm1naHkyRjhrSkhDeEtHUVZyZjlJRS1senZhR0xHdTIzVVZ1WVlvV051bmFmb3FfWEE?oc=5",
+    "rank": 23
+   },
+   {
     "headline": "Saudi Arabia, Jordan Discuss Developments in Middle East - Fana News -",
     "summary": "Saudi Arabia, Jordan Discuss Developments in Middle East Fana News -",
     "source": "Fana News -",
     "date": "24 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONmRpcU9sV1NNdDhfRlJXSVJaSVFzckpoSVB2UnFkcGQ4TGxWQzRKckdNNWozRlBxWUIyUlZfaXNkNDFJUFhJQXF6RTg2VGpzWV80RjBuTWtrU0JISHBsbUNLMWppYlBYUUtJU0RneENXNWN5ZjJsdDM0SXRMZ0ZlU2Y2LXlrNm1KRlRBOHpwd1Rna3hvYjVkYg?oc=5",
-    "rank": 23
-   },
-   {
-    "headline": "Middle East - MUFG Research",
-    "summary": "Middle East MUFG Research",
-    "source": "MUFG Research",
-    "date": "24 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBraHB4a01Rb0QyZzByMGxMN3hubVpiaUJmcl9kOGJSdVNuemNGckNTMTNTX0trRXA4MEZ4R3pOYWVlbmJfMl9Ga3FEaE9fS281b0hzWnZaRE05NmNPRFQ3VVRXRDZ0VnUzTVdBNFo5TTFCc0YzRUlNYVl3?oc=5",
     "rank": 24
    },
    {
@@ -2738,13 +2733,22 @@
     "rank": 25
    },
    {
+    "headline": "Middle East - MUFG Research",
+    "summary": "Middle East MUFG Research",
+    "source": "MUFG Research",
+    "date": "24 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBraHB4a01Rb0QyZzByMGxMN3hubVpiaUJmcl9kOGJSdVNuemNGckNTMTNTX0trRXA4MEZ4R3pOYWVlbmJfMl9Ga3FEaE9fS281b0hzWnZaRE05NmNPRFQ3VVRXRDZ0VnUzTVdBNFo5TTFCc0YzRUlNYVl3?oc=5",
+    "rank": 26
+   },
+   {
     "headline": "Saudi Arabia’s G20 presidency: Can its neighbours help shape the agenda? - Middle East Monitor",
     "summary": "Saudi Arabia’s G20 presidency: Can its neighbours help shape the agenda? Middle East Monitor",
     "source": "Middle East Monitor",
     "date": "24 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT0lWRXU0UnZ3UDdwYkdHOVRfTUkyZUxoTDZGN3h4dDk2V1ZSV2pWTXhrUjA5QlUteFVPQzluMU1kWVd4MFdoZTdnQ1F3bEpnQXVWTmVpbWEyN1hodHltNHZibFBWZUlBOGFVRzZYR2tRMzNrdnpod0J1TDJkLWMtQlc4MkZZcFFfUDhUcWN2TUVVOG1EalR3WFZ1Yzh3dEhxY25yZXpyNkk0UUVTVnJvSGRWUdIBuAFBVV95cUxOcjlPZmY2cWRfWkFtT1JyNlQySG9HVExJMkJmYUdnbTVwYWd4NUFGWVBndE1QY1R3dFlqaXVXRVBTUjVLcHRVTHdiY0d2SS1odmdDN3Zvc1ZhaVpoMl9INGdmc1kzQmlBRnBSWktBenF6dGJ2Nmg2UEM2S2NwbEppdnR0cjIyZ2J4OVQwQmljRTdOaHJ0TTB6VWZvSzQ3NWs4SGw1UlVMRDBqV0R2eW05VURuUmFJUlEx?oc=5",
-    "rank": 26
+    "rank": 27
    },
    {
     "headline": "Attacks hit Gaza and Saudi Arabia, Beirut Christmas tree replaced, and other Mideast news - Houston Chronicle",
@@ -2753,15 +2757,6 @@
     "date": "24 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUHJMT3ZFeENDdjZrakVib25SNHZVbm9oSTk4WkJvbVJMeFZJWmVjVnlqWVhVSERmTUZuTk5pa0RaQ3RRclNlSjRHR0JTMVJJNXFRNlNRSVMzVHI4SFl5QkRYaUF4NmZjNXRHdk9HRXlkZFowNDF0RnU2X3V3Z0FtSXRaMVdsdkJmalh2ZG5HN09BVjFNUTZDbllWVXBvOXdRbnE0YmFUWHI?oc=5",
-    "rank": 27
-   },
-   {
-    "headline": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news - Henry Herald",
-    "summary": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news Henry Herald",
-    "source": "Henry Herald",
-    "date": "24 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOYnU2SFpSdHVZNzhlWHNnaFFtMGM1T2RwazNqcU9VdTUzZHR3OE1PS0hlOUhIS0FncGZLVnNGWkk0T2pDVld3bnA4dm1uV3paNXJoS0JsOF9ESlRRM2drZzRycmFvbDZXUEYzQlA4d3ZlaF9PYTMxajJSNW1CZ2o1WkZqN0l3N21zc1lrTm91SVlTRlVNSkVwUjl2VWE1bFVfQXR0LVg2RDQtaGM5Yi1USXlNYUpKVVVTVXNCR201QktLSWprTFg1ZHR1UlAyT0VYWWVMWjVrajVRRjJEdjVhWUl4TFlRQk5WbTZteExPc0t0S1RkU21Zem9NOHZwTUh5di13WUNDbk5vSUhYNFhER1NzOW5wUQ?oc=5",
     "rank": 28
    },
    {
@@ -2837,21 +2832,21 @@
     "rank": 36
    },
    {
-    "headline": "السعودية تعزز الاستثمار السياحي بمشروعات جديدة - الشرق الأوسط",
-    "summary": "السعودية تعزز الاستثمار السياحي بمشروعات جديدة الشرق الأوسط",
+    "headline": "النصر «ثاني نادٍ سعودي» يتوج على أرض الكويت - الشرق الأوسط",
+    "summary": "النصر «ثاني نادٍ سعودي» يتوج على أرض الكويت الشرق الأوسط",
     "source": "الشرق الأوسط",
     "date": "24 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPRWZndUF4NmtBTHhHMEhCTEJRaUxOZHNIQzBqWW9jODRCeDBGTW51MWNuLVZBNGNzNjZJOFRWeF80WXBLUlJpa3ZKeXhZODBpSVJvM0J6RTJIMTFLaEFWV0FwUGxpUlpZQVdFTmlfd0RBTGlaaC1tdl9HV05Ia0JIOGNEOHVqalZEcHlZcDJVZkZlSkgzeEhxTkVzQk9pcjZZOUh6WnI5WGlsNmt2dGJOR2gzSWlUd1htS2hXVFh1TUYzVDlkaUxxNXY0NS1IRW1ud2VPUFU5MzVsMHVoUS1zODUtMm0wVTJfc1NIdlNHVERGa3owQ19BU29WTzZQSXVxTHEwdGMyTXJwZ1F2dTF0ZWdxYklTM3ZYUmdIUU93M3hpaGdCZ0xVNXVFWVZSYlBkaUVrbWVWZWdyLUR3T0pPd285X2tsV1RRd0E3Y0o1SzN3RTFwZVZhQ0UzbGx4OFgxTGphaHY1bkxxZ1FwSy1sLTlKN1lDMlFlUjdfNEl6RDZmN283blNMUXRTTnB5TXVvTVdjZ3dKQi13b2pnLVk4bHZsS0RHMGhYTTdUcnRkYk9jRzB4djRDdk5rODAxZmZXZGhmcWlKRkdMY0c0ODB3dQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxPeFJMTzUyc3AzZ2I4TWFIV3g5bTZuV2xCRTlvQUl2V1dqaG91NXYzOUlDMGprMjJzOHZjcUhPd1pKSVZNYTlyY3pzOExzSzRfeFdOTU9OVGxicnBRSlUxRlN3X0ZrU2t4Q3hweS1qTzEzRUJKT1NVaEIzR0k5T3NLQ25kSGlNWmQxTVJoNnBnVklrQXVkVVB0YjRzQUNwbHFQbnFUMUpFUnpPU3hYVHdCb3YtLUFMbWxxdG5ONXNoZlBUeHgyMnFPR0wxNVFYdDVTb2NVNVI3RXJnMkFtXzVPLXlKZDhvMmc3eW0zWnhrQkIxQmZTbGRQY1VxdDVBY2FWNTY4MGJJWUlSOGFfemNETXhPaEcwRHZhYlV0TjVrU0VuRFpBaUdkZDgxckRXYkV4Tnk4RDc3ZTlYS3NZV0JZQlBzOHZjSEZlYTZ2R0ZEeURJbU1wU1lxQWJLSUhlczJRNW1oMGJ0UjNhQ2N5TW5nZ1hoLTJOTWJtY2w1VXYxSlRLZjc1MzBTNEp6anl1Y3dUZUpvSjhHWTJWV0dfbDM0VkM0ZFVXZ2ZjRFUtSkxPWVpreVVNTDhsa3A1VFktZEFzLWpTWDZhUGpDcC1NUHpIUTlZaUthM0pCVHZTY3lwWFFyMklwT1VJSEdEQ1pIUQ?oc=5",
     "rank": 37
    },
    {
-    "headline": "صفقة نادرة... «أقصى» التركية تدخل في شراكة مع «أنظمة الخريف للطاقة» السعودية - الشرق الأوسط",
-    "summary": "صفقة نادرة... «أقصى» التركية تدخل في شراكة مع «أنظمة الخريف للطاقة» السعودية الشرق الأوسط",
+    "headline": "السعودية أول دولة في الشرق الأوسط تُجري فحوصاً سريرية للقلب بمادة مشعة تُنتج محلياً - الشرق الأوسط",
+    "summary": "السعودية أول دولة في الشرق الأوسط تُجري فحوصاً سريرية للقلب بمادة مشعة تُنتج محلياً الشرق الأوسط",
     "source": "الشرق الأوسط",
     "date": "24 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxNdE1UaXJMS3RNTzJTNWpMYnJqNWFqUjNSM2dYbUc4Rl9VRXZEbEhVLXFYOWkyMW9fRjVwSTNLWFpFV2RtTHhPRjFyZHNaazFxZmJIVHJyM1gxZTBpMExYeXQ1REU4U1VVUjRsX1VJcWtyTmJaVzB2ZWFBVmFENXlDNDdxTm81Qnp3VmxLakdnRm5zVXdEUS1saU42M05DYUdKaU1Ici0xcGtDYWlKd3RnT0RjMUxPRTFWWFlVdkJyXzJOV2Y1QjliZjFUa1c2LWNRd3NCa1pjcFNMaXEzNEtmNi1NdHlvb2VSbkV4QkpRTDhYN3VIYWhfWC1LWHlMd0MydVY3WFFQY2xOZkdlaGlhREg0UUNmcTNCVUlGYVAxNU9aNGFXaExOTUdUMHlpRmUwX2h6V0Jrc2lqb3dwMFNCRWdVSVNCVWtMSDA4SlRHdXl5dFJRU1FSZlJiN0FMYnBtOG5vT0kzX1pmNkZSU3FKelc4YUJNVTJXQS13ZVBiYTAzd05FczUwSEJxbkhQU1J5WjI5eEtqU0VBY1h6QnQwa1hQNk9rcWxlTjdWM1VuUXVqa1p6cVBFUXJEbGVBUTdwWHZYWjZ1T21LeDh5Tzl1MU02eUdqbGlZZ2tyb2NCZnhWRlB5MmRHSnRQOFhkcTduWWZfdG8zQnoxTGY4cDg1ZUNSdjVYUTg4UlpTNEs1bVhRWFplRkk2UjZYY21UWUN5NUtlREVjTmdIY1E1Z2kwWms4anpjOUd1WTFyRHVQTWdtVzFYUnQxMnlQSlNaS0F4MUk5d0x0WnNKVVVXXzk4Zg?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMimgVBVV95cUxPR3NrRm51aTVlbFRLSzNTOXRUQ3lvZmZEeHhlU283aU5mYTMwcS14a1BfSkJpVjI0OXZFN0hDc2JXYWNNT3J2U0h1akFjcVk2MUVGdkJ2MWxjTjVGSFAyUXlGbUZhNmtNREZ2Mm5Zb1R1THhlcHRFNk9lZmpMTnJPWE9MMEpHdUsyaHZ1aHU5LW9yUnkta00xUHAyT0YyUF82SXFhZ2pvbHdGOGFIcjBrb01Uams1Q2NaTFdyUjQtUHRfYXA4bTcyWDNfcjRNRGJCZXRvenJlUHJXOF9NMnNwNXR2M0VUZm9rdllfYjVBcXVsdjNsckt6N0RIcWFHTEZiZ2hFazdGZDQ3ZG1SR2E4b0hIQmU1bU5yU3gxRE51b1hNYmlWWHAyLU5fUEJSRWp5RlpiSUZPaGFFcFJ2Z2l5QmNSTW9XNnduQjNnSkM2Y1cxeVZOb3Q4TVlTOVdJbXZnbjl0U3dMT2FYN25KNDVOOHRnREZFZVJMT01kX0o0VUZPRkN4QS1hVTJhdnJmamhDNDhMMFE3RGRLN21Sc0lmSDlSQk9uaHpJNkxiV0ZiRy1FNFJTSmpXdk1CWFBsYm9nM3gyOGJGQXdLUURKZzkxWVhyNzNzNUpkZU9YUXBnbnJ1emsyUWI5X2lJdmw0X1ZnbG4tWllna3NtMkpNSVhLYzFWWklTZlV3S1RhSlpBNVphbjZVYnBpeHRXZGUtNS1oZGIwNzJTZzVjcFhuR0NhalNoNTlIanNfb3JCc2xnc3hlU3VnSXR6dTY2MHJvTzZGRnM0RExsYXVMUnFoMFA2blRySWE4QmJLOFlyZm1idVd1M1o5Nk1NZG80UXV5aTE4cGxyVkt2MEs3WkFzMVZTeGQwWURGbkhheGc?oc=5",
     "rank": 38
    }
   ]
@@ -3121,6 +3116,21 @@
     "rank": 13
    },
    {
+    "text": "خادم الحرمين الشريفين",
+    "count": 2000,
+    "started": "2026-12-25T06:10:00+03:00",
+    "lang": "ar",
+    "cat": "Politics / Diplomacy",
+    "news": {
+     "title": "في ظل التصعيد مع الحوثيين.. وزير دفاع السعودية يزور الصين وهذا ما سيبحثه",
+     "url": "https://arabic.cnn.com/middle-east/article/2026/12/24/saudi-minister-of-defense-visits-china",
+     "source": "CNN Arabic"
+    },
+    "source": "google",
+    "peak": 2000,
+    "rank": 14
+   },
+   {
     "text": "hobart hurricanes vs melbourne renegades standings",
     "count": 1000,
     "started": "2026-12-24T15:00:00+03:00",
@@ -3133,7 +3143,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 14
+    "rank": 15
    },
    {
     "text": "الصين",
@@ -3148,7 +3158,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 15
+    "rank": 16
    },
    {
     "text": "kamindu mendis",
@@ -3163,7 +3173,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 16
+    "rank": 17
    },
    {
     "text": "إسرائيل",
@@ -3178,7 +3188,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 17
+    "rank": 18
    },
    {
     "text": "ترتيب الدوري المصري",
@@ -3193,37 +3203,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 18
-   },
-   {
-    "text": "خادم الحرمين الشريفين",
-    "count": 1000,
-    "started": "2026-12-25T06:10:00+03:00",
-    "lang": "ar",
-    "cat": "Politics / Diplomacy",
-    "news": {
-     "title": "في ظل التصعيد مع الحوثيين.. وزير دفاع السعودية يزور الصين وهذا ما سيبحثه",
-     "url": "https://arabic.cnn.com/middle-east/article/2026/12/24/saudi-minister-of-defense-visits-china",
-     "source": "CNN Arabic"
-    },
-    "source": "google",
-    "peak": 1000,
     "rank": 19
-   },
-   {
-    "text": "منزل",
-    "count": 500,
-    "started": "2026-12-24T09:20:00+03:00",
-    "lang": "ar",
-    "cat": "Football",
-    "news": {
-     "title": "سرقة منزل لوكاس ديني لاعب باريس سان جيرمان",
-     "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/5356251-%D8%B3%D8%B1%D9%82%D8%A9-%D9%85%D9%86%D8%B2%D9%84-%D9%84%D9%88%D9%83%D8%A7%D8%B3-%D8%AF%D9%8A%D9%86%D9%8A-%D9%84%D8%A7%D8%B9%D8%A8-%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%B3%D8%A7%D9%86-%D8%AC%D9%8A%D8%B1%D9%85%D8%A7%D9%86",
-     "source": "الشرق الأوسط"
-    },
-    "source": "google",
-    "peak": 500,
-    "rank": 20
    },
    {
     "text": "bbl",
@@ -3238,7 +3218,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 21
+    "rank": 20
    },
    {
     "text": "সম্মিলিত ইসলামী ব্যাংক",
@@ -3253,7 +3233,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 22
+    "rank": 21
    },
    {
     "text": "vaibhav sooryavanshi",
@@ -3268,7 +3248,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 23
+    "rank": 22
    },
    {
     "text": "كأس تركيا",
@@ -3283,7 +3263,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 24
+    "rank": 23
    },
    {
     "text": "kusal mendis",
@@ -3298,7 +3278,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 25
+    "rank": 24
    },
    {
     "text": "الرجاء ضد الوداد الرياضي",
@@ -3313,7 +3293,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 26
+    "rank": 25
    },
    {
     "text": "بث مباشر مباريات اليوم",
@@ -3328,7 +3308,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 27
+    "rank": 26
    },
    {
     "text": "صفقات",
@@ -3343,7 +3323,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 28
+    "rank": 27
    },
    {
     "text": "موارد",
@@ -3358,7 +3338,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 29
+    "rank": 28
    },
    {
     "text": "عيد الميلاد",
@@ -3373,7 +3353,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 30
+    "rank": 29
    },
    {
     "text": "البنك المركزي السعودي",
@@ -3385,6 +3365,21 @@
      "title": "«ساما» يمنع البنوك من استقطاع بدل الـ500 ريال لسداد القروض",
      "url": "https://www.okaz.com.sa/economy/na/2282470",
      "source": "عكاظ"
+    },
+    "source": "google",
+    "peak": 500,
+    "rank": 30
+   },
+   {
+    "text": "sheikh hasina bangladesh",
+    "count": 500,
+    "started": "2026-12-25T07:20:00+03:00",
+    "lang": "en",
+    "cat": "General",
+    "news": {
+     "title": "Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports",
+     "url": "https://www.reuters.com/world/asia-pacific/bangladesh-ex-pm-hasina-return-home-after-two-years-exile-afp-reports-2026-12-23/",
+     "source": "Reuters"
     },
     "source": "google",
     "peak": 500,
@@ -3406,36 +3401,6 @@
     "rank": 32
    },
    {
-    "text": "تاكر كارلسون",
-    "count": 200,
-    "started": "2026-12-24T09:40:00+03:00",
-    "lang": "ar",
-    "cat": "General",
-    "news": {
-     "title": "زوجة هيغسيث في دائرة الجدل... تساؤلات بشأن نفوذها وعلاقاتها المالية",
-     "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9%E2%80%8B/5356354-%D8%B2%D9%88%D8%AC%D8%A9-%D9%87%D9%8A%D8%BA%D8%B3%D9%8A%D8%AB-%D9%81%D9%8A-%D8%AF%D8%A7%D8%A6%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%AA%D8%B3%D8%A7%D8%A4%D9%84%D8%A7%D8%AA-%D8%A8%D8%B4%D8%A3%D9%86-%D9%86%D9%81%D9%88%D8%B0%D9%87%D8%A7-%D9%88%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9",
-     "source": "الشرق الأوسط"
-    },
-    "source": "google",
-    "peak": 200,
-    "rank": 33
-   },
-   {
-    "text": "البحرين",
-    "count": 200,
-    "started": "2026-12-24T10:00:00+03:00",
-    "lang": "ar",
-    "cat": "General",
-    "news": {
-     "title": "«الداخلية البحرينية» تنبه المواطنين والمقيمين من وجود خطر",
-     "url": "https://sabq.org/article/F3ilf-8",
-     "source": "صحيفة سبق الإلكترونية"
-    },
-    "source": "google",
-    "peak": 200,
-    "rank": 34
-   },
-   {
     "text": "عدوان",
     "count": 200,
     "started": "2026-12-24T10:10:00+03:00",
@@ -3448,7 +3413,7 @@
     },
     "source": "google",
     "peak": 200,
-    "rank": 35
+    "rank": 33
    },
    {
     "text": "شيرين",
@@ -3463,7 +3428,7 @@
     },
     "source": "google",
     "peak": 200,
-    "rank": 36
+    "rank": 34
    },
    {
     "text": "zohran mamdani",
@@ -3478,7 +3443,7 @@
     },
     "source": "google",
     "peak": 200,
-    "rank": 37
+    "rank": 35
    },
    {
     "text": "sheikh hasina",
@@ -3493,7 +3458,7 @@
     },
     "source": "google",
     "peak": 200,
-    "rank": 38
+    "rank": 36
    },
    {
     "text": "എയര് ഇന്ത്യ",
@@ -3508,7 +3473,7 @@
     },
     "source": "google",
     "peak": 200,
-    "rank": 39
+    "rank": 37
    },
    {
     "text": "sri lanka national cricket team",
@@ -3520,6 +3485,36 @@
      "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
      "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/match-preview",
      "source": "Cricinfo"
+    },
+    "source": "google",
+    "peak": 200,
+    "rank": 38
+   },
+   {
+    "text": "هلال الفردوسي",
+    "count": 200,
+    "started": "2026-12-24T13:10:00+03:00",
+    "lang": "ar",
+    "cat": "Football",
+    "news": {
+     "title": "وفاة لاعب الفتح المغربي هلال الفردوسي",
+     "url": "https://www.skynewsarabia.com/sport/1913268-%D9%88%D9%81%D8%A7%D8%A9-%D9%84%D8%A7%D8%B9%D8%A8-%D8%A7%D9%84%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3%D9%8A",
+     "source": "سكاي نيوز عربية"
+    },
+    "source": "google",
+    "peak": 200,
+    "rank": 39
+   },
+   {
+    "text": "مصطفى محمد",
+    "count": 200,
+    "started": "2026-12-24T16:40:00+03:00",
+    "lang": "ar",
+    "cat": "Football",
+    "news": {
+     "title": "قونيا سبور يبلغ مصطفى محمد بالاستغناء عنه.. وهذا ما قدمه اللاعب خلال 3 أشهر ونصف",
+     "url": "https://arabic.cnn.com/sport/article/2026/12/23/mostafa-mohamed-konyaspor-turkiye",
+     "source": "CNN Arabic"
     },
     "source": "google",
     "peak": 200,
@@ -3862,54 +3857,6 @@
    "last_seen": "2026-12-24T17:00:37.107433+03:00",
    "peak": 200
   },
-  "البحرين": {
-   "first_seen": "2026-12-24T11:00:37.307089+03:00",
-   "text": "البحرين",
-   "count": 200,
-   "started": "2026-12-24T10:00:00+03:00",
-   "lang": "ar",
-   "cat": "General",
-   "news": {
-    "title": "«الداخلية البحرينية» تنبه المواطنين والمقيمين من وجود خطر",
-    "url": "https://sabq.org/article/F3ilf-8",
-    "source": "صحيفة سبق الإلكترونية"
-   },
-   "source": "google",
-   "last_seen": "2026-12-24T13:00:31.166545+03:00",
-   "peak": 200
-  },
-  "تاكر كارلسون": {
-   "first_seen": "2026-12-24T11:00:37.307089+03:00",
-   "text": "تاكر كارلسون",
-   "count": 200,
-   "started": "2026-12-24T09:40:00+03:00",
-   "lang": "ar",
-   "cat": "General",
-   "news": {
-    "title": "زوجة هيغسيث في دائرة الجدل... تساؤلات بشأن نفوذها وعلاقاتها المالية",
-    "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9%E2%80%8B/5356354-%D8%B2%D9%88%D8%AC%D8%A9-%D9%87%D9%8A%D8%BA%D8%B3%D9%8A%D8%AB-%D9%81%D9%8A-%D8%AF%D8%A7%D8%A6%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%AA%D8%B3%D8%A7%D8%A4%D9%84%D8%A7%D8%AA-%D8%A8%D8%B4%D8%A3%D9%86-%D9%86%D9%81%D9%88%D8%B0%D9%87%D8%A7-%D9%88%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9",
-    "source": "الشرق الأوسط"
-   },
-   "source": "google",
-   "last_seen": "2026-12-24T12:00:44.452622+03:00",
-   "peak": 200
-  },
-  "gdp per capita": {
-   "first_seen": "2026-12-24T11:00:37.307089+03:00",
-   "text": "gdp per capita",
-   "count": 100,
-   "started": "2026-12-24T09:30:00+03:00",
-   "lang": "en",
-   "cat": "General",
-   "news": {
-    "title": "Ranked: The World’s Highest GDP per Capita (2026–2040)",
-    "url": "https://www.visualcapitalist.com/top-economies-gdp-per-capita-2040/",
-    "source": "Visual Capitalist"
-   },
-   "source": "google",
-   "last_seen": "2026-12-24T12:00:44.452622+03:00",
-   "peak": 100
-  },
   "bbl": {
    "first_seen": "2026-12-24T12:00:44.452622+03:00",
    "text": "bbl",
@@ -3957,22 +3904,6 @@
    "source": "google",
    "last_seen": "2026-12-24T13:41:34.652107+03:00",
    "peak": 200
-  },
-  "منزل": {
-   "first_seen": "2026-12-24T12:00:44.452622+03:00",
-   "text": "منزل",
-   "count": 500,
-   "started": "2026-12-24T09:20:00+03:00",
-   "lang": "ar",
-   "cat": "Football",
-   "news": {
-    "title": "سرقة منزل لوكاس ديني لاعب باريس سان جيرمان",
-    "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/5356251-%D8%B3%D8%B1%D9%82%D8%A9-%D9%85%D9%86%D8%B2%D9%84-%D9%84%D9%88%D9%83%D8%A7%D8%B3-%D8%AF%D9%8A%D9%86%D9%8A-%D9%84%D8%A7%D8%B9%D8%A8-%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%B3%D8%A7%D9%86-%D8%AC%D9%8A%D8%B1%D9%85%D8%A7%D9%86",
-    "source": "الشرق الأوسط"
-   },
-   "source": "google",
-   "last_seen": "2026-12-24T12:00:44.452622+03:00",
-   "peak": 500
   },
   "مجتبى خامنئي": {
    "first_seen": "2026-12-24T13:00:31.166545+03:00",
@@ -4052,22 +3983,6 @@
    },
    "source": "google",
    "last_seen": "2026-12-24T13:41:34.652107+03:00",
-   "peak": 100
-  },
-  "ഷേഖ് ഹസീന": {
-   "first_seen": "2026-12-24T13:00:31.166545+03:00",
-   "text": "ഷേഖ് ഹസീന",
-   "count": 100,
-   "started": "2026-12-24T10:00:00+03:00",
-   "lang": "other",
-   "cat": "General",
-   "news": {
-    "title": "ഷെയ്ഖ് ഹസീന അതിർത്തിവഴി ബംഗ്ലദേശിലേക്ക് പ്രവേശിക്കാൻ ശ്രമിച്ചു? വിശദീകരണവുമായി അധികൃതർ",
-    "url": "https://www.manoramaonline.com/news/latest-news/2026/12/23/sheikh-hasina-bangladesh-border-crossing-clarification-india.html",
-    "source": "Manorama Online"
-   },
-   "source": "google",
-   "last_seen": "2026-12-24T13:00:31.166545+03:00",
    "peak": 100
   },
   "zohran mamdani": {
@@ -5215,7 +5130,7 @@
     "source": "عكاظ"
    },
    "source": "google",
-   "last_seen": "2026-12-25T09:00:32.056338+03:00",
+   "last_seen": "2026-12-25T10:00:35.467623+03:00",
    "peak": 500
   },
   "cedric doumbe": {
@@ -5237,7 +5152,7 @@
   "خادم الحرمين الشريفين": {
    "first_seen": "2026-12-25T07:00:27.001329+03:00",
    "text": "خادم الحرمين الشريفين",
-   "count": 1000,
+   "count": 2000,
    "started": "2026-12-25T06:10:00+03:00",
    "lang": "ar",
    "cat": "Politics / Diplomacy",
@@ -5247,8 +5162,8 @@
     "source": "CNN Arabic"
    },
    "source": "google",
-   "last_seen": "2026-12-25T09:00:32.056338+03:00",
-   "peak": 1000
+   "last_seen": "2026-12-25T10:00:35.467623+03:00",
+   "peak": 2000
   },
   "neom native wildlife species release": {
    "first_seen": "2026-12-25T07:00:27.001329+03:00",
@@ -5263,7 +5178,7 @@
     "source": "وكالة الأنباء السعودية"
    },
    "source": "google",
-   "last_seen": "2026-12-25T09:00:32.056338+03:00",
+   "last_seen": "2026-12-25T10:00:35.467623+03:00",
    "peak": 200
   },
   "جواو فيليكس": {
@@ -5279,7 +5194,7 @@
     "source": "Kooora"
    },
    "source": "google",
-   "last_seen": "2026-12-25T09:00:32.056338+03:00",
+   "last_seen": "2026-12-25T10:00:35.467623+03:00",
    "peak": 200
   },
   "ceramica cleopatra fc vs al ahly sc standings": {
@@ -5311,13 +5226,13 @@
     "source": "جريدة الرياض"
    },
    "source": "google",
-   "last_seen": "2026-12-25T09:00:32.056338+03:00",
+   "last_seen": "2026-12-25T10:00:35.467623+03:00",
    "peak": 200
   },
   "sheikh hasina bangladesh": {
    "first_seen": "2026-12-25T08:00:35.736098+03:00",
    "text": "sheikh hasina bangladesh",
-   "count": 200,
+   "count": 500,
    "started": "2026-12-25T07:20:00+03:00",
    "lang": "en",
    "cat": "General",
@@ -5327,13 +5242,13 @@
     "source": "Reuters"
    },
    "source": "google",
-   "last_seen": "2026-12-25T09:00:32.056338+03:00",
-   "peak": 200
+   "last_seen": "2026-12-25T10:00:35.467623+03:00",
+   "peak": 500
   },
   "jake paul": {
    "first_seen": "2026-12-25T08:00:35.736098+03:00",
    "text": "jake paul",
-   "count": 100,
+   "count": 200,
    "started": "2026-12-25T04:10:00+03:00",
    "lang": "en",
    "cat": "Football",
@@ -5343,13 +5258,13 @@
     "source": "BBC"
    },
    "source": "google",
-   "last_seen": "2026-12-25T09:00:32.056338+03:00",
-   "peak": 100
+   "last_seen": "2026-12-25T10:00:35.467623+03:00",
+   "peak": 200
   },
   "مسعود بزشكيان": {
    "first_seen": "2026-12-25T09:00:32.056338+03:00",
    "text": "مسعود بزشكيان",
-   "count": 100,
+   "count": 200,
    "started": "2026-12-25T08:10:00+03:00",
    "lang": "ar",
    "cat": "General",
@@ -5359,8 +5274,8 @@
     "source": "قناة العالم"
    },
    "source": "google",
-   "last_seen": "2026-12-25T09:00:32.056338+03:00",
-   "peak": 100
+   "last_seen": "2026-12-25T10:00:35.467623+03:00",
+   "peak": 200
   },
   "погода": {
    "first_seen": "2026-12-25T09:00:32.056338+03:00",
@@ -5370,14 +5285,30 @@
    "lang": "other",
    "cat": "General",
    "news": {
-    "title": "Синоптик рассказал о погоде в Москве на последние выходные декабря",
-    "url": "https://pogoda.mail.ru/news/73604540/",
-    "source": "Погода Mail"
+    "title": "Какой будет погода в Москве и регионах России на новогодние праздники",
+    "url": "https://www.vedomosti.ru/society/articles/2026/12/23/1423227-kakoi-budet-pogoda",
+    "source": "Ведомости"
    },
    "source": "google",
-   "last_seen": "2026-12-25T09:00:32.056338+03:00",
+   "last_seen": "2026-12-25T10:00:35.467623+03:00",
    "peak": 100
+  },
+  "نادي الاتحاد": {
+   "first_seen": "2026-12-25T10:00:35.467623+03:00",
+   "text": "نادي الاتحاد",
+   "count": 200,
+   "started": "2026-12-25T09:30:00+03:00",
+   "lang": "ar",
+   "cat": "Football",
+   "news": {
+    "title": "حجب شعاره وأغلق أنوار النادي .. كشف سر إعلان الاتحاد المثير للجدل",
+    "url": "https://www.goal.com/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%B3%D8%AF%D8%B1%D8%A9-%D8%A8%D9%84%D9%88-%D9%81%D8%A7%D9%8A%D9%81-%D8%AE%D8%B5%D8%AE%D8%B5%D8%A9-%D8%A7%D8%B3%D8%AA%D8%AD%D9%88%D8%A7%D8%B0-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A/bltdc4e92cb550bf513",
+    "source": "Goal.com"
+   },
+   "source": "google",
+   "last_seen": "2026-12-25T10:00:35.467623+03:00",
+   "peak": 200
   }
  },
- "lastUpdatedISO": "2026-12-25T09:00:32.056338+03:00"
+ "lastUpdatedISO": "2026-12-25T10:00:35.467623+03:00"
 }
