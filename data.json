@@ -1,5 +1,5 @@
 {
- "lastUpdated": "Saturday, 02 January 2027 · 02:00 KSA",
+ "lastUpdated": "Saturday, 02 January 2027 · 02:45 KSA",
  "days": {
   "2026-12-20": {
    "label": "Sun 20 Dec",
@@ -2100,31 +2100,31 @@
     },
     {
      "rank": 3,
-     "text": "سافيتش",
+     "text": "#انيس_قرار_المدرج",
      "cat": "General",
      "pts": 10
     },
     {
      "rank": 4,
-     "text": "#انيس_قرار_المدرج",
+     "text": "سافيتش",
      "cat": "General",
      "pts": 8
     },
     {
      "rank": 5,
-     "text": "#دورينا_غير",
-     "cat": "Football",
+     "text": "#٢٠٣٠_بلا_نقاب94",
+     "cat": "General",
      "pts": 7
     },
     {
      "rank": 6,
-     "text": "انزاغي",
-     "cat": "General",
+     "text": "#دورينا_غير",
+     "cat": "Football",
      "pts": 6
     },
     {
      "rank": 7,
-     "text": "#٢٠٣٠_بلا_نقاب94",
+     "text": "انزاغي",
      "cat": "General",
      "pts": 6
     },
@@ -2136,8 +2136,8 @@
     },
     {
      "rank": 9,
-     "text": "سلطان مندش",
-     "cat": "General",
+     "text": "مشهد الايرانيه",
+     "cat": "Politics / Diplomacy",
      "pts": 6
     },
     {
@@ -2148,61 +2148,61 @@
     },
     {
      "rank": 11,
-     "text": "علي الحكم",
+     "text": "سلطان مندش",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 12,
-     "text": "ابو بدر",
+     "text": "نيويورك بوست",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 13,
-     "text": "كوليبالي",
+     "text": "علي الحكم",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 14,
-     "text": "هاني الداوود",
-     "cat": "General",
-     "pts": 4
-    },
-    {
-     "rank": 15,
-     "text": "فوز الزعيم",
-     "cat": "General",
-     "pts": 4
-    },
-    {
-     "rank": 16,
-     "text": "الادمن اليوم",
-     "cat": "General",
-     "pts": 4
-    },
-    {
-     "rank": 17,
      "text": "نواف بن سعد",
      "cat": "General",
      "pts": 4
     },
     {
+     "rank": 15,
+     "text": "ابو بدر",
+     "cat": "General",
+     "pts": 4
+    },
+    {
+     "rank": 16,
+     "text": "هاني الداوود",
+     "cat": "General",
+     "pts": 4
+    },
+    {
+     "rank": 17,
+     "text": "كوليبالي",
+     "cat": "General",
+     "pts": 4
+    },
+    {
      "rank": 18,
-     "text": "الحكم اليوم",
+     "text": "سمير عثمان",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 19,
-     "text": "الشوط الاول",
+     "text": "الادمن اليوم",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 20,
-     "text": "ايمن يحيى",
+     "text": "الشوط الاول",
      "cat": "General",
      "pts": 4
     }
@@ -2217,11 +2217,11 @@
      "score": 88
     },
     {
-     "text": "#دورينا_غير",
+     "text": "#٢٠٣٠_بلا_نقاب94",
      "score": 76
     },
     {
-     "text": "#٢٠٣٠_بلا_نقاب94",
+     "text": "#دورينا_غير",
      "score": 64
     },
     {
@@ -2232,13 +2232,18 @@
    "signals": [
     {
      "icon": "📌",
-     "label": "General (18)",
-     "items": "#روتانا_سبورت_مع_وليد · سافيتش · #انيس_قرار_المدرج · انزاغي · #٢٠٣٠_بلا_نقاب94 · #الفوز_فوزك · سلطان مندش · المظهر العام · علي الحكم · ابو بدر"
+     "label": "General (17)",
+     "items": "#روتانا_سبورت_مع_وليد · #انيس_قرار_المدرج · سافيتش · #٢٠٣٠_بلا_نقاب94 · انزاغي · #الفوز_فوزك · المظهر العام · سلطان مندش · نيويورك بوست · علي الحكم"
     },
     {
      "icon": "⚽",
      "label": "Football (2)",
      "items": "الهلال · #دورينا_غير"
+    },
+    {
+     "icon": "🏛️",
+     "label": "Politics / Diplomacy (1)",
+     "items": "مشهد الايرانيه"
     }
    ]
   }
@@ -2257,7 +2262,7 @@
   "#مسلسل_غريق4": 4,
   "#سعيد_ال_فايد": 4,
   "كومان": 21,
-  "ايمن يحيى": 19,
+  "ايمن يحيى": 15,
   "نواف بوشل": 4,
   "هات كونيا": 4,
   "هاتو الهابط": 4,
@@ -2470,7 +2475,7 @@
   "عمر السومة": 4,
   "اللايك الجديد": 4,
   "#النصر_الهلال": 14,
-  "سافيتش": 22,
+  "سافيتش": 20,
   "مندش": 10,
   "كوليبالي": 12,
   "نيفيز": 6,
@@ -2482,35 +2487,28 @@
   "تمبكتي": 4,
   "ناصر": 4,
   "الحمدان": 4,
-  "الحكم اليوم": 8,
+  "الحكم اليوم": 4,
   "كوستا": 4,
   "علي ثيو": 4,
   "الهلال": 14,
   "#روتانا_سبورت_مع_وليد": 12,
-  "#انيس_قرار_المدرج": 8,
-  "#دورينا_غير": 7,
+  "#انيس_قرار_المدرج": 10,
+  "#٢٠٣٠_بلا_نقاب94": 7,
+  "#دورينا_غير": 6,
   "انزاغي": 6,
-  "#٢٠٣٠_بلا_نقاب94": 6,
-  "سلطان مندش": 6,
+  "مشهد الايرانيه": 6,
   "المظهر العام": 6,
+  "سلطان مندش": 4,
+  "نيويورك بوست": 4,
+  "نواف بن سعد": 4,
   "ابو بدر": 4,
   "هاني الداوود": 4,
-  "فوز الزعيم": 4,
-  "الادمن اليوم": 4,
-  "نواف بن سعد": 4
+  "سمير عثمان": 4,
+  "الادمن اليوم": 4
  },
  "news": {
   "date": "02 Jan 2027",
   "domestic": [
-   {
-    "headline": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve - The New York Times",
-    "summary": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve The New York Times",
-    "source": "The New York Times",
-    "date": "01 Jan 2027",
-    "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNGl3cFhTMlhCZmR3SFdwUzJobjhRYmNKY2EwbzZEUVZfTExSeE00MWp3S3lmMHZhSUpjQTlSN0pLTnNYWF9FOTZzTkp6QzEtTDNuYnZUTV9NTWRkRHJpekkwUmlNSzhlWDE3bEpSSDhwVlhfMmVlV3JabG1SMVp2dElURHBTSTNoMlRYNWkwR3BHNDhkaWc?oc=5",
-    "rank": 1
-   },
    {
     "headline": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure - Reuters",
     "summary": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure Reuters",
@@ -2518,6 +2516,15 @@
     "date": "01 Jan 2027",
     "tag": "economy",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
+    "rank": 1
+   },
+   {
+    "headline": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve - The New York Times",
+    "summary": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve The New York Times",
+    "source": "The New York Times",
+    "date": "01 Jan 2027",
+    "tag": "security",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNGl3cFhTMlhCZmR3SFdwUzJobjhRYmNKY2EwbzZEUVZfTExSeE00MWp3S3lmMHZhSUpjQTlSN0pLTnNYWF9FOTZzTkp6QzEtTDNuYnZUTV9NTWRkRHJpekkwUmlNSzhlWDE3bEpSSDhwVlhfMmVlV3JabG1SMVp2dElURHBTSTNoMlRYNWkwR3BHNDhkaWc?oc=5",
     "rank": 2
    },
    {
@@ -2548,22 +2555,13 @@
     "rank": 5
    },
    {
-    "headline": "A $300 million loss: Dramatic footage emerges of Iran's strike on America's 'eyes' in the Gulf - Ynetnews",
-    "summary": "A $300 million loss: Dramatic footage emerges of Iran's strike on America's 'eyes' in the Gulf Ynetnews",
-    "source": "Ynetnews",
-    "date": "01 Jan 2027",
-    "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hRGlUU292Vmw4Qm52YWtrWmpFMFY5Sy0taTlCdXQwOEN2UjVFcWhLenpkMzdfaEZqMi13MURPWWtsNUdTSzNCN2xia3phRndjYTBSTWxn?oc=5",
-    "rank": 6
-   },
-   {
     "headline": "Executions in Saudi Arabia said to drop 30% in 2026 - The Times of Israel",
     "summary": "Executions in Saudi Arabia said to drop 30% in 2026 The Times of Israel",
     "source": "The Times of Israel",
     "date": "01 Jan 2027",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ1A2UUVsMWRZRmM0UWNxdU16V21XdVF1dC1QS3ZvNlphUFJEY3FrM09wSHBsXzVQdUpmdmtKbEhnR3Q0b1dYMzJ2QlVwNEwxd2Q1SHJDenFLejFsZGJBSndkUmRhOFU1NkR5QlBLVXdEWG0tWnVwY0FZVmdsZUtveUlkTWx1ZHJqX2VwQUpPeHhVTEZBRDhjVjd6Y3c?oc=5",
-    "rank": 7
+    "rank": 6
    },
    {
     "headline": "Saudi Arabia triples maximum fine for leaking wartime secrets - The National",
@@ -2572,7 +2570,25 @@
     "date": "01 Jan 2027",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSHp1b0VRZmctc1VvcF9IcGhzSGQwbnhuVHZvSG90aVRLWlZzTS1sLTNFMmNsTHBGMkdQTlBuZzVaMjVDUTZ0NnR0dERWVTI0N3pfOVprdTBDSHV5eGJzVzVKMWpkekg2YzFIVy1DR1VKUmZoYW5GMmNjaC1SWVRpNjFaLW1kUzJrbjM4aW9rUHlHWGw4bWZRN3dXVGhtUVBCM0lYbVFiSW5JWjV4anNQamZJZ2pOZw?oc=5",
+    "rank": 7
+   },
+   {
+    "headline": "A $300 million loss: Dramatic footage emerges of Iran's strike on America's 'eyes' in the Gulf - Ynetnews",
+    "summary": "A $300 million loss: Dramatic footage emerges of Iran's strike on America's 'eyes' in the Gulf Ynetnews",
+    "source": "Ynetnews",
+    "date": "01 Jan 2027",
+    "tag": "security",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hRGlUU292Vmw4Qm52YWtrWmpFMFY5Sy0taTlCdXQwOEN2UjVFcWhLenpkMzdfaEZqMi13MURPWWtsNUdTSzNCN2xia3phRndjYTBSTWxn?oc=5",
     "rank": 8
+   },
+   {
+    "headline": "Saudi Arabia Raises Diesel Prices by 23.5% at Start of 2027 - Sada Elbalad English",
+    "summary": "Saudi Arabia Raises Diesel Prices by 23.5% at Start of 2027 Sada Elbalad English",
+    "source": "Sada Elbalad English",
+    "date": "01 Jan 2027",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XRHpjcjl4YkRHSzhoeldKSVUxYXhoMUpBaDFtRHdwXzhhTlVCbGxRVWR2SS1ucHlQYWJYTE03eHd2OUFDenk3amZUa1JVM1hFY1pCSGh0QWVjWTVrU0VibmI0TG9JaEdrVHR0R0Z3Y25MX2hkTmtGMS1tbDk0U28?oc=5",
+    "rank": 9
    },
    {
     "headline": "Saudi Arabia sets $67bn borrowing plan for 2027 amid economic pressures - Middle East Online",
@@ -2581,105 +2597,96 @@
     "date": "01 Jan 2027",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM21jMGZvVWdsWnM3ZF9OMjlpTndQU3VkUWRqaWlzVy1CazJQQWtfU3Ywa3VZS1Rpc1Z6MG1WY0ZKT3BvZ2NBck40UDl3aXNIYlZMRWYtSm9nWnlhMnVCT09vb1otQ09iamFONy05V0VtbUM3Zko3blVVRzNqVUp4OTlna1pnVDdUcTZRNGU1ZnlWRm1PSUlTNnJfaHR6ZXRQaXc?oc=5",
-    "rank": 9
-   },
-   {
-    "headline": "What were Saudi Arabia’s sporting highlights of 2026? - Al Arabiya English",
-    "summary": "What were Saudi Arabia’s sporting highlights of 2026? Al Arabiya English",
-    "source": "Al Arabiya English",
-    "date": "01 Jan 2027",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOTdvelg0SVVUUXlVS3FDek9yelo0UFB2Q3hFNW0tdjY2T0QxUGtOckVPUHBUYTd6Y3pWZGUxd0tLU19zc1d2WnNsdnNSSGsyNVh5NGg4ekRuaU5YTFUxc19sekJqZ2U5Rmg2OHRRdGZVUjZFZmk0M2lEdzFvVHFrWTRpNndaYnhDMmJYSWNHNGNBNkRpVlNkVHRBdnVZdkgyRUHSAacBQVVfeXFMTl95QlNqSlVkWUhkTGFleU13QjFLX19QUDM4MVNEdHpMTjF6WHZyTldReFJ2d2FPSmFCLTdMSFdaNWNJWnh0cG1IR0d2bTBPZHdnbVF6S002OEp0Q3pOcmNYdGt3SXB2Q1VrQWtnN2ZMdUJjam1VLXJhcENnUGloWldVZ01USWp2M2dKMTdMOG1WbzVZdFhvaHd5TE5YOTFMS2lBcnp6bGs?oc=5",
     "rank": 10
    },
    {
-    "headline": "ارتفاع عدد سكان السعودية إلى 38.7 مليون نسمة في منتصف 2026 - Argaam",
-    "summary": "ارتفاع عدد سكان السعودية إلى 38.7 مليون نسمة في منتصف 2026 Argaam",
-    "source": "Argaam",
+    "headline": "أسعار الذهب في السعودية اليوم الخميس 22-7-1448 - صحيفة عاجل",
+    "summary": "أسعار الذهب في السعودية اليوم الخميس 22-7-1448 صحيفة عاجل",
+    "source": "صحيفة عاجل",
     "date": "31 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCREdpa0YweVB5ZnQ4amhRZTlZZGFvdy11UWR1WWJ2LVRYSmp6SUk1WmZ2anFuMFhwNU1JNm9xdU40RjZqVDZFUTZHaTdzWlZOVWZPY05ueGNPa2gybzJCVGJDWGNsb2I3Vnc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9sOHJQR2xTNFptNE1JSDl6b3ZyMFVYMDNmWHNrZWl5V2tBaDBXeXVHVHhBWk9KTVR4WWlzTmJXWmdTTUt3NFlENQ?oc=5",
     "rank": 11
    },
    {
-    "headline": "الزيدي إلى السعودية لأداء مناسك العمرة - العربية",
-    "summary": "الزيدي إلى السعودية لأداء مناسك العمرة العربية",
-    "source": "العربية",
+    "headline": "ارتفاع أسعار الذهب في السعودية اليوم - أريبيان بزنس",
+    "summary": "ارتفاع أسعار الذهب في السعودية اليوم أريبيان بزنس",
+    "source": "أريبيان بزنس",
     "date": "31 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNX0pjZnU1d1A5eU02ZmhXR05QZExiOFJQMDNzb0VYWEk1SmlZUGVYMnVUaG16ekF6LWhBUm5CU2hpUDVoM1d0QVBTMzdxaVRzVjViWld6YW1uWFdGU1BpRzV6T3Y4VUtnT0NrZFFGZ21Jdnd3MG9zMWNQREVTS0V6NkNYNFpVZVdvWFNsanFZRjlLZ0syOWQ3enNVYllrdURuQmRVQ21ScEktdmNKZ05rYWd6TXoxVzRtOEtrbWxMeXYwRl83OEZTTlBlZDFNNVNfOC1yWTBSdGlMTGxKcjlGZDFoeE05RTZSdTNGOUNDN3N1TTZZSTA3YmhSbjBEcXlNeEgzdDA0ZEQtVTcwMkRoTHNWOWpwU1FGSE1lUkxOSGplTTh0WjlyRDZxN2ZoU000dFZSakhUUERHekdya0JPT0NKcDhIeTlYU2JPenAtOFU0S1oyMUJMYXpjTmozc19nUDZ0QVBWVzlFb29CSlo3NU9hUkhfeTQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQdjBoUUhQWE1pNXNzaTRZdEVFaURIazBDYXZVbVUxTFhtMGJSZ0ZTYU9yTmM4djUtcWh3bFhJT1o4ZngxSWh5QzR5YTd3RnNtdXZXaUxVajl6TnU4TGZXVWhTRjZ4SkhkbDZLZklvWXFBekRxa3E5MU0tNXNoeHJQel8yOXVmb3BfZGQwdnl3WERPT1pzR25VaDRSMmtqZGlxendqbDFsalc5Z1g1NFo4NjJvQmhvWHFTRHJhdGltdFRMRzZfWWNPV1AwUVNscmtYc3lpck9kRGtnbzZma3dWVTM4bFFjY0RRdW8xMjRKSGVEalRhaVA4RTVVVGZTUVY5R2U4VklEcHR6VTJCVng1YVNXTjktWTJOSnBYdEFTV1gwXy1xX1lnZnVfTFc3OGxWbWRhLTRmbzdmQ0IwZ0treFZleE1MUzNET0FScHhHRDhGbWVFUHd2SXRDdXNCZ25PX19BMTlFcURiSjZQbTdUZ001WTRiQ2s?oc=5",
     "rank": 12
    },
    {
-    "headline": "حصيلة الإعدامات في السعودية خلال 2026.. 248 إعداماً وتراجع بنحو 30 بالمئة عن العام السابق - Euronews.com",
-    "summary": "حصيلة الإعدامات في السعودية خلال 2026.. 248 إعداماً وتراجع بنحو 30 بالمئة عن العام السابق Euronews.com",
-    "source": "Euronews.com",
+    "headline": "مواقيت الصلاة السعودية اليوم الجمعة 1 يناير 2027 - صحيفة الوئام",
+    "summary": "مواقيت الصلاة السعودية اليوم الجمعة 1 يناير 2027 صحيفة الوئام",
+    "source": "صحيفة الوئام",
     "date": "01 Jan 2027",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQXYzVGtCNjVub1lhT1VQV3Q3X19FM2JoNDd4ZlNQVlEwWmlENnNwdkVWbXBfX2VIMXZLY1cwNGlTcnV4ZXBJNXk3eDNsMktIUnhxeUEteG55M25WckdjZGtrMUp6YzJBX2tGRDduOGpUSlJIRUx5ckE2QWZMQXZnLWhveVZXeUlkcHpKT0hYOFNmcDBCRTIwb1poLVN1ZU53VkJtcV9mTFNLZzI5RlhZVkYzVG9lVTd6d0pKWDJBejNPUUU?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNeVBNT0g1U2dPamN1QUtpeHBqcnRXSlFMSXFhNmhVNHhxMVhXcGxiaGtGRVk0MmVGbm1reDlPcHFjcU1vMnZaR1B2TXctUGYxWC1OVFFyUmdBWlMxSVkzTXFENjA2QW5oR1JKSzJicGR5Rlg5RHRjaXUtaUN0Z1RWQk9BaFNRSE5oUEdsM3ZSQ2NCZFpEOE81ZW5GbHNQbWROeVNVYkN0a0xxRVFJVHViUTFadVRINVktMFVlOW12UlBHcjZWUGctWFY2M2N6Rzk5UGpsQ0o0eDRYRHJWRllGd0VyM3NtNER0bnRYM1JHcXplc0NuOFJxMW41bjBSakMwZ2lfNVZmWXFfdnRuZUtYMkVlSGw5RnRYOFZpQlZodw?oc=5",
     "rank": 13
    },
    {
-    "headline": "مجلس الوزراء يحدد المقصود بعبارة «سعودي الأصل» في الأنظمة - صحيفة عاجل",
-    "summary": "مجلس الوزراء يحدد المقصود بعبارة «سعودي الأصل» في الأنظمة صحيفة عاجل",
-    "source": "صحيفة عاجل",
-    "date": "01 Jan 2027",
+    "headline": "ارتفاع أسعار الفضة في السعودية اليوم الخميس 31 ديسمبر 2026 - مجلة الرجل",
+    "summary": "ارتفاع أسعار الفضة في السعودية اليوم الخميس 31 ديسمبر 2026 مجلة الرجل",
+    "source": "مجلة الرجل",
+    "date": "31 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE14RUw1X3lGZ0hodEY3blk1ckJmQmx5eGNPdWpHTTIyRW9Dek1hME80YUhxOFpqYXBHY1BNb0xJRzlsRGZkdmc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQVE9FeXJoNkJ2cXVCOWw2UzF6U3Q5bTQ5d1VodXo0MUNYb1MxLTl5akFoRnFZbVNMZEZYeFpVN0p6V3Fvemc5TXh0cktsTU5abW9YSVVzXzZZYzFadm1Fa3V0cWNnWTFiSzl0NWJtX3cwSTFvQjhlUXUzSkVDcTFBZWgySFVLOHg1NXI4dDhsRWtDZnJKTFhvZ3p6aEcyUzM2NlQxOHRaTmoxWThxSVVLWHFjVWlweGJLb2JMNFZWWUxCUDRPRTBqdk42c3g3VGlRSzFzMF95VGtIcG9hVW5qTkhwZXN6bFgxLWxtZ21YS1psTnFmY0FfdnloUlVXbDEzSmdaSFVxYmx3TGJWVnBaUS14MC1BRkQ4bUxMdGtHZ045aHN3SXVjZVl4aWE2UkkyNnhOU0RvaWNiSUdTOE1KbEIwbVRvUEhTVU5NN0ZuYnBabHlOYlprZHlpT3UxVUtEWkNCcEZwaWFaWXhGb2RCSDktNXVkTVV1cllqaDAwOEJiZnptZjhSTW9MRGc5bUx4eDNXd0N3cGRoU0twQ0U0enJDdU5TT2NpYXRCVkc0c183d0ptY3ZQZWJWRjRORmc2Uk8yVDNlR2xMeS1CWGk3dXBieG0zRzR3a0J4VFI1M1AyeXdyMW1zOEVEbU5sQQ?oc=5",
     "rank": 14
    },
    {
-    "headline": "السعودية.. الملك سلمان الابن الـ25 للملك عبدالعزيز من البدايات للمناصب بذكرى ميلاده الـ91 - CNN Arabic",
-    "summary": "السعودية.. الملك سلمان الابن الـ25 للملك عبدالعزيز من البدايات للمناصب بذكرى ميلاده الـ91 CNN Arabic",
-    "source": "CNN Arabic",
-    "date": "31 Dec 2026",
+    "headline": "وين راحت الألوان؟ عهود تلوّن علوم السعودية اليوم.. لكل لون دلالة.. ولكل علم حكاية - عكاظ",
+    "summary": "وين راحت الألوان؟ عهود تلوّن علوم السعودية اليوم.. لكل لون دلالة.. ولكل علم حكاية عكاظ",
+    "source": "عكاظ",
+    "date": "29 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR0phN0dUdXQzSEpkYzlza0NRcTJ5T3dhUHRLTzJaZmdSMUdfUVRGTkZVcEZoMjVqTXgyblFTTzV0S1Z4MFpubUlMaDhGUVRtWkhBbVA2WjlIWEtzYmNhVXR0MEQ4Um5tcjlNM3VYS01zTVdmMHdTamdvbWRCRUo2MVVSVHEzMzVSSk9VU2xBV0ZlSlU?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xXzkxNmo5dHVRSzlGOUtxWHFGSVR1elVoUmVCc2dLa0E0Q1BFX2FUYVJ5NVJTRmpQWUYxQlVEaVhDU2g4TzBRdmZZc2tnUV9sOUhJVUNZcHRWZVVD?oc=5",
     "rank": 15
    },
    {
-    "headline": "مقتل 11 يمنياً في غارة شمالي صنعاء، واستهداف مسجد في تعز - BBC",
-    "summary": "مقتل 11 يمنياً في غارة شمالي صنعاء، واستهداف مسجد في تعز BBC",
-    "source": "BBC",
+    "headline": "ارتفاع أسعار الذهب في السعودية اليوم الخميس - مجلة الرجل",
+    "summary": "ارتفاع أسعار الذهب في السعودية اليوم الخميس مجلة الرجل",
+    "source": "مجلة الرجل",
     "date": "31 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJeUJ2MjZxYldtQWxHejBqV1p0UzY3b0pXcFgtTE1XUW5rVVotQlM4UHpLZkw0bnA4LU9aazVXTnU2bzBtNWtDZTFPN0NPRWJvOW0zZVZTaUxhd2J4YWfSAWNBVV95cUxPNjZ5SnhTRXdOV1NwT01UeU9zbVJaWVRTYjJWdFRjd0RNRm1oa2tlbk4wOVI4OFc2d0ZlOEVXMnhtRi1KYWtUWktUQmRrMGFSdEVlUmtlVDhva1haWEFCb0lMdGc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNNXJDUjZHRFRKdjRtSnpJU1lNalJVemp4eFJnNTVacTNkQWRaQ3ptaERXd044UVVVWlE1NExNTjBxOG5Wdy1oOTNhcGhJSEQ5X1RnaDhwYXVCbmZOV1drelpNQjdoVGQxRkpsVUdUQmlick9CTFNxeTAtRTFWQi1KTHZWaVRVMkhsZXNfTDZyRzZwY0pzRGVZX2FZY0FvUTRJOXpSYlFKODExSG9SR3RiQ3VjbEVxWEFJNDZ3ZGthSTJFYWQwUXRsQVFabDNwZDExSmh1VWR2SHdsWlFIYmRZNUhoZThGLWdvUWkyRy0zY3lrXzBXbDdtLV9MaHQxVXNyXzR2QjZXTGdKNWk1M2dNXzRxMjBsbk03SGJjekZfV2dxMG9lSnJmUGZIZTZhMmIzTE1ZWE9URFJ1bjEzbWdWTFFxYnZ3Ni05aVhIQlh3dS1EcGRacEhhelpkbXQ3VVFzejBYaU5KZEpGeFlLdXBmQzExcWlyZ29yUXZXWWMtaWozN0VlT1FXQVlYbWRuWnlRUGFHVGhzeFZOdHlOYkhWRVFBNk9rQVA4SFVhRF9NYW92Zw?oc=5",
     "rank": 16
    },
    {
-    "headline": "برعاية كريمة من خادم الحرمين وباقتراح من ولي العهد تحتفل المملكة بمرور 300 عام على تأسيس الدولة السعودية 22 فبراير المقبل حتى نهاية العام - جريدة الرياض",
-    "summary": "برعاية كريمة من خادم الحرمين وباقتراح من ولي العهد تحتفل المملكة بمرور 300 عام على تأسيس الدولة السعودية 22 فبراير المقبل حتى نهاية العام جريدة الرياض",
-    "source": "جريدة الرياض",
-    "date": "30 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBfRXZiZGNEZkJIcTE4YWllQjNsOW51VVNQZnpMcWZFaXp2TE1nU3FXT3MwakIyTFdfWURYRVRfSXFuYTdmR2V3?oc=5",
+    "headline": "الدفاع المدني السعودي: مقتل امرأتين وإصابة 24 إثر اعتراض صاروخ فوق الرياض - BBC",
+    "summary": "الدفاع المدني السعودي: مقتل امرأتين وإصابة 24 إثر اعتراض صاروخ فوق الرياض BBC",
+    "source": "BBC",
+    "date": "26 Dec 2026",
+    "tag": "security",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wT1dNcHJmeTZtaGZUZ3l2MWpvS3N0emgzUkNCNTEtTzJhY1pVRzM3bTVFWng0LWtZMF9kVUVPbUtUcXB4c2xFYVlIazBEOEtEeW45Tm52Rm1oNUxkQ3fSAWNBVV95cUxNYTBUa1pvNWFFdm5hT290UlQ2TWFuYm81aUtwM0JLMDM4Q3p2OFlhWm1nblhmQVhGTE40R3lMTmUxOXRIdkp3bDdIZTg3aEJpWXZ6VHNFdHk1WFlhMENsQUx6cUU?oc=5",
     "rank": 17
    },
    {
-    "headline": "السعودية تتصدر عربيًا بـ40% من مسطحات البناء الأخضر - صحيفة الوطن",
-    "summary": "السعودية تتصدر عربيًا بـ40% من مسطحات البناء الأخضر صحيفة الوطن",
-    "source": "صحيفة الوطن",
+    "headline": "السعودية تمدد مبادرة إلغاء الغرامات الضريبية 6 أشهر ابتداء من اليوم - الاقتصادية",
+    "summary": "السعودية تمدد مبادرة إلغاء الغرامات الضريبية 6 أشهر ابتداء من اليوم الاقتصادية",
+    "source": "الاقتصادية",
     "date": "01 Jan 2027",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQb2YzRldVM3RnbGJpVU1NYTY3dUV6MllINGZzd2FIRHBabUtOX3A5YXB4Y1BZc09NNVZOY2c4c2pVVlVzQ2VCMGY0aGMxekR1dzFFZmlxRHR3bUhDcEJlQWJNZjkwWFQwU2VETi0tZTgwQ2ZhQ3FfU0Y2UWFDWlRaQUNkQ1lFNi1mRHREMTBOZmV3ZDlfd2VmLWVJYlFISGRWb2ctcmhNT19qQmgyQnhqdUVCU0lWR1JoSkU0NHo2MzhXZFV5c0V1Z2ctWXBlakNOYkllamFsTVhyRXZab3BKcnphWkN3Ukh6eHctQU5RZXpaSnh4SXY5MFp1eC11Um5FZUtpcTJGWGVDRlM3b2ZCSjhJZ2F1c01qdGdsb0d4UGVJNnNPRmxlN1lNM1VpQ2szM2tCQTlFMWYzdTZGdFpHMGIwWGlyTExMZVlpQ2pVN1NWd3ZCRGM3RVkwbjJxaWtobTRCVmVwYXFOOXd5czNzLVpubVZTaUJfNGhBQlZ6VVV6a3p6Um0ydnZUTGNyMVE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMizARBVV95cUxQSlJZUG01YVFOcDJxRVFkRFl0cGNYNFA2eTRmMXdqa2xUOS13SGF0MUpTLTRXb0xwUy02dzNkRTViZ0hHcjdTa25jdEFDR3N2VHprMTF6SHZ5SVJOM2cyNUtlaTN2a0xfZUV0VzZwSmZIWXU0NXNGbHA1VUpOLWlkWlUwMnBwQVhXdDFzVnNabGZMUl9yY0x1eUZ1bHJXYndBVUpqLXpqenRtZFdKUFBwUnR6Z1pvU2pCWDRJQV9QaWpuNnd5Rmc1QlVjaUM4RnVoWkVEVFBBeTlKSTF0NGFqa053UG9YN29lTUhkNy00OEo0NGZSVG43UGFiU1ZVTy1WR0RrSGZIeF8xVHlFa1N3a05UUlZsNTNSbzBUUXVpc3hwaHFPNFVlWDY3M1JtQ0FQWG54a21weGdZdkw2eEpuYXR3ckJ2V2xCLXRFNmtFOXd2NnpNUFpnTW5nQWNlVjVIUGg3Z25hNGlWWXhwRmg4VExVaC1nUFZpSlNnSl9oeElLUkhCYVR4M25NMTduVXJmUFR2Z29zSjU2bTNET3J0X1Y4eW93TmFZRUhqNkdFT1VuWEpVTjFQLXk2aHFHNHk2YTRGRDF2bEZHcUVFLVZtc2JLN2lEWnk2NjdtSnZFcG1wMkdVd3o3NzNFTjhsX3VXRzlSbU1lWW9CUXQzY0Zxc1U5VHBNb1g2QkhsYTVDMU5EdzNteGFkQjAxblZVNmpodEJLM2VrVGN1MTZ2Zzktd09yMlVjLWYyMVNmbUh2LVJGT0tGeGo4ZW5vaGo?oc=5",
     "rank": 18
    },
    {
-    "headline": "الحوثيون يعلنون مهاجمة منشآت طاقة ومطار في السعودية - Reuters",
-    "summary": "الحوثيون يعلنون مهاجمة منشآت طاقة ومطار في السعودية Reuters",
+    "headline": "السعودية تعتمد خطة الاقتراض لعام 2027 - Reuters",
+    "summary": "السعودية تعتمد خطة الاقتراض لعام 2027 Reuters",
     "source": "Reuters",
-    "date": "29 Dec 2026",
+    "date": "01 Jan 2027",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xb3ZvaGowVjhDeHRuNnl4ZDRYNDVQckx6RW00a1dFSTJTZGdJRC0zUlRQNVVRZDRoQXV2T0NmRzRlMUw4aERnTlM4WGNTZnE4dFM3R05neU9KQkFsLTlEZlNBeWp3QTEwR29rM3lhQTBaSzRzNkkyOUYxdw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6V2toaTEtX0plVGVEMjZSbUliM1dHNmgxT2kwSE93TlYzUmRPU21BWncxX3ZLMVlLMkJtT0I0U3hQcTNmSlUzY1R2bzFCN1o4R2lYM0s3MTIzS0NjWDdMV0RrZXRNc3dWb3A4RHZWTWczQjF1Mk9sRDA2cVJWZ0E?oc=5",
     "rank": 19
    },
    {
-    "headline": "المملكة تحتفل بمرور 300 عام على تأسيس الدولة السعودية حتى نهاية 2027 - صحيفة سبق الإلكترونية",
-    "summary": "المملكة تحتفل بمرور 300 عام على تأسيس الدولة السعودية حتى نهاية 2027 صحيفة سبق الإلكترونية",
-    "source": "صحيفة سبق الإلكترونية",
-    "date": "30 Dec 2026",
+    "headline": "أسعار الذهب اليوم في السعودية الجمعة 1 يناير 2027.. آخر تحديث - CNN الاقتصادية",
+    "summary": "أسعار الذهب اليوم في السعودية الجمعة 1 يناير 2027.. آخر تحديث CNN الاقتصادية",
+    "source": "CNN الاقتصادية",
+    "date": "01 Jan 2027",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9sbDFzY1pKd3dBakNZTElkVE1CXzQ5dGZWazlUWmM1LTFITEVHNFlLUXRyc1h0TEtveTFuX2RVUzhzSEtQRDU4?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxOTGNqYlR5dmc4YmR6OVltQlFXWVRkTWZCVEEyUHlLRFppOHpnV25lVDVtdVVvaGFMSDB6T1dMNkMxczI4VGxkVWJfZG84MGk2UW9UT3lvV0drd2JGOGlfM2dZR3c3aU4tZ1dIa2V4c3BUN0R2d3Vqc0VKV0tfWDZXNHhzQ0UxNUR3SVFCY216RVpBcEV4ZGNFcDJ6Nml6cnZkcGRhNkRqMWRnc1REdmQ0b0YzYjFoelQ2cmlqUm5fT29DZWI5MXBQVVF4R2JVR050bWJfTnpOY3J3M0FyVlZlRGd0Vm5qS2stRVBBZWhDdFhjbWRSU29JQjd6b1RHTV9BSzNfNnE0ZGhBTTVkQTZZbjNwRy03X1hjcGZLN3hURU5rYzBMaHY5UkswWmhMRlJtVDJiWXpPMmxWWFh5VlhtUHN0S1NqMnJxOGMweWRXdGtzWUZHaXRaYzZlQUo4YmdBVjVLS1MybWVvSVAxVFY2V0txS2E2Y0lFcjVYRDhPU0E5NC0zOF9wMUhGamVwYlBuMVZSLTVJaXE2cHRhNjNMd2RtTm9IMUZHeFNnNUEwWmxMOUJxRkFsNWVENEdJZS1LdFEtZTF3WHFhZWdhRkZNLXhSbmdFTi12?oc=5",
     "rank": 20
    }
   ],
@@ -2739,31 +2746,13 @@
     "rank": 26
    },
    {
-    "headline": "Israel aims to revive India-Middle East-Europe economic corridor plan - Reuters",
-    "summary": "Israel aims to revive India-Middle East-Europe economic corridor plan Reuters",
-    "source": "Reuters",
-    "date": "31 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT2xuR0VoZkFSeEJDdWZ3RWxKaW5YcWN6VVNVR2FnUDdXRHd0UG1rQ2dJcGQyemJnYWZUaUdRNmZ4cFI2X1lTbVRHem5fRGhQNEZIeVRoQ3Z4MVBid3JZWXlzTmYwN3hNTHlmdWJta29PWFc5bVR1QXFBbDZjcDdfSXd0bjN3SE9pSVlHMFRtRWkteTRoOE5veDA2czE5M1NacFFobzAzSWVoR3RJdmZjRURyMHVwU3EzMVRGag?oc=5",
-    "rank": 27
-   },
-   {
-    "headline": "Iran Says It Will Host Five Regional Foreign Ministers for Security Talks - The Defense Post",
-    "summary": "Iran Says It Will Host Five Regional Foreign Ministers for Security Talks The Defense Post",
-    "source": "The Defense Post",
-    "date": "01 Jan 2027",
-    "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VdEpieXBTcVlsN2dxSkNoNlRrV2hOUWl5WUxQVWdqR2JoZ0puN2d4dGlSWFJPNzFlYWV0QlpaUW1qcWU5ZWVpRGF4d2ZuZExVNEI5YWw4eDNtcTUtQTBpLWUzN0FWYjNhZHpzUVppV3A4UXRQT3c?oc=5",
-    "rank": 28
-   },
-   {
     "headline": "Saudi Arabia briefly warns Riyadh as Houthis threaten commercial tower | Middle East News - Yeni Safak English",
     "summary": "Saudi Arabia briefly warns Riyadh as Houthis threaten commercial tower | Middle East News Yeni Safak English",
     "source": "Yeni Safak English",
     "date": "31 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcURnd2tPYTk0WHpfc2RiZ3BJalFmYnNMM081d1l2QzZfZE5vQ05UZnhkTnd5WnRsRmgwNE9TbDUzNE84S1RneE8xUFZlWEgwT0h3TEpOYm9DZGs0NEs3YW1CN3dQV244SkpJbDhuMVZ0Z296b1Juak5FRkx0R3dHX1JXbTJNRFdyYWFDVVJXQ3B4S2F1aV92aE1pZ2ltX3RuUl9iS21Sdk82ZWNHS0E?oc=5",
-    "rank": 29
+    "rank": 27
    },
    {
     "headline": "الشرق الأوسط.. هجمات حوثية على السعودية وترمب يدرس التحرك ضد إيران | التلفزيون العربي - التلفزيون العربي",
@@ -2772,16 +2761,25 @@
     "date": "31 Dec 2026",
     "tag": "security",
     "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxQSEtKRjE5a0pCRUg1M0RUbVZGajM0ZFVCbVNQWkpKT0hkRFhUMUsxQ0ZTRGppNUM0bHN1WmkyR2dkcWN4ZjVMXzl0ZHd3bVd1UTNpZG5hT2l4LTduME9kVVNyVlAteWZaTEZuWTl2THd5TDRmRnBXMTQyekhaa245aVlDM3J6X2VjbmtnZkw0czQtY05mUk9zYVNJRWFTRUlwSDMzNnNIUDNzRXZreElJRjVneVh0LXgxRTl5LTdyb0FUdWpqNXAwUDkwSG90cXZueEFJdEVtV0NsdnV0YWdlWlloV0h0cnVQcmlZS1NrdWZWOTNzaVduMUl1d2V4T0RKX3h1VGhZSnI4UHZ5Uy05c1FMX2U0RHZCN19HbTJIcldlOTJwZUd6UGc4dmVVR1VJUExhLWxkbV9UaEZob3lMQmowenBFVWlEUGNqUjdya2RiUVJzMzZ1eWQtdF9laVR2LURMNzZuRkl5XzBYb1JMVG9DV3lkYXlSOHU2TWNRVm9CMEVUY3BKQldjUVVEWGQ0SzktTjFVckVQRWJSUkF6OUZfdEZlbThPTWVUaW5uYU5UOTM3Q3g5SG5Hdmp2eHFIQ2tXeDB6MlQzNFFDU3hBcjZmUWJVSmIzZGJQZ2xwTFRiU2pIaHVUN1JNS0lzSjlJRUpxNXBhLU13R2NycEVBd9IBhgRBVV95cUxQTURYS0hyZWswa2JtUHN4X285R2J6WnozMlMzVVBudlpmTjJ5cll5R3YzdklLUHJJREg4YVhnT01Uakp4cGRrQ1Nfc2kteEpvbWsyZEZKT1JGb0lRSjR0SEE0Q1FfcjkxYi1aTEt3cWxxYVlpc29jV0ZOdFVVZjh0R3Y1THNKTTduQlc2VXNWemJVS3YzM2FVS0w2eUI5eFVTb25SbWQydTI1dDNkUUNXYUlRdXotU2FEUDRTOXdOTXpkZVhfVWNiemYwdUZIbnY3SjBRem9aSkZxUWd1OWRHZHZnWFFfcUdxcTZHZWkteG8tbDVlQWRoSWRZU2lyMjF5cTF1cDlyUm1qMHpuZGYwVEczamFmZW9MSVVWMFZUMlJXWGpnZG82WjJTYjM1TF9oX2xWZzBTNnZxcW5Jcno0RTdpZVVZaXp2cDVPd0dyUW1YOGdUVS1VZjRzdWRFUklGZElmejFvSmd4YUd6UE92NlpMUUJoQUphcVBDUTdFR2x2QVFaTV95eHo1T3E0eXhReTV6RkhkeEVnREhwemRpcVZrbDByaXV2MEpqeThfY1lXbkJBNXJYcW8zMmRLWk9FWHc0RG5UQ1ZZYVB1VDdnS0JnVVVLYXJpT0pXSExWdWVVUHp3b3ZQMW0xYUpYcXFWS1NycXNZM3RuSWFoWi1fZkY0WHRMZw?oc=5",
-    "rank": 30
+    "rank": 28
+   },
+   {
+    "headline": "السعودية:اختتام أعمال اجتماع اللجنة التوجيهية لأمن الطيران في الشرق الأوسط بمشاركة أردنية - وكالة عمان جو الاخبارية",
+    "summary": "السعودية:اختتام أعمال اجتماع اللجنة التوجيهية لأمن الطيران في الشرق الأوسط بمشاركة أردنية وكالة عمان جو الاخبارية",
+    "source": "وكالة عمان جو الاخبارية",
+    "date": "31 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4SmhsRjBCSlZxS3VEbDJkN2dHZ0MweW9yeld4WldjSi1ZY2RwNjdQRnZ6WHMyajBRd3gzOGk3WHFvN1p6NXd5dkJsaVRpdw?oc=5",
+    "rank": 29
    },
    {
     "headline": "مرشحة السعودية لقيادة «الصحة العالمية»: سأعمل على إعادة ترتيب أولويات المنظمة وتعزيز فاعليتها - الشرق الأوسط",
     "summary": "مرشحة السعودية لقيادة «الصحة العالمية»: سأعمل على إعادة ترتيب أولويات المنظمة وتعزيز فاعليتها الشرق الأوسط",
     "source": "الشرق الأوسط",
-    "date": "01 Jan 1970",
+    "date": "01 Jan 2027",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxPQVV0cmhOeTJLY3pkRjFNbThmQ3NNbnY3MktJMVp5YXlZUVFEekdCeTI0UTdKTmxvTGRFTnhhSGRzaDVxMFpDSWdOdnZTOTJuMFBOSmdPcWM0QUtxT0pqSGl4N2VZMHpGLUM3MXU3eVdZTmtoU1VNUTdKaHZ3Nk5hMTBfNU1qQ1NaZXNJQ0hzbW9ncVBUb3NYR1JET0ZWM1hSNXlGY3FUTG40cmxoclFualZRNW1FM1pQdi1ORmQ1MHZqRGNRWVNJV3JUQmRxMWcxTHFGZGFKR19WS3J1VzZUd0xTRGtzUGNGZ2lRdUVoeldfZjF0UUV5NXpESEJxNjBBYWNDOXhOa2V1MGdidXUxZFZxdC1KNGlPN2ZqUkM5Qm5aUGlITHQxZzdTRjJwZjRHYVhrN1ZGV24wQ3BJVXE3RWE1ZlZGOHdXbHZyV3RGR1d4WGtrYlJ0R2RnX1NqMWxtamRCeE5TYVoxczFpV0FzMEhhY3VSS3VudFRjMFQ4QWt3VDZqSm43QU1LODBZWjNjRHJFWVpBLWNRTllPWDZEQnh2SWJCZnlaV3FjRWxmUHVVY3JGOGFwdDNvQS0yaXFLV2ZKUXdVVGg4ajJoTXdsWm9aYzlXXzNwOENiR2x2UGlaTEIxczgzYzlYNmhCNU9EU3FlYnhOYldVV2pJS2FZVDdLYkVjRk9TXzRBZGVFdTdFd2d4TGplX2ljSkpjS05iNE8xRFgwYkxDSGN0RXREZ1V2TWFCUW9oU3phbmUwN3pKZVBTOEhoM2t2dVoxeS1OeWphU19NdzJzcHZiWExjbzZLSUl4clFMamQzYlNiSUZmQzEzX1VjMXk1Ml9vVGZyZUVwLXNHc2dKdWNtYU1HaVFpdTNFQXdWTmpzSThoWVBQOVVNSlp2cA?oc=5",
-    "rank": 31
+    "rank": 30
    },
    {
     "headline": "السعودية توسّع تصنيف الأنشطة الاقتصادية في بيانات الناتج المحلي إلى 24 نشاطاً - الشرق الأوسط",
@@ -2790,15 +2788,24 @@
     "date": "01 Jan 2027",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMikwVBVV95cUxNelJkOFdfUXRZcy14eUhmOTZWb0g1NWk5T2FhQzRsaEtJZThYMDRkY0NaT0xibV9MRzJaTnNGLWpPQnViNEVvYm5wZVd2WlpzaVJlYnlsdVVZRFI3QTRlSC1yMkk4QkhVaEd1MTR6TGlFcjNnY3lRNlpLbGIyYzFRcFY1X2w0NlhWWTRPYmlRWm5YcWhvazRNZU1lbk1jXzhvVzllRDZDeGNmQWZROHNNbEZHODRfUzJ6em8wY3BXWlpCUVI2OFZ0QWpDeXFyVnh0OU85MmpkVGhZTExuRWlEQ1NZa0UyUmd2dFJzbFVhek9wVkZNOGh2Vy15RjhMaWxGN0Q3bHdCNkVnckQ3b1h2OXprbWd0UU9mYUwyZUIyTmVZVGJmVkxkVWdkYmg2c2lQaUdlTkRjd05CNDdqLXFWLTVXZ1VuRFh2OWdzNHhMb05WRmNKTk1TR2haX1lBRVhKemJ3QVJJT202UjZTaDNaYURoSnlTU0dNZm1iNURkOVFlbVRxRUs0SzhUUXlqaHB0VGpBYmtuYVF4NGkwVldQRDRvbUhCTXRxNVlmUTNCUEdIeFVPSHJVb1RvNDg2bjcwbUxyVHpKYmRpbHVTYmFfN1MzTXhLQWNiWkZ0R3pIRGdIbk5pWHQ5RWxJRkdMOXZrQkkzc2t4bWlUYXJoLUU5RHVIdUhZTGNOZ2tuSWJmcmJCbkdYSG5lbGNRWEVkaFNMeXlnM0o2ejVTV0tKWnB5UGtSS1ZXRUlKRGNtWnVCd0pmZkRQd1BhV3dMOUFVSFU3andnSHZHMjd3QzlENVVtN2VDaUtYWG90MVpEV2dRZHpuUk5pUUFLZnpEaTFUWjBINDBrSjF4Mk1mckYxVmRjYUdEWQ?oc=5",
-    "rank": 32
+    "rank": 31
    },
    {
     "headline": "«السعودية للشحن» لـ«الشرق الأوسط»: الذكاء الاصطناعي يرفع كفاءتنا... ونعد لمضاعفة الأسطول - الشرق الأوسط",
     "summary": "«السعودية للشحن» لـ«الشرق الأوسط»: الذكاء الاصطناعي يرفع كفاءتنا... ونعد لمضاعفة الأسطول الشرق الأوسط",
     "source": "الشرق الأوسط",
-    "date": "01 Jan 1970",
+    "date": "30 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMivwVBVV95cUxORTBja3hneUJCRUxFWkJVODNqUXdUaWhHdkpsYUgtWVg3OTFIVHVoc29raGVlV2pSb3RwNjNvbkN0MlhQOVh2V1ptVTR3dzJkZFRlOU81OGR6SFhPeDVTTVhjVWVHTG10VUFQd280NUZndkdLTkFxN2NwUUx1TUVpajBrc0ZEVTdjbzNvWFNZTFFXVVNPUlVZcG1ERWNFaTVodEpmSG1Wc25LWVRiVlVTTnpLVlNkMDI4VDFveDAydkh0ekxwRkJCVVN1eGZFZmVXRjJ3NGVobGJLVlI1ZzU4anVMaGNfa0wySG04NW02QlpNamIycE9Md1pNcVVsUERBU3RQQ3A4X0ZBUTRxck01N1B2OXFvN0Y1ckJSSEJhSUVCT1VvZGtWZnRjV1lYbUMtYU5SNW5DODFTNEkxamN3bEw3bTZlYWFZaFdQQUxQQWFJa0tFeWNzcmtzOXlYblNVQU5Lb1NkQWkxODVtSUl1WUR4X25iQjhlZ1NJWnJzaHFZNlZiMlpTQllsOGpvcENWV0dGbkZuSzVyTTlfSGdUQ2ZkeTF3OTVGYmdrdWN4ZDdBeEMxWXE5TW81eVBoMDdGTVhMaVZHUll3X21CN0I5b3JjVWtaWnU1T0VJb1MzSmo1bk94Y2pONVdrbTNPVHVQeWtqN19QYTVTQkRwMHVidDFTenkxbkVxRkdJdGlXX3hXWGI3OTBNTDFUc0t1QWp5OTB4cG5vcy1qOUt6SFBKbFBuQlNVRHFEVEhPNFlHZlA3dXVadlNqTF92OElLdWZfazJBNkdwSUFsMVJWNXA4NkRCRlprWVFBd3YyWWRNRnJXV0tPanpET3NhanJDSWpOQUItU1JJU2FfX2k1U2dsUjJtbnphaWNNRWp5blRTTU5JakI1S1ZpQ1NaeDZObDBpSklyN3lMclV0V3YyYjhF?oc=5",
+    "rank": 32
+   },
+   {
+    "headline": "«SandboxAQ» لـ«الشرق الأوسط»: السعودية أمام فرصة لتحويل الذكاء الاصطناعي إلى صناعات قابلة للتصدير - الشرق الأوسط",
+    "summary": "«SandboxAQ» لـ«الشرق الأوسط»: السعودية أمام فرصة لتحويل الذكاء الاصطناعي إلى صناعات قابلة للتصدير الشرق الأوسط",
+    "source": "الشرق الأوسط",
+    "date": "01 Jan 2027",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMi-wRBVV95cUxPTUZGSVB4Z3NyZnpSLWpMWUNQTkpsRGNKQmRhR2xHQlBVNi1uQVZlSGx4WTJTOW1TMWFVZndpaUVlX0lFLXFkRGQxX0FiRGFYLWZ5bXhzTE9RWFJkekhVV2NaaVlJWnUxSXYwNTB4eUk3eU5iQmpQdU1LYWtiV1NVZ1JKa0FOZnhmaEJzOWVFVTBNR1JwQm1iMmJSOHdKLUVtaUZJWjNTS3BKaXRoOVZjTk1XNXR6dldHcFc5aldHNWhEMjhTRHBTenRlLVlEdGkwRUdKVTlCc0NnN1JyMHZfSldMem5qeU1UOUppUlNRTzRHUHgxOXhvWWFETTdaOXVNNHFTY2MyY05pZU8zMTQya1N5YW9sVUNtOTFHM0VTMGlMb3NoNHY4aTRTN2czY3lqWmlHQmRoOTVjWkc0SjZfd1AzRWVIclgtVXpSbGFyZFVnRmxvbGhydExLY05Tb0duNG9SNHNTWFVFWFAtMXp2MzlRN0Fsb3lpUzNhTFAzQ05jdF9CNGlmcDN6ZVVtSG1QYU9kY0psSElwNl85SEhhMHp3RFAzN1hFMGN2WEJsNjFjQnliUWxZb1prUnR5b3A5UU9hYl80WlFhUU9qQlpBZlhGY1lOZEk4Mk5rQ0RIWWFXcERWQmp0alQwYTFXUGxzM3VXbEtjZXNLV1UyWGNOTjk4YTY1UVNPMlphWTVjOTBITy14d2YzeW1Mbl9yWGJnOThpSENHclBSalozNEt6dWNLSlFBZjFfZmFfVXNjT2FwbU9YbUpSTG1XV0lKVjMwbDk1Y2hCX2xwZEFzbDEwV1Fremp1aDlTU3RSVjVCU25ZdmlRTXFNX0VKZw?oc=5",
     "rank": 33
    },
    {
@@ -2811,13 +2818,22 @@
     "rank": 34
    },
    {
+    "headline": "كيف أصبحت السعودية قوة عظمى على خريطة «الرياضات الإلكترونية»؟ - الشرق الأوسط",
+    "summary": "كيف أصبحت السعودية قوة عظمى على خريطة «الرياضات الإلكترونية»؟ الشرق الأوسط",
+    "source": "الشرق الأوسط",
+    "date": "01 Jan 2027",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxNaXRROVU0Z0dDMzhZbFItQWVhRXNaa1dweFdsZ3FjbVUzWlZQTjV5Vk1JeGYyMXhtLTZMVTJINm04QnB6Y2F5YVBtV0dNYnJvN0VTVkNEcVRVeVdhTFFtMjdoZ1luNkRraDVqZUswMWtkeG5kQnpweUNqTVZUT3NBVVlERjdYX0hFRHI1MnRoT1gtLWxSckRmS3ZuLUlMUjRnN1BBeURsUmNWRFVwd0tJQVNmZnRDVFlXT0NLdFlOTnllUGh2NGU3dUNfU0wwMmkzdnpoMGpQY0E5enZnaWZ5SXdQUkZSWDd2LVBxQmt0dGxoRHlLa0V6dHRjMnFkZm5rRTh1MU9MTUNjRDhzYzB5U0t1NS13ZWtXMVRERFBsOXROU21YT0tqVnFhSmphM0kteGFQQlI2QUNreFVuaDZMX2ZQdHdmT2xTb0VxcHctZDIxcHRFMmNwT1ZfTjE2RlZlUjNpTHh4TnFKa3luZ2hBSE9vcUxlbzk2WXhuVWZmZ09pM3FLQ1lId3RRUE93T0dUZ25lZ3kwazJsWEYtTGdXYzMyRGN2RExVajl3QUN3b091N2xoTktmWHhKUjhrSHpYOFAzeVB0V3NmVFRralZHX2QyTEc4QnRfM3E3MGRLSVRzMExNWWtrWHZVZGRaQXNCbklTd0RfV2pMdGFsc0gwakRLUkFZOFlqNndMOW1TWFRQUnBmTDl1bXh3QXlReWpudmt1VEQtNGQyQkl0SlFwMHg0OWZwN2lOOEFUVlowdFJoU3FUOUFUZGdNQWpHUEFoRmkxcklUT2VKQ1gzQTFfbFJOTGhWbnhYLWdSdDJnc2hXUm9JWjBr?oc=5",
+    "rank": 35
+   },
+   {
     "headline": "السعودية تطالب المجتمع الدولي بمحاسبة إسرائيل على انتهاكاتها - الشرق الأوسط",
     "summary": "السعودية تطالب المجتمع الدولي بمحاسبة إسرائيل على انتهاكاتها الشرق الأوسط",
     "source": "الشرق الأوسط",
     "date": "01 Jan 2027",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxPRi0wUHhPbFc4eWtKS2N6akhzUlNPdkdSaFByTjRPN3lsdlUyRmZTVEFZX0V4RldkN2R3RWF5U3dXNlY3X3QxVmg4ZXA5U2tadmp6X1o1YXNvbHp5MVFzS3h0ZEJjUDJmZ3RkUEtVRWNPZjRHckZkbGdFRTFkLXJRSlJ6bVdzR0tlV01xSUNPbnAtVGxVbTQxeGFJWFlCejZ1Ql90eUNCdXFPZU15UFNhMUY2SXNxU2hzS3ZtY3FkOU5yaDVuTW9fTUdQNnBPMEJod2U4cXhENWQ5QURGTmd6RG9GM3UtR195aHZja2hXOW4tM0RnaThZR0pRdnNvTWtPMVZqMF9ocW5FRjQ3QmdKc282T0owZldMOFBYSUZGVjhyRWctQ0Q2UnVHM05ialFLVDZlUWJzck9HbVp6WjB4SkEyVGxsZV9YTzlmOVY3a0tMbHpIT2J6MlpGQ3hscGwyblJBMjRyaEh0R2RocmJpSUJ4anlLcXFSNmkwMDUzc3pBajVWTmtLWXNiZnlQeHlkTGQ2U3ZTVmVVTEYtbjI3dVpTYjZlRUJHZnI2OHhzNUFwa0tuUHdvd3FMX05iMFhyNlUzanh3QnJHMVRldVJBT0dLQVFiZ1FfcUpvS0hwSmdKTEpuSXVtUTBrOTZSRkVvN2hEYmlIRXhnVnItdDF3dDNfR04yenBQcnBCeUlMT1hZdy1oYTM3M3d0UThUWHZmVlFlR282bDNpTXFLdDdTMi1xaXczZ1VDNURLQkxsZFYtekhubGp5MjFsMThjRGxFb3FjSlBaUzJxQjl6WXQ1YXFuX3lWSG9fdlQ5RkFxVVdqZ3FUVUJvdHV5NTBaVDN0U1FJOVZB?oc=5",
-    "rank": 35
+    "rank": 36
    },
    {
     "headline": "مدرب الاتفاق السعودي: الفوز على الفيحاء بداية جيدة للعام الجديد - الشرق الأوسط",
@@ -2826,39 +2842,12 @@
     "date": "01 Jan 2027",
     "tag": "sports",
     "url": "https://news.google.com/rss/articles/CBMiiAVBVV95cUxNTWFrQk9ESDJBRWRZQnpIZXRNY3dqLXM3bl85V1JDV25mM0NLTU51Yk02ZDVUQk1NTWNCWm1NZjRRV3JrbUFheEk2WVV6MmVRVWlTcmc5RmE2LWloYTNsWEJLZ3ZJb0h4NGN0bjZRel9GaFNMVUVwNWR6cHhneWFaSXd4VVZUVHBYa2J2OGZuMHF3dElsb3dBZ2Qzd1pZWHY0SGwzZTF6ay12ZVVLMHc2dGt3MWhXZXFWUXpSUlhHSlVRSndCYm9LZ2paTGlZUkJNOFp4RHFsTTdQMGMxNjFvMzBQMlZnOTRheWUxS09LVjhraW5tSjE2bTdpblItazFWbVBCUV9VcWI3WU9MYmY5MW81SDc0U0U4YS12ejMyb3htcjRMbzVWVUk2MnZKb0owUXpMNHRrQVZqTUtHRGJhTHVPZkMtSkZaVHVkTjJ5ay1TcVJPM2NYOUlPaVoyZUJ6d1QzbC1mVHh0S0VMTUtUbHhTY2V5WHZFbmNtUTV5b2pPSks1cWtHWktjbzBmbTk5bmxrVXE0bkxoQW9RVXBBZ1g4a21tWXhZNnJ5RjFZY0RIQk5TUWRsT2ZMb0hiSXZGdWdRU1JwS1l6bGNHZzhwSG1STWlsWm5Bc3ZmRU1CTVZlQl9PbUpVRDRROGE2dlFxeW5fLW9EMFdnZDNZNU9pc05DVlZaeHNFNzI5T3BmbjdOQl9xTXZHRkcta1hETUlVR0YyTHd3WENFLXJEY3NZb1ItNkM1a05xN3BnZGhKMlA4RW1vRjI1ME5aVEdjWGw4c1hfRFZtaVBLeVNqRGtDd1A5Ym8wZlBsVURmSmtzclFaNkY1V1luYm5QdGVLaXhKdEhNa3lNTTU?oc=5",
-    "rank": 36
-   },
-   {
-    "headline": "مصادر «الشرق الأوسط»: الهلال يراقب مؤشرات إنزاغي… والتوقف الآسيوي يرسم مستقبله - الشرق الأوسط",
-    "summary": "مصادر «الشرق الأوسط»: الهلال يراقب مؤشرات إنزاغي… والتوقف الآسيوي يرسم مستقبله الشرق الأوسط",
-    "source": "الشرق الأوسط",
-    "date": "01 Jan 1970",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMitAVBVV95cUxPekZQa1ZSUWYzc3ZnMVdYQ1VyLThzSV8zejE0SFV4OW5MOG96Nmk5aU5DVDQ2M0dMWlRtSmVYNEZSTVpBT0toWUs4azhFU254RWJ1ZVVSN0VwcENKWjRtVUwwdlRJclhGNDZTMEZOVlplMHk0N0s0Ul9lUzZCdGwtQkVfYzZFYTcwYmgya1FLOUZOS3FTYldJTjhySWs4YWhnWE5LVkJ6ZUdzREJrczFWY3d5OHdZeHdROURwYk95YUJJVzFoRU5jdVpaSnhjY2tBYnNvcEdaQjJXN0ZNYU5tVU05SlZBRWZaX240Qm5vbVBheGswdVNQTms5TDQtbEsxUWFzbGpYa1JuWFJkQlI3X3BSZDJUVzZjdlN5WmV5emQwRi1meG8wazU4ZkdsSDF2eDN1RVpldzhFSUYyRFpXRmxDUGdPZ3VGMzk0QmV3V3g1R3c0akgyNjNBYTloWWdiWERRc180NFBMaVg5Tld4cUo5UmtQZW4tZGhhVVM3T0F2dy0tYmhzU3M4WjZJd3h1QUsyWHdmS0tCSzltZnlLamZSSHdTNTdGREFfTXdabEJhNWgtWU1USmlnaHBweWhRbDBPVGQtSmtFU3RBTDV5bnVxTUMtdVFtc0dXN3BEcDdWVElJSmcxU3FqcFc4aVNUX1NJSnBVcHhMUVRodTJiaHI2cm1kamp4QkZnUTNlZ2ZFVEhTajJUMmtXLVZ3eTlka0piTW8xT2FPOWlzOGt5YTdoZXdHRE52UUNHUHpNWFNkSU1rY3RlMzZIUU5Nb0pUN0p0ZUM0MXhBaGhnbzhDWUd4OVRDc2U2QUd3ek9XU3NwNTF2el9peUUydkdFYUgxckV5OUJoMEJVV05HdG9IbWNiNExuLTZfNnFjczdqODBubzlOb1ljSjRzVGxSNmM3WTVjUQ?oc=5",
     "rank": 37
-   },
-   {
-    "headline": "الإيرادات التشغيلية للأنشطة الاقتصادية السعودية تتجاوز 1.3 تريليون دولار - الشرق الأوسط",
-    "summary": "الإيرادات التشغيلية للأنشطة الاقتصادية السعودية تتجاوز 1.3 تريليون دولار الشرق الأوسط",
-    "source": "الشرق الأوسط",
-    "date": "01 Jan 2027",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxNTGxyV2U2QVVoSFplNEJLb3dqUzR2cnVFQ25rTE42T1czdzNKMENIb25ybUNxLXo2OWZpVzJhLXFQRWVvd1JiQTU1R2lSSW9XdXhrbmdfQ2loWlM0NE5SZ3UxQkxVcDJMNHBQOGMteDk4N0s5YVhWUi00bWNsVkZZZGlJblFObUY1SVlscllvRDNoVXdzamhBb2JhU1plaFZFRjZBWi1GcUt3WEpFQ0lhdHUzYUxiM01BdDZFcDFEQkc4bVVfcV85Q05BbWc1cnYwNE5hMUdtT05YaWM1bWg0bm81SDhXX0hrbmhKMW81V2VQT3JEaS1kY2labEpfelQ2VTRkNzJ0clN0Y3RvNHlkdWJDTGV0MDVycGxFQ0xBejN3N0pfQ1FPMVh2N3ZlYmNHc011MmRfVEJ0WGtBVE1mQ21ac3Y2WTdWV0o1NUNKNEhEYkVzNW14TjNSeGR1RERXa3M4bWplQm5zSnF0ZVJSbUtRNVp4LXZYVFdueHpBYjgtbGFDU1J0d2tVSkx3czE0YUVKVEp1OUZZaUxfQlVVVlkzNlU1bk9PRmI4bEQ1YU9fZ0kwalF2N3dNeFZ6ZWxKOTNqY1hSdW9xM3lraEswWm1BY25PY1o5U3JpRGEzRWltN0RTOFVoTHJHcXU5M2ZDNElrVEJmaU1OMEFubDctcjZhSmhFTmZTRWJSUElkR1c2WFZZZUl2bk5ObmR1cXZPRnUxZC1BZ3VraFo0RFF6aFdmZW80aXE1VC1RRjFvaktLb0VlY2dzakdHOE1ZQjNqYmVsaTBReFJ6SUxLUFNMMVlybUcwZVl5ZTI2QzdiRUZZWnVOLVE0?oc=5",
-    "rank": 38
-   },
-   {
-    "headline": "«HP» لـ«الشرق الأوسط»: الذكاء الاصطناعي سيغيّر مسؤوليات الموظفين ومعايير التوظيف في السعودية - الشرق الأوسط",
-    "summary": "«HP» لـ«الشرق الأوسط»: الذكاء الاصطناعي سيغيّر مسؤوليات الموظفين ومعايير التوظيف في السعودية الشرق الأوسط",
-    "source": "الشرق الأوسط",
-    "date": "01 Jan 2027",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiqgVBVV95cUxPbldWb0FXMmtpelBqVjNvZi1ycnNIenh4WTI1YS01SDQ4cFpjbEY5WnNYUVM2MTFFckthRllLcE1XamhEdlNRSkpSMThqSXZ2MTBEeVFPbWJ3Mkstc09jU3RTSnRyTTZXb1hZY0M0OEJfU0FKNzJEVGoxVDBDeDRoVTFEZEQ5VlNEQVAweVY1MkV1cDlYS2N6Z3hOMXlxLWpoVURaZHBONXphNWxXTTFUTlVkQ1VCMjRMcTc1dnhrSmJNV3J0WjB2UVlTa3NrendlRGNKalNodFlhRmRSTkJESDNaLTdtNUlRckZYX3NNemZCNXR3WnBxVDdoSHF2MHI4VmxUNk8tZWl1TlA1Y3YzWVRzemNRLXJYa0dqV01hdEJHYVVIZjBIdEpUMTdKa3QxQUJmeFFwOFNxMHF3Y3ZnM2FUQzdXQlhYY0xvUTZFQ1hGejB6UllEY2tmMmtndGNRM3NrOGZueS1FRWFmZ2FiVXFZN19zengtQ0NLWnJCd1lnTkFvYmliVkhza0VGa2VPSHVaNE5XLXc0UjAwZVplaXVTRnpoVk8wYkJvbDBYTjVXcU1ucjZUS0VwREJ6RzF3NTJET05zXzc4RHRpSW9qV2t3dnNJdHNhdV9fbXRWMkxsRkh6Qm84bEI0ekdHT2pta3FteERmbXJYemZ6XzBTMmx1ejdKVFM5a3lCU2NrWTZFOXpneHdjamNkMnlMX3VaRWNFc0FOa1FFRXp1TGFYUllveDNzMWV5UUpQd0hvakZmNm1sUUxOd1Y1aHM1M1VGampKU3QxV05sSTYxZlJHemF4c0JwdFRSeXFtVVF4Wm10clpHR3VkZVU2cHdEcWx1eVQ5TnhQMEozaThNRUcySEQtRlpRUU1GWGRQQVVOdFB1cUZrQkxSRjFR?oc=5",
-    "rank": 39
    }
   ]
  },
  "tiktok": {
-  "date": "01 Jan 2027",
+  "date": "02 Jan 2027",
   "items": [
    {
     "rank": 1,
@@ -2920,7 +2909,7 @@
  "_apify": {
   "google": "2026-11-24T13:59:49.897794+03:00",
   "tiktok:tried": "2026-12-17T22:00:32.200369+03:00",
-  "tiktok_direct": "2027-01-01T20:00:31.605413+03:00"
+  "tiktok_direct": "2027-01-02T02:45:55.259057+03:00"
  },
  "google": {
   "date": "02 Jan 2027",
@@ -3137,6 +3126,21 @@
     "rank": 14
    },
    {
+    "text": "leeds united f.c. vs everton f.c. standings",
+    "count": 2000,
+    "started": "2027-01-02T01:20:00+03:00",
+    "lang": "en",
+    "cat": "Football",
+    "news": {
+     "title": "Premier League: Leeds flying as Calvert-Lewin adds third against Everton",
+     "url": "https://www.bbc.com/sport/football/live/cr0jjne4v6nxt",
+     "source": "BBC"
+    },
+    "source": "google",
+    "peak": 2000,
+    "rank": 15
+   },
+   {
     "text": "الذهب اليوم",
     "count": 1000,
     "started": "2027-01-01T05:20:00+03:00",
@@ -3149,7 +3153,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 15
+    "rank": 16
    },
    {
     "text": "hobart hurricanes vs brisbane heat standings",
@@ -3164,7 +3168,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 16
+    "rank": 17
    },
    {
     "text": "al ahly vs suez petrojet",
@@ -3179,7 +3183,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 17
+    "rank": 18
    },
    {
     "text": "مباراة اليوم",
@@ -3194,7 +3198,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 18
+    "rank": 19
    },
    {
     "text": "يلا كورة",
@@ -3209,7 +3213,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 19
+    "rank": 20
    },
    {
     "text": "عبد الفتاح السيسي",
@@ -3224,7 +3228,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 20
+    "rank": 21
    },
    {
     "text": "burnley f.c. vs sheffield united standings",
@@ -3239,7 +3243,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 21
+    "rank": 22
    },
    {
     "text": "وزارة التعليم",
@@ -3254,7 +3258,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 22
+    "rank": 23
    },
    {
     "text": "happy new year 2027 wishes greetings",
@@ -3269,7 +3273,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 23
+    "rank": 24
    },
    {
     "text": "bbl",
@@ -3284,7 +3288,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 24
+    "rank": 25
    },
    {
     "text": "إدوارد ميندي",
@@ -3299,7 +3303,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 25
+    "rank": 26
    },
    {
     "text": "طاقة",
@@ -3314,7 +3318,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 26
+    "rank": 27
    },
    {
     "text": "بنيامين نتنياهو",
@@ -3329,7 +3333,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 27
+    "rank": 28
    },
    {
     "text": "نهر النيل",
@@ -3344,7 +3348,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 28
+    "rank": 29
    },
    {
     "text": "abha vs al fateh",
@@ -3359,7 +3363,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 29
+    "rank": 30
    },
    {
     "text": "قصف",
@@ -3374,7 +3378,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 30
+    "rank": 31
    },
    {
     "text": "ناصر بن حمد آل خليفة",
@@ -3389,7 +3393,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 31
+    "rank": 32
    },
    {
     "text": "al-nassr vs al-hilal",
@@ -3404,7 +3408,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 32
+    "rank": 33
    },
    {
     "text": "سعر الذهب اليوم عيار 21",
@@ -3419,7 +3423,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 33
+    "rank": 34
    },
    {
     "text": "آبولا",
@@ -3430,7 +3434,7 @@
     "news": null,
     "source": "google",
     "peak": 500,
-    "rank": 34
+    "rank": 35
    },
    {
     "text": "محمد صلاح",
@@ -3445,7 +3449,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 35
+    "rank": 36
    },
    {
     "text": "burnley vs sheffield united",
@@ -3460,7 +3464,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 36
+    "rank": 37
    },
    {
     "text": "طهران",
@@ -3475,7 +3479,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 37
+    "rank": 38
    },
    {
     "text": "روبن نيفيز",
@@ -3490,7 +3494,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 38
+    "rank": 39
    },
    {
     "text": "نفق",
@@ -3502,21 +3506,6 @@
      "title": "ضبط 3 فتيات بعد مشاجرة مع سيدة ونجلتها داخل عربة مترو الأنفاق",
      "url": "https://www.masrawy.com/news/news_cases/details/2027/1/1/3102480/%D8%B6%D8%A8%D8%B7-3-%D9%81%D8%AA%D9%8A%D8%A7%D8%AA-%D8%A8%D8%B9%D8%AF-%D9%85%D8%B4%D8%A7%D8%AC%D8%B1%D8%A9-%D9%85%D8%B9-%D8%B3%D9%8A%D8%AF%D8%A9-%D9%88%D9%86%D8%AC%D9%84%D8%AA%D9%87%D8%A7-%D8%AF%D8%A7%D8%AE%D9%84-%D8%B9%D8%B1%D8%A8%D8%A9-%D9%85%D8%AA%D8%B1%D9%88-%D8%A7%D9%84%D8%A3%D9%86%D9%81%D8%A7%D9%82",
      "source": "Masrawy"
-    },
-    "source": "google",
-    "peak": 500,
-    "rank": 39
-   },
-   {
-    "text": "قواعد تكريم الشهداء والمصابين ام القرى",
-    "count": 500,
-    "started": "2027-01-02T00:00:00+03:00",
-    "lang": "ar",
-    "cat": "Football",
-    "news": {
-     "title": "1.5 مليون ريال لأسرة الشهيد ومبلغ شهري لوالديه وزوجته.. «أم القرى» تنشر قواعد تكريم الشهداء والمصابين والأسرى",
-     "url": "https://sabq.org/article/imkw1yg",
-     "source": "صحيفة سبق الإلكترونية"
     },
     "source": "google",
     "peak": 500,
@@ -3599,9 +3588,10 @@
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "lang": "ar",
    "posts": "23.8K",
    "views": "238.3M",
@@ -3658,9 +3648,10 @@
     "2026-12-17",
     "2026-12-24",
     "2026-12-25",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "lang": "ar",
    "posts": "19.2K",
    "views": "43.8M",
@@ -3861,9 +3852,10 @@
    "text": "#افعلوها_يابيكس",
    "first_seen": "2027-01-01",
    "days": [
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "lang": "ar",
    "posts": "4.6K",
    "views": "44.6M",
@@ -3879,9 +3871,10 @@
    "text": "#فيصل_ابراهيم",
    "first_seen": "2027-01-01",
    "days": [
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "lang": "ar",
    "posts": "3.9K",
    "views": "61M",
@@ -3897,9 +3890,10 @@
    "text": "#بيكس",
    "first_seen": "2027-01-01",
    "days": [
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "lang": "ar",
    "posts": "3.4K",
    "views": "35.5M",
@@ -5334,7 +5328,7 @@
     "source": "Kooora"
    },
    "source": "google",
-   "last_seen": "2027-01-02T02:00:30.721474+03:00",
+   "last_seen": "2027-01-02T02:45:55.259057+03:00",
    "peak": 2000
   },
   "leeds vs everton": {
@@ -5366,7 +5360,7 @@
     "source": "Masrawy"
    },
    "source": "google",
-   "last_seen": "2027-01-02T02:00:30.721474+03:00",
+   "last_seen": "2027-01-02T02:45:55.259057+03:00",
    "peak": 500
   },
   "dar e nijaat": {
@@ -5414,7 +5408,7 @@
     "source": "KSAT"
    },
    "source": "google",
-   "last_seen": "2027-01-02T02:00:30.721474+03:00",
+   "last_seen": "2027-01-02T02:45:55.259057+03:00",
    "peak": 100
   },
   "قواعد تكريم الشهداء والمصابين ام القرى": {
@@ -5430,7 +5424,7 @@
     "source": "صحيفة سبق الإلكترونية"
    },
    "source": "google",
-   "last_seen": "2027-01-02T02:00:30.721474+03:00",
+   "last_seen": "2027-01-02T02:45:55.259057+03:00",
    "peak": 500
   },
   "salman khan": {
@@ -5448,7 +5442,103 @@
    "source": "google",
    "last_seen": "2027-01-02T02:00:30.721474+03:00",
    "peak": 200
+  },
+  "العربية": {
+   "first_seen": "2027-01-02T02:45:55.259057+03:00",
+   "text": "العربية",
+   "count": 100,
+   "started": "2027-01-02T02:30:00+03:00",
+   "lang": "ar",
+   "cat": "Security",
+   "news": {
+    "title": "الحوثيون يستولون على آخر مخزون لوقود المواطنين",
+    "url": "https://www.alarabiya.net/arab-and-world/yemen/2027/01/02/%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%8A%D8%B3%D8%AA%D9%88%D9%84%D9%88%D9%86-%D8%B9%D9%84%D9%89-%D8%A7%D8%AE%D8%B1-%D9%85%D8%AE%D8%B2%D9%88%D9%86-%D9%84%D9%88%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86",
+    "source": "العربية"
+   },
+   "source": "google",
+   "last_seen": "2027-01-02T02:45:55.259057+03:00",
+   "peak": 100
+  },
+  "الجزيرة نت": {
+   "first_seen": "2027-01-02T02:45:55.259057+03:00",
+   "text": "الجزيرة نت",
+   "count": 200,
+   "started": "2027-01-02T02:30:00+03:00",
+   "lang": "ar",
+   "cat": "General",
+   "news": {
+    "title": "قطر تستقبل 3.9 مليون زائر في 2026 وتعزز حضورها السياحي",
+    "url": "https://www.alquds.co.uk/%D9%82%D8%B7%D8%B1-%D8%AA%D8%B3%D8%AA%D9%82%D8%A8%D9%84-3-9-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%B2%D8%A7%D8%A6%D8%B1-%D9%81%D9%8A-2026-%D9%88%D8%AA%D8%B9%D8%B2%D8%B2-%D8%AD%D8%B6%D9%88%D8%B1%D9%87/",
+    "source": "القدس العربي"
+   },
+   "source": "google",
+   "last_seen": "2027-01-02T02:45:55.259057+03:00",
+   "peak": 200
+  },
+  "flightradar24": {
+   "first_seen": "2027-01-02T02:45:55.259057+03:00",
+   "text": "flightradar24",
+   "count": 200,
+   "started": "2027-01-02T02:10:00+03:00",
+   "lang": "en",
+   "cat": "General",
+   "news": {
+    "title": "Aviation bill stemming from 2025 midair crash over Potomac River signed into law",
+    "url": "https://www.espn.com/olympics/story/_/id/50929328/aviation-bill-stemming-25-potomac-crash-becomes-law",
+    "source": "ESPN"
+   },
+   "source": "google",
+   "last_seen": "2027-01-02T02:45:55.259057+03:00",
+   "peak": 200
+  },
+  "ايران": {
+   "first_seen": "2027-01-02T02:45:55.259057+03:00",
+   "text": "ايران",
+   "count": 200,
+   "started": "2027-01-02T01:40:00+03:00",
+   "lang": "ar",
+   "cat": "Politics / Diplomacy",
+   "news": {
+    "title": "ترامب يقرر العودة لضرب إيران.. والتوقيت غامض",
+    "url": "https://www.alarabiya.net/iran/2027/01/02/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%82%D8%B1%D8%B1-%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D9%84%D8%B6%D8%B1%D8%A8-%D8%A7%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%AA%D9%88%D9%82%D9%8A%D8%AA-%D8%BA%D8%A7%D9%85%D8%B6",
+    "source": "العربية"
+   },
+   "source": "google",
+   "last_seen": "2027-01-02T02:45:55.259057+03:00",
+   "peak": 200
+  },
+  "leeds united f.c. vs everton f.c. standings": {
+   "first_seen": "2027-01-02T02:45:55.259057+03:00",
+   "text": "leeds united f.c. vs everton f.c. standings",
+   "count": 2000,
+   "started": "2027-01-02T01:20:00+03:00",
+   "lang": "en",
+   "cat": "Football",
+   "news": {
+    "title": "Premier League: Leeds flying as Calvert-Lewin adds third against Everton",
+    "url": "https://www.bbc.com/sport/football/live/cr0jjne4v6nxt",
+    "source": "BBC"
+   },
+   "source": "google",
+   "last_seen": "2027-01-02T02:45:55.259057+03:00",
+   "peak": 2000
+  },
+  "iulia vantur salman khan": {
+   "first_seen": "2027-01-02T02:45:55.259057+03:00",
+   "text": "iulia vantur salman khan",
+   "count": 200,
+   "started": "2027-01-02T01:20:00+03:00",
+   "lang": "en",
+   "cat": "General",
+   "news": {
+    "title": "Did Salman Khan just confirm his relationship status? Actor shares cosy picture with mystery woman, fuelli",
+    "url": "https://m.economictimes.com/entertainment/bollywood/did-salman-khan-just-confirm-his-relationship-status-actor-shares-cosy-picture-with-mystery-woman-fuelling-speculation/articleshow/137226215.cms",
+    "source": "The Economic Times"
+   },
+   "source": "google",
+   "last_seen": "2027-01-02T02:45:55.259057+03:00",
+   "peak": 200
   }
  },
- "lastUpdatedISO": "2027-01-02T02:00:30.721474+03:00"
+ "lastUpdatedISO": "2027-01-02T02:45:55.259057+03:00"
 }
