@@ -1,5 +1,5 @@
 {
- "lastUpdated": "Friday, 01 January 2027 · 09:00 KSA",
+ "lastUpdated": "Friday, 01 January 2027 · 10:00 KSA",
  "days": {
   "2026-12-19": {
    "label": "Sat 19 Dec",
@@ -2088,121 +2088,121 @@
    "trends": [
     {
      "rank": 1,
-     "text": "#يوم_الجمعه",
+     "text": "السنه الجديده",
      "cat": "General",
      "pts": 14
     },
     {
      "rank": 2,
-     "text": "#مطلب_الاهلاويين_رحيل_بوسيتش",
+     "text": "#يوم_الجمعه",
      "cat": "General",
      "pts": 12
     },
     {
      "rank": 3,
-     "text": "علي النبي",
+     "text": "#عام_جديد_2027",
      "cat": "General",
      "pts": 10
     },
     {
      "rank": 4,
-     "text": "السنه الجديده",
+     "text": "Happy New Year",
      "cat": "General",
      "pts": 8
     },
     {
      "rank": 5,
-     "text": "#جمعه_مباركه",
+     "text": "العام الجديد",
      "cat": "General",
      "pts": 7
     },
     {
      "rank": 6,
-     "text": "#٢٠٣٠_بلا_نقاب93",
+     "text": "محمد",
      "cat": "General",
      "pts": 6
     },
     {
      "rank": 7,
-     "text": "#قلات_الم",
-     "cat": "General",
+     "text": "#الاتحاد_التعاون",
+     "cat": "Football",
      "pts": 6
     },
     {
      "rank": 8,
-     "text": "العام الجديد",
+     "text": "#مطلب_الاهلاويين_رحيل_بوسيتش",
      "cat": "General",
      "pts": 6
     },
     {
      "rank": 9,
-     "text": "Happy New Year",
+     "text": "راس السنه",
      "cat": "General",
      "pts": 6
     },
     {
      "rank": 10,
-     "text": "هابي نيو يير",
+     "text": "#قو_للاتصالات",
      "cat": "General",
      "pts": 6
     },
     {
      "rank": 11,
-     "text": "راس السنه",
+     "text": "هابي نيو يير",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 12,
-     "text": "1 يناير 2027",
+     "text": "علي النبي",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 13,
-     "text": "١ يناير ٢٠٢٧",
+     "text": "جورج",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 14,
-     "text": "حميد مجيد",
+     "text": "سعد الصويان",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 15,
-     "text": "بارك علي",
-     "cat": "General",
-     "pts": 4
-    },
-    {
-     "rank": 16,
      "text": "الاقدار السعيده",
      "cat": "General",
      "pts": 4
     },
     {
+     "rank": 16,
+     "text": "الهداف التاريخي",
+     "cat": "General",
+     "pts": 4
+    },
+    {
      "rank": 17,
-     "text": "علي الحبيب",
+     "text": "STC Bank",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 18,
-     "text": "علي الجميع",
+     "text": "اللايك الجديد",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 19,
-     "text": "فوز هلالي",
+     "text": "عبدالرزاق حمدالله",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 20,
-     "text": "ماجد عبدالله",
+     "text": "الدوله السعوديه",
      "cat": "General",
      "pts": 4
     }
@@ -2213,27 +2213,32 @@
      "score": 100
     },
     {
-     "text": "#مطلب_الاهلاويين_رحيل_بوسيتش",
+     "text": "#عام_جديد_2027",
      "score": 88
     },
     {
-     "text": "#جمعه_مباركه",
+     "text": "#الاتحاد_التعاون",
      "score": 76
     },
     {
-     "text": "#٢٠٣٠_بلا_نقاب93",
+     "text": "#مطلب_الاهلاويين_رحيل_بوسيتش",
      "score": 64
     },
     {
-     "text": "#قلات_الم",
+     "text": "#قو_للاتصالات",
      "score": 52
     }
    ],
    "signals": [
     {
      "icon": "📌",
-     "label": "General (20)",
-     "items": "#يوم_الجمعه · #مطلب_الاهلاويين_رحيل_بوسيتش · علي النبي · السنه الجديده · #جمعه_مباركه · #٢٠٣٠_بلا_نقاب93 · #قلات_الم · العام الجديد · Happy New Year · هابي نيو يير"
+     "label": "General (19)",
+     "items": "السنه الجديده · #يوم_الجمعه · #عام_جديد_2027 · Happy New Year · العام الجديد · محمد · #مطلب_الاهلاويين_رحيل_بوسيتش · راس السنه · #قو_للاتصالات · هابي نيو يير"
+    },
+    {
+     "icon": "⚽",
+     "label": "Football (1)",
+     "items": "#الاتحاد_التعاون"
     }
    ]
   }
@@ -2284,7 +2289,7 @@
   "#الهلال_الرياض": 10,
   "صالح الشهري": 8,
   "فارس عابدي": 7,
-  "جورج": 12,
+  "جورج": 16,
   "الحنفوش": 6,
   "مروان": 10,
   "دفاع الاتحاد": 6,
@@ -2450,7 +2455,7 @@
   "#التوحيد_والعدل_300عام": 14,
   "#انيس_اولويه_الجمهور": 10,
   "#عنوان_القهوه": 8,
-  "الدوله السعوديه": 7,
+  "الدوله السعوديه": 11,
   "علي التوحيد": 6,
   "فوز الهلال": 6,
   "محمد بن سعود": 6,
@@ -2466,37 +2471,29 @@
   "تاريخ وطن": 4,
   "عيسي الحربين": 4,
   "الوطن العظيم": 4,
-  "#الاتحاد_التعاون": 14,
+  "#الاتحاد_التعاون": 20,
   "#SheikhZayedFestival": 12,
-  "#قو_للاتصالات": 10,
+  "#قو_للاتصالات": 16,
   "#السنه_الجديده_2027": 8,
   "#مهرجان_الشيخ_زايد": 7,
-  "الهداف التاريخي": 6,
-  "السنه الجديده": 14,
-  "عبدالرزاق حمدالله": 6,
+  "الهداف التاريخي": 10,
+  "السنه الجديده": 20,
+  "عبدالرزاق حمدالله": 10,
   "فرنسا": 4,
-  "Happy New Year": 10,
-  "سعد الصويان": 4,
-  "راس السنه": 8,
-  "العام الجديد": 10,
+  "Happy New Year": 12,
+  "سعد الصويان": 8,
+  "راس السنه": 10,
+  "العام الجديد": 11,
   "عمر السومة": 4,
-  "اللايك الجديد": 4,
-  "#يوم_الجمعه": 14,
-  "#مطلب_الاهلاويين_رحيل_بوسيتش": 12,
-  "علي النبي": 10,
-  "#جمعه_مباركه": 7,
-  "#٢٠٣٠_بلا_نقاب93": 6,
-  "#قلات_الم": 6,
-  "هابي نيو يير": 6,
-  "1 يناير 2027": 4,
-  "١ يناير ٢٠٢٧": 4,
-  "حميد مجيد": 4,
-  "بارك علي": 4,
+  "اللايك الجديد": 8,
+  "#يوم_الجمعه": 12,
+  "#عام_جديد_2027": 10,
+  "محمد": 6,
+  "#مطلب_الاهلاويين_رحيل_بوسيتش": 6,
+  "هابي نيو يير": 4,
+  "علي النبي": 4,
   "الاقدار السعيده": 4,
-  "علي الحبيب": 4,
-  "علي الجميع": 4,
-  "فوز هلالي": 4,
-  "ماجد عبدالله": 4
+  "STC Bank": 4
  },
  "news": {
   "date": "01 Jan 2027",
@@ -2547,13 +2544,22 @@
     "rank": 5
    },
    {
+    "headline": "Saudi Arabia and Egypt Discuss Coordination on Regional Developments - ASHARQ AL-AWSAT English",
+    "summary": "Saudi Arabia and Egypt Discuss Coordination on Regional Developments ASHARQ AL-AWSAT English",
+    "source": "ASHARQ AL-AWSAT English",
+    "date": "01 Jan 2027",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZE1rOElvRWZZdnB0c3BqTWZpcmp4YUR3dHgzd2NpbVFaU2RNMUxteXk2d3pNYUVQRFRzNGNXNmUyQUQyQmw1TWhXcmx2dWNaeEFXUW9LNF93ZG9Oakd5SXo2V0R4VlZBZktSNmNGVW1CdkJWeU5uOEI3ZE44V3QxNTFOZ2dxdFRtZWJCRkZQR0NZbVlMS3AzZTB6YnhPbXhZZUJ4Q3RYS3Q?oc=5",
+    "rank": 6
+   },
+   {
     "headline": "Saudi Arabia is preparing for war on two fronts - Tomorrow's Affairs",
     "summary": "Saudi Arabia is preparing for war on two fronts Tomorrow's Affairs",
     "source": "Tomorrow's Affairs",
     "date": "31 Dec 2026",
     "tag": "security",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWk1BVFNXYlM4bzJ6akFwNTItQ2tmejhVUGlKZTRuMlpQaUYzYl9GTHppcUprTTM4R2taS05uWGFoVUsxS0VialhSSFY3eU5sYWRYVkU3N24wU1V2NWsxcjJ5Vloza0NuRkROZVVGTVNoeTFiZXZSclZxd0tibFJlMkl3?oc=5",
-    "rank": 6
+    "rank": 7
    },
    {
     "headline": "The Houthis Are Turning Saudi Arabia’s Ports Into Weapons of Economic Pressure; Israel Is Next - Algemeiner.com",
@@ -2562,7 +2568,7 @@
     "date": "31 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFJjM1lzSzBsUDN3RUlIUGM4Z0lRY0QyUUNtU2dtWk5scy1VRzBlZDlwQk5iVEs3SjJPSGNfdXJNb3hWRUY1UHJYTXh3R0RhMXpDUXpCQzFWNjN2MGMtT1FOYndadWZqT2F5c01LNnB5OGNJaDNGbUVaM2pNMVhkMWt1c2MwQWhrYy0xNmhBTXg3Wk9HekRNbUNWVC1nanpDQXVVNThBMnctZGJGSkluS1JB?oc=5",
-    "rank": 7
+    "rank": 8
    },
    {
     "headline": "Report: Saudi Arabia seeks to prevent renewed US military action against Iran - Israel National News",
@@ -2571,24 +2577,15 @@
     "date": "31 Dec 2026",
     "tag": "security",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtbFIyT2loOW56cTd2WTRXR2VVMEJZNml3S3RrNm5tSW1lQ19IMmRCVjdHWTRrY3pud1ZuZ3dQYmR3NUNyNXJpWmRDRmNGZFRpY2dFcjU1cTBWZw?oc=5",
-    "rank": 8
-   },
-   {
-    "headline": "Saudi foreign minister consults three Arab partners on easing tensions - houseofsaud.com",
-    "summary": "Saudi foreign minister consults three Arab partners on easing tensions houseofsaud.com",
-    "source": "houseofsaud.com",
-    "date": "01 Jan 2027",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVFJNWG1OU0tjQkhLdFJhN3JZeXc4N2xZMk1ZOG1TWkpNbWgtTTZ6RzR2RTVfLWpzTGtqdmMyX3MtVXlWbEdDMDNwMkZjcWktelNEaW83SmphcXYzdkdVSmt0YkdUTm9UMlF4NGM3V0pvbm14U29TTXVKMndieGFFb0ZRcmhsZFV1d2trcTdzaUI0ZzNE?oc=5",
     "rank": 9
    },
    {
-    "headline": "Houthi Officials Threaten Comprehensive Naval Blockade Of Saudi Arabia, Vow To 'Burn All The Kingdom’s Oil'; Houthi Military Spokesman Declares Riyadh Commercial Tower A 'Legitimate Target' - MEMRI | Middle East Media Research Institute",
-    "summary": "Houthi Officials Threaten Comprehensive Naval Blockade Of Saudi Arabia, Vow To 'Burn All The Kingdom’s Oil'; Houthi Military Spokesman Declares Riyadh Commercial Tower A 'Legitimate Target' MEMRI | Middle East Media Research Institute",
-    "source": "MEMRI | Middle East Medi",
-    "date": "31 Dec 2026",
+    "headline": "Foreign Ministers of Pakistan, Turkey, Egypt, Saudi Arabia, Qatar to Visit Tehran - WANA News Agency",
+    "summary": "Foreign Ministers of Pakistan, Turkey, Egypt, Saudi Arabia, Qatar to Visit Tehran WANA News Agency",
+    "source": "WANA News Agency",
+    "date": "01 Jan 2027",
     "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT0FCQzU5bEFISXNYUzJfc0JSbW5wZWFYZHBkSU9BMHZETkp2WkxLRUFzX1lZcWxBYmVIcThBUHMzdGVoMFlMWlRUd3JZc0ZJMjNncnpxQ0JoYTU4dl9YdmphOXQwUzFpamRhYUNHdUk2b2JYeW1ncHJoaFY5RUxiU3hrT2wtVnpoTVAtb2k5T3BCY1lveUZiX1BTSFotbUVmZ0FDTUhhS19VcldYNGlVS0JQTndaUTNPd1Fz?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWXVTeDB1SmpjdGpxRHBUNmhGTGxhYnBBektQQ21vZHNrZ2hLd09tcWdHalRwVThSNjZzZ01RV1NpRDRJcXlrMFlGQ01XSlFlUUhXazllTWpJZF9jdnI2cVdRLWFrbG9IV2Q5RE8wdWR3SVZyeUFsNV93YUd0NjFWS2lXczRRWVFhVkUyNTBOb3ljcjRrVV9WcUdIcTRnUQ?oc=5",
     "rank": 10
    },
    {
@@ -2646,22 +2643,13 @@
     "rank": 16
    },
    {
-    "headline": "208 مليارات ريال.. السعودية تعزز ريادتها العالمية في الاقتصاد الرقمي والذكاء الاصطناعي - عكاظ",
-    "summary": "208 مليارات ريال.. السعودية تعزز ريادتها العالمية في الاقتصاد الرقمي والذكاء الاصطناعي عكاظ",
-    "source": "عكاظ",
-    "date": "31 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KblFYUGZOQnh0Z3hQdEUybWh4ZFZiUEt6bC1WYV8xaHFvVXNsM0NrZlQySkhLelc1SnpTR2xlcld1SWJkYlJuT0I4RnUxZW9mbENsRklvY253UE9EODln?oc=5",
-    "rank": 17
-   },
-   {
     "headline": "السعودية.. الملك سلمان الابن الـ25 للملك عبدالعزيز من البدايات للمناصب بذكرى ميلاده الـ91 - CNN Arabic",
     "summary": "السعودية.. الملك سلمان الابن الـ25 للملك عبدالعزيز من البدايات للمناصب بذكرى ميلاده الـ91 CNN Arabic",
     "source": "CNN Arabic",
     "date": "31 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR0phN0dUdXQzSEpkYzlza0NRcTJ5T3dhUHRLTzJaZmdSMUdfUVRGTkZVcEZoMjVqTXgyblFTTzV0S1Z4MFpubUlMaDhGUVRtWkhBbVA2WjlIWEtzYmNhVXR0MEQ4Um5tcjlNM3VYS01zTVdmMHdTamdvbWRCRUo2MVVSVHEzMzVSSk9VU2xBV0ZlSlU?oc=5",
-    "rank": 18
+    "rank": 17
    },
    {
     "headline": "الحوثيون يعلنون مهاجمة منشآت طاقة ومطار في السعودية - Reuters",
@@ -2670,6 +2658,15 @@
     "date": "29 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xb3ZvaGowVjhDeHRuNnl4ZDRYNDVQckx6RW00a1dFSTJTZGdJRC0zUlRQNVVRZDRoQXV2T0NmRzRlMUw4aERnTlM4WGNTZnE4dFM3R05neU9KQkFsLTlEZlNBeWp3QTEwR29rM3lhQTBaSzRzNkkyOUYxdw?oc=5",
+    "rank": 18
+   },
+   {
+    "headline": "استطلاع : 96% من المشاركين من القطاعين العام والخاص في السعودية يستخدمون الذكاء الاصطناعي في عملهم - صحيفة المواطن",
+    "summary": "استطلاع : 96% من المشاركين من القطاعين العام والخاص في السعودية يستخدمون الذكاء الاصطناعي في عملهم صحيفة المواطن",
+    "source": "صحيفة المواطن",
+    "date": "31 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNS2N4VG0wQUVfLUl4dDNFNzlVX1llRWNzTWRyZ0RyTTJweUZqaGhoSWdJSWJRTER6Z2pydE1SMmpKNVV6VG4zN3JsOHhzYUNITVBzLVpkZ3NZczVRVm9FMVk4RGFJS01MR2plVXhiZlE3bXdZdl91d25FMHA1STlUVjA5UXZhUG13X1RLdk14QWdMZmg4aDFIZ1A0cjEtRm9iNWc5bGd2QkRFb0FnWE9WQnJ4T1hTZWZ2M2Mzd2t0Ujd5RHZhb1M1NUt4SURWTkJQMXdUS2M2TVhZUnN0R2JzVnp1TkR5VlcwV0w5SVZIdmsxcmV5cFhzV1RnNHZQQ3ZzblJwM05NbGtjdG10NUkzNmprU3p1SHFuT3NrVEtnX0xuUG5KbjZRRWN2cFBOYTdjaGxFUUhlVVBOVVR3cm1jQXVGSnJQOWtVbTRzWF82MDBJS3dNMk9UVFJEaDRPazVlMVJFY0l4b3RYWUN1Z3Z1RlhFajYyenJ6dWdZaXNXME5YMk9YMEU5ZzN4T05tSGc?oc=5",
     "rank": 19
    },
    {
@@ -2693,21 +2690,21 @@
     "rank": 21
    },
    {
-    "headline": "F1 Could Modify Its Calendar Due to the War in the Middle East - roundtable.io",
-    "summary": "F1 Could Modify Its Calendar Due to the War in the Middle East roundtable.io",
-    "source": "roundtable.io",
-    "date": "31 Dec 2026",
-    "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2E2bXpzMmhSWlZsVF92ZXVLal9tVmhteFVQOVlYNmJ5Zm1TbVFsMmE1YzRfbHZjZldISUp1dHF2Qnc5Z1E1RGpNcFpUd3FMX2M4LVFBbG10R2NEZzYycHRlSEFhN3NuRnFybUdRZFc5TC1hTTNLN1hNTHZYTE9qOHlvVkh5Q0NDa3NFUnVfMDRJTlZpdzhvcWZtZERvYXpy?oc=5",
-    "rank": 22
-   },
-   {
     "headline": "Security Alert: U.S. Mission to Saudi Arabia – December 29, 2026 - U.S. Embassy & Consulates in Saudi Arabia (.gov)",
     "summary": "Security Alert: U.S. Mission to Saudi Arabia – December 29, 2026 U.S. Embassy & Consulates in Saudi Arabia (.gov)",
     "source": "U.S. Embassy & Consulate",
     "date": "29 Dec 2026",
     "tag": "security",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR0xsX0FoOVNtaVFXWFdzc1IxZWRIMTVUdTdBZW55RVl0ZElIOFFpcTdXcGw1OW1PYjM4bFpBWlVUdmR0Y0FIcXQ1R2tVUmpMUWtha3JBajEzN09KemxHSGtyN19EVkZydFF0bnhERzBGTWZRTnZqMjIwWnNoLWFwR1ZwZl9DS09kRVZSWGxn?oc=5",
+    "rank": 22
+   },
+   {
+    "headline": "F1 Could Modify Its Calendar Due to the War in the Middle East - roundtable.io",
+    "summary": "F1 Could Modify Its Calendar Due to the War in the Middle East roundtable.io",
+    "source": "roundtable.io",
+    "date": "31 Dec 2026",
+    "tag": "security",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2E2bXpzMmhSWlZsVF92ZXVLal9tVmhteFVQOVlYNmJ5Zm1TbVFsMmE1YzRfbHZjZldISUp1dHF2Qnc5Z1E1RGpNcFpUd3FMX2M4LVFBbG10R2NEZzYycHRlSEFhN3NuRnFybUdRZFc5TC1hTTNLN1hNTHZYTE9qOHlvVkh5Q0NDa3NFUnVfMDRJTlZpdzhvcWZtZERvYXpy?oc=5",
     "rank": 23
    },
    {
@@ -2720,13 +2717,22 @@
     "rank": 24
    },
    {
+    "headline": "Iran to host regional summit in bid to resume US war talks; Qatar, Turkey, Saudi Arabia, Egypt and Pakistan expected - ANI News",
+    "summary": "Iran to host regional summit in bid to resume US war talks; Qatar, Turkey, Saudi Arabia, Egypt and Pakistan expected ANI News",
+    "source": "ANI News",
+    "date": "01 Jan 2027",
+    "tag": "security",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPbVdzN0NFZmR2WWlKZTM1dTB3YmpmejRmQmZERkdGendVekpVcDVZZHhfYVVHeURFVUxtTTEtdS14R1lnVVVTZHFOWWJKV3ZFUjFTSGxVNUJUNXhHaHlTaUFTbE8zdDFNTVpFcHJnZjQ2NTY1UmRia2xhWFZfcG1LWXk5cDZwM0Jxa1IwdzRTa3hJRm1IMnp2bGJMb05FaE1QajRlVlZZOVNYbllCQU16enlGY3lEMm8tZDlhUWIza2gtZ21lMy1VMnBReUhqQXVtcmJOLTV1YW5zdjhYelNYRlVESF91aEdjX0dkNHg5ZW1BOG5qa1ZzRHExaHhBUExkUnBN?oc=5",
+    "rank": 25
+   },
+   {
     "headline": "The Middle East: From a year of war to a test of peace - Anadolu Ajansı",
     "summary": "The Middle East: From a year of war to a test of peace Anadolu Ajansı",
     "source": "Anadolu Ajansı",
     "date": "31 Dec 2026",
     "tag": "security",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmpfR09QRkRxM3ZkcDZ6MXFmMkMyVElBMnN3M29BZ2xYSktGanl4RGg5X2s3bkFxcm11czVjc01PU0FnX2NHMll4TFF5VFA3akExSkptR2VZRmkxZDlFU0hMWlVLS1pBZ29KbnNHX0h2dWpDaURhbG5MU3p5bGE0QmExbVZtYmhMSVQxWlAyYmxHVDJYNHJ3anRn?oc=5",
-    "rank": 25
+    "rank": 26
    },
    {
     "headline": "Saudi Arabia briefly warns Riyadh as Houthis threaten commercial tower | Middle East News - Yeni Safak English",
@@ -2735,7 +2741,7 @@
     "date": "31 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcURnd2tPYTk0WHpfc2RiZ3BJalFmYnNMM081d1l2QzZfZE5vQ05UZnhkTnd5WnRsRmgwNE9TbDUzNE84S1RneE8xUFZlWEgwT0h3TEpOYm9DZGs0NEs3YW1CN3dQV244SkpJbDhuMVZ0Z296b1Juak5FRkx0R3dHX1JXbTJNRFdyYWFDVVJXQ3B4S2F1aV92aE1pZ2ltX3RuUl9iS21Sdk82ZWNHS0E?oc=5",
-    "rank": 26
+    "rank": 27
    },
    {
     "headline": "Coalition accuses Houthis of planting mines in Red Sea - アラブニュース",
@@ -2744,24 +2750,15 @@
     "date": "01 Jan 2027",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd2xsSzFGbGNMSTUxWEc0SkRRbDM1d1JFSkRRUHJYOEZGRzFqbzdOOUFvSlplSUQ5TGVaeW80RGJzaU9OYkxwN09vem9mMUktQ3VxcEtodnlERk9uVE5fQjMxUTROZy1pY2E1VklhMUdjM0RpQ3psdHJmX29RbWJDTnUwQTFiRFNUQS04Z2h2bnVrYkZiNlRhb05XR0tHVkR4dzVjNA?oc=5",
-    "rank": 27
-   },
-   {
-    "headline": "Saudi Arabia draws on its past to shape its future - Middle East Online",
-    "summary": "Saudi Arabia draws on its past to shape its future Middle East Online",
-    "source": "Middle East Online",
-    "date": "31 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYk5kWHBiYVQwYV9hYTg3bi1sYkg0cFliLUV6RGtqZnRpcGE1WGhZZjNDNHN6ano3WGxILXMxeGxGaEp5dXpJMGFmOEwzZ0R4UzZZUTFJMENmZ1llSkk0V1RWcGVjOU1CbmllbjhfODdFOHBOdFN0VHpQR0dzcW8xTVpVWUE?oc=5",
     "rank": 28
    },
    {
-    "headline": "Dubai and Middle East flight disruption: Saudi Arabia intercepts aerial fire as DXB gears up for busy New Year period - Condé Nast Traveller Middle East",
-    "summary": "Dubai and Middle East flight disruption: Saudi Arabia intercepts aerial fire as DXB gears up for busy New Year period Condé Nast Traveller Middle East",
-    "source": "Condé Nast Traveller Mid",
+    "headline": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station - The Guardian",
+    "summary": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station The Guardian",
+    "source": "The Guardian",
     "date": "31 Dec 2026",
     "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOa21jLVBhSjFfM0F4SEIwRGQtaE9wM3R5RlEzUDFWdnp3a0t0UWNZalktVDEwejdkZnZJUFNzVmxTWUkyOTNlXzVlcUJXcVVrWmE3clpoSUNvaHY3cEVVbkphQ0laNEptTVA4WG5qWklJMENKSUNPNEswNk9jUGhDLVVrUnJuVVV4S3BlQXIwVDlONWdRS09iT1VTQVRzOGJ3bklfX3ByZ1ZudFRXa3FOeDUwdGU0dUUzN3Atc21uRjNpUzlUV2NUMk8xMlEzdlZ3bzR3bzhwaDVNMlR4MFluVWJyblBsdjg?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5",
     "rank": 29
    },
    {
@@ -3361,21 +3358,6 @@
     "rank": 29
    },
    {
-    "text": "جامعة القصيم",
-    "count": 500,
-    "started": "2026-12-31T09:50:00+03:00",
-    "lang": "ar",
-    "cat": "Finance / Royalty",
-    "news": {
-     "title": "علوم وتقنيات / أمير منطقة القصيم يثمّن تميّز جامعة القصيم في مؤشر التحول الرقمي للعام الخامس على التوالي",
-     "url": "https://www.spa.gov.sa/fr/N2768346",
-     "source": "وكالة الأنباء السعودية"
-    },
-    "source": "google",
-    "peak": 500,
-    "rank": 30
-   },
-   {
     "text": "قلعة صلاح الدين",
     "count": 500,
     "started": "2026-12-31T13:40:00+03:00",
@@ -3388,7 +3370,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 31
+    "rank": 30
    },
    {
     "text": "منصة قوى",
@@ -3403,7 +3385,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 32
+    "rank": 31
    },
    {
     "text": "starry",
@@ -3418,7 +3400,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 33
+    "rank": 32
    },
    {
     "text": "دعاء السنة الجديدة",
@@ -3433,7 +3415,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 34
+    "rank": 33
    },
    {
     "text": "التاريخ",
@@ -3448,7 +3430,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 35
+    "rank": 34
    },
    {
     "text": "سبق",
@@ -3463,6 +3445,21 @@
     },
     "source": "google",
     "peak": 500,
+    "rank": 35
+   },
+   {
+    "text": "وزارة التعليم",
+    "count": 500,
+    "started": "2027-01-01T07:10:00+03:00",
+    "lang": "ar",
+    "cat": "Politics / Diplomacy",
+    "news": {
+     "title": "وزير التعليم: سلامة الطلبة ومنسوبي المؤسسات التعليمية أولوية قصوى",
+     "url": "https://sabq.org/article/AwTUkAY",
+     "source": "صحيفة سبق الإلكترونية"
+    },
+    "source": "google",
+    "peak": 500,
     "rank": 36
    },
    {
@@ -3470,11 +3467,11 @@
     "count": 500,
     "started": "2027-01-01T07:30:00+03:00",
     "lang": "en",
-    "cat": "General",
+    "cat": "Cricket",
     "news": {
-     "title": "The promise and perils of a changing world",
-     "url": "https://dailypioneer.com/opinion/the-promise-and-perils-of-a-changing-world",
-     "source": "The Pioneer"
+     "title": "IPL franchises greet fans on X with messages of unity and hope to welcome 2027",
+     "url": "https://english.mathrubhumi.com/sports/cricket/ipl-franchises-new-year-2027-wishes-csk-mi-rcb-kkr-rr-dc-pbks-lsg-g69m7221",
+     "source": "Mathrubhumi English"
     },
     "source": "google",
     "peak": 500,
@@ -3496,30 +3493,30 @@
     "rank": 38
    },
    {
-    "text": "أمير الكويت",
+    "text": "neetu kapoor",
     "count": 200,
-    "started": "2026-12-31T09:50:00+03:00",
-    "lang": "ar",
+    "started": "2026-12-31T10:50:00+03:00",
+    "lang": "en",
     "cat": "General",
     "news": {
-     "title": "خادم الحرمين يبعث دعوة لأمير الكويت للمشاركة في اجتماع الدورة العادية الـ 47 للمجلس الأعلى لمجلس التعاون",
-     "url": "https://www.alriyadh.com/2221651",
-     "source": "جريدة الرياض"
+     "title": "'Shameful And Unacceptable': Ashoke Pandit Condemns Neetu Kapoor Over Dubai Concert With Pakistani Actor Humayun Saeed",
+     "url": "https://www.ndtv.com/entertainment/shameful-and-unacceptable-ashoke-pandit-condemns-neetu-kapoor-over-rahat-fateh-ali-khans-dubai-concert-with-pakistani-actor-humayun-saeed-12530940",
+     "source": "NDTV"
     },
     "source": "google",
     "peak": 200,
     "rank": 39
    },
    {
-    "text": "honor",
+    "text": "المسجد الحرام",
     "count": 200,
-    "started": "2026-12-31T10:00:00+03:00",
-    "lang": "en",
+    "started": "2026-12-31T12:40:00+03:00",
+    "lang": "ar",
     "cat": "General",
     "news": {
-     "title": "Honor's wide phone leaks in images, and it looks unlike anything else",
-     "url": "https://www.phonearena.com/news/honor-wide-phone-leaks-in-images-and-it-looks-unlike-anything-else_id185852",
-     "source": "PhoneArena"
+     "title": "الشمري رئيساً تنفيذياً بشؤون الحرمين",
+     "url": "https://www.okaz.com.sa/people-situations/na/2283313",
+     "source": "عكاظ"
     },
     "source": "google",
     "peak": 200,
@@ -3964,22 +3961,6 @@
    "last_seen": "2026-12-31T15:00:34.903196+03:00",
    "peak": 200
   },
-  "جامعة القصيم": {
-   "first_seen": "2026-12-31T10:00:31.380062+03:00",
-   "text": "جامعة القصيم",
-   "count": 500,
-   "started": "2026-12-31T09:50:00+03:00",
-   "lang": "ar",
-   "cat": "Finance / Royalty",
-   "news": {
-    "title": "علوم وتقنيات / أمير منطقة القصيم يثمّن تميّز جامعة القصيم في مؤشر التحول الرقمي للعام الخامس على التوالي",
-    "url": "https://www.spa.gov.sa/fr/N2768346",
-    "source": "وكالة الأنباء السعودية"
-   },
-   "source": "google",
-   "last_seen": "2026-12-31T12:00:30.347281+03:00",
-   "peak": 500
-  },
   "رايات": {
    "first_seen": "2026-12-31T11:00:30.640756+03:00",
    "text": "رايات",
@@ -3995,38 +3976,6 @@
    "source": "google",
    "last_seen": "2026-12-31T14:06:00.824812+03:00",
    "peak": 5000
-  },
-  "honor": {
-   "first_seen": "2026-12-31T11:00:30.640756+03:00",
-   "text": "honor",
-   "count": 200,
-   "started": "2026-12-31T10:00:00+03:00",
-   "lang": "en",
-   "cat": "General",
-   "news": {
-    "title": "Honor's wide phone leaks in images, and it looks unlike anything else",
-    "url": "https://www.phonearena.com/news/honor-wide-phone-leaks-in-images-and-it-looks-unlike-anything-else_id185852",
-    "source": "PhoneArena"
-   },
-   "source": "google",
-   "last_seen": "2026-12-31T12:00:30.347281+03:00",
-   "peak": 200
-  },
-  "أمير الكويت": {
-   "first_seen": "2026-12-31T11:00:30.640756+03:00",
-   "text": "أمير الكويت",
-   "count": 200,
-   "started": "2026-12-31T09:50:00+03:00",
-   "lang": "ar",
-   "cat": "General",
-   "news": {
-    "title": "خادم الحرمين يبعث دعوة لأمير الكويت للمشاركة في اجتماع الدورة العادية الـ 47 للمجلس الأعلى لمجلس التعاون",
-    "url": "https://www.alriyadh.com/2221651",
-    "source": "جريدة الرياض"
-   },
-   "source": "google",
-   "last_seen": "2026-12-31T12:00:30.347281+03:00",
-   "peak": 200
   },
   "سلمان بن عبد العزيز آل سعود": {
    "first_seen": "2026-12-31T12:00:30.347281+03:00",
@@ -5305,7 +5254,7 @@
     "source": "Steady"
    },
    "source": "google",
-   "last_seen": "2027-01-01T09:00:29.084836+03:00",
+   "last_seen": "2027-01-01T10:00:24.758043+03:00",
    "peak": 200
   },
   "اسعار الذهب": {
@@ -5353,7 +5302,7 @@
     "source": "عكاظ"
    },
    "source": "google",
-   "last_seen": "2027-01-01T09:00:29.084836+03:00",
+   "last_seen": "2027-01-01T10:00:24.758043+03:00",
    "peak": 1000
   },
   "bbl": {
@@ -5369,23 +5318,23 @@
     "source": "Cricinfo"
    },
    "source": "google",
-   "last_seen": "2027-01-01T09:00:29.084836+03:00",
+   "last_seen": "2027-01-01T10:00:24.758043+03:00",
    "peak": 500
   },
   "happy new year 2027 wishes greetings": {
    "first_seen": "2027-01-01T08:00:28.940046+03:00",
    "text": "happy new year 2027 wishes greetings",
-   "count": 500,
+   "count": 100,
    "started": "2027-01-01T07:30:00+03:00",
    "lang": "en",
-   "cat": "General",
+   "cat": "Cricket",
    "news": {
-    "title": "The promise and perils of a changing world",
-    "url": "https://dailypioneer.com/opinion/the-promise-and-perils-of-a-changing-world",
-    "source": "The Pioneer"
+    "title": "IPL franchises greet fans on X with messages of unity and hope to welcome 2027",
+    "url": "https://english.mathrubhumi.com/sports/cricket/ipl-franchises-new-year-2027-wishes-csk-mi-rcb-kkr-rr-dc-pbks-lsg-g69m7221",
+    "source": "Mathrubhumi English"
    },
    "source": "google",
-   "last_seen": "2027-01-01T08:00:28.940046+03:00",
+   "last_seen": "2027-01-01T10:00:24.758043+03:00",
    "peak": 500
   },
   "عبد الرزاق حمد الله": {
@@ -5401,13 +5350,13 @@
     "source": "Kooora"
    },
    "source": "google",
-   "last_seen": "2027-01-01T09:00:29.084836+03:00",
+   "last_seen": "2027-01-01T10:00:24.758043+03:00",
    "peak": 200
   },
   "وزارة التعليم": {
    "first_seen": "2027-01-01T08:00:28.940046+03:00",
    "text": "وزارة التعليم",
-   "count": 200,
+   "count": 500,
    "started": "2027-01-01T07:10:00+03:00",
    "lang": "ar",
    "cat": "Politics / Diplomacy",
@@ -5417,8 +5366,8 @@
     "source": "صحيفة سبق الإلكترونية"
    },
    "source": "google",
-   "last_seen": "2027-01-01T09:00:29.084836+03:00",
-   "peak": 200
+   "last_seen": "2027-01-01T10:00:24.758043+03:00",
+   "peak": 500
   },
   "علي الزيدي": {
    "first_seen": "2027-01-01T08:00:28.940046+03:00",
@@ -5428,12 +5377,12 @@
    "lang": "ar",
    "cat": "General",
    "news": {
-    "title": "رئيس وزراء العراق يغادر جدة",
-    "url": "https://www.okaz.com.sa/local/na/2283809",
-    "source": "عكاظ"
+    "title": "عام / دولة رئيس وزراء جمهورية العراق يؤدي مناسك العمرة",
+    "url": "https://www.spa.gov.sa/N2769457",
+    "source": "وكالة الأنباء السعودية"
    },
    "source": "google",
-   "last_seen": "2027-01-01T09:00:29.084836+03:00",
+   "last_seen": "2027-01-01T10:00:24.758043+03:00",
    "peak": 100
   },
   "التامينات": {
@@ -5445,7 +5394,7 @@
    "cat": "General",
    "news": null,
    "source": "google",
-   "last_seen": "2027-01-01T09:00:29.084836+03:00",
+   "last_seen": "2027-01-01T10:00:24.758043+03:00",
    "peak": 100
   },
   "saudi": {
@@ -5472,14 +5421,30 @@
    "lang": "other",
    "cat": "General",
    "news": {
-    "title": "ഏകോപനസമിതി: ഹൈക്കമാൻഡിനെ എതിർപ്പറിയിച്ച് മുഖ്യമന്ത്രി",
-    "url": "https://www.manoramaonline.com/news/latest-news/2026/12/31/vd-satheesan-complains-to-congress-high-command.html",
-    "source": "Manorama Online"
+    "title": "കെ ഫോൺ പാട്ടത്തിന്; പൊതുമേഖലയിൽ നിന്ന് ഒഴിവാക്കാൻ സർക്കാർ, സ്വകാര്യ കമ്പനിക്ക് നൽകാൻ ആലോചന",
+    "url": "https://www.asianetnews.com/kerala-news/udf-government-decide-proposal-to-lease-out-k-fon-to-private-company-articleshow-fbzvmf8",
+    "source": "Asianet News Malayalam"
    },
    "source": "google",
-   "last_seen": "2027-01-01T09:00:29.084836+03:00",
+   "last_seen": "2027-01-01T10:00:24.758043+03:00",
+   "peak": 100
+  },
+  "التأمينات الاجتماعية": {
+   "first_seen": "2027-01-01T10:00:24.758043+03:00",
+   "text": "التأمينات الاجتماعية",
+   "count": 100,
+   "started": "2027-01-01T09:50:00+03:00",
+   "lang": "ar",
+   "cat": "General",
+   "news": {
+    "title": "شامل البدل الإضافي.. إيداع معاشات التأمينات الاجتماعية لشهر يناير 2027 اليوم",
+    "url": "https://ajel.sa/thehour/rflnozdrf",
+    "source": "صحيفة عاجل"
+   },
+   "source": "google",
+   "last_seen": "2027-01-01T10:00:24.758043+03:00",
    "peak": 100
   }
  },
- "lastUpdatedISO": "2027-01-01T09:00:29.084836+03:00"
+ "lastUpdatedISO": "2027-01-01T10:00:24.758043+03:00"
 }
