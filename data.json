@@ -1,5 +1,5 @@
 {
- "lastUpdated": "Friday, 01 January 2027 · 18:00 KSA",
+ "lastUpdated": "Friday, 01 January 2027 · 19:00 KSA",
  "days": {
   "2026-12-19": {
    "label": "Sat 19 Dec",
@@ -2100,8 +2100,8 @@
     },
     {
      "rank": 3,
-     "text": "#يوم_الجمعه",
-     "cat": "General",
+     "text": "#الاهلي_نيوم",
+     "cat": "Football",
      "pts": 10
     },
     {
@@ -2118,91 +2118,91 @@
     },
     {
      "rank": 6,
-     "text": "محمد",
+     "text": "فراس",
      "cat": "General",
      "pts": 6
     },
     {
      "rank": 7,
-     "text": "بن نافع",
+     "text": "محمد",
      "cat": "General",
      "pts": 6
     },
     {
      "rank": 8,
-     "text": "الاجراءات اللازمه",
-     "cat": "General",
-     "pts": 6
-    },
-    {
-     "rank": 9,
-     "text": "اليوم الفضيل",
-     "cat": "General",
-     "pts": 6
-    },
-    {
-     "rank": 10,
      "text": "للهلال",
      "cat": "General",
      "pts": 6
     },
     {
-     "rank": 11,
-     "text": "غير الاقاله",
+     "rank": 9,
+     "text": "بن نافع",
      "cat": "General",
-     "pts": 4
+     "pts": 6
     },
     {
-     "rank": 12,
+     "rank": 10,
+     "text": "اسر الماسورين",
+     "cat": "General",
+     "pts": 6
+    },
+    {
+     "rank": 11,
      "text": "فوز الهلال",
      "cat": "Football",
      "pts": 4
     },
     {
-     "rank": 13,
-     "text": "بيان ضعيف",
-     "cat": "General",
-     "pts": 4
-    },
-    {
-     "rank": 14,
-     "text": "جماهير الاهلي",
-     "cat": "Football",
-     "pts": 4
-    },
-    {
-     "rank": 15,
+     "rank": 12,
      "text": "الهلال اليوم",
      "cat": "Football",
      "pts": 4
     },
     {
+     "rank": 13,
+     "text": "ابو بكر سيدي",
+     "cat": "General",
+     "pts": 4
+    },
+    {
+     "rank": 14,
+     "text": "النصر اليوم",
+     "cat": "Football",
+     "pts": 4
+    },
+    {
+     "rank": 15,
+     "text": "صالح ابو الشامات",
+     "cat": "General",
+     "pts": 4
+    },
+    {
      "rank": 16,
-     "text": "بيان الاقاله",
+     "text": "الاجراءات اللازمه",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 17,
-     "text": "الهلال الليله",
-     "cat": "Football",
+     "text": "شهداء الوطن",
+     "cat": "General",
      "pts": 4
     },
     {
      "rank": 18,
-     "text": "نايف مسعود",
+     "text": "اليوم الفضيل",
      "cat": "General",
      "pts": 4
     },
     {
      "rank": 19,
-     "text": "علي النبي",
-     "cat": "General",
+     "text": "جماهير الاهلي",
+     "cat": "Football",
      "pts": 4
     },
     {
      "rank": 20,
-     "text": "النصر اليوم",
+     "text": "الهلال الليله",
      "cat": "Football",
      "pts": 4
     }
@@ -2217,7 +2217,7 @@
      "score": 88
     },
     {
-     "text": "#يوم_الجمعه",
+     "text": "#الاهلي_نيوم",
      "score": 76
     },
     {
@@ -2232,13 +2232,13 @@
    "signals": [
     {
      "icon": "📌",
-     "label": "General (13)",
-     "items": "#ساعه_استجابه · #بيانكم_مرفوض_اقيلوا_بوسيتش · #يوم_الجمعه · محمد · بن نافع · الاجراءات اللازمه · اليوم الفضيل · للهلال · غير الاقاله · بيان ضعيف"
+     "label": "General (12)",
+     "items": "#ساعه_استجابه · #بيانكم_مرفوض_اقيلوا_بوسيتش · فراس · محمد · للهلال · بن نافع · اسر الماسورين · ابو بكر سيدي · صالح ابو الشامات · الاجراءات اللازمه"
     },
     {
      "icon": "⚽",
-     "label": "Football (6)",
-     "items": "#النصر_الهلال · فوز الهلال · جماهير الاهلي · الهلال اليوم · الهلال الليله · النصر اليوم"
+     "label": "Football (7)",
+     "items": "#الاهلي_نيوم · #النصر_الهلال · فوز الهلال · الهلال اليوم · النصر اليوم · جماهير الاهلي · الهلال الليله"
     },
     {
      "icon": "🌊",
@@ -2264,7 +2264,7 @@
   "ميندي": 12,
   "الامه الاهلاويه": 4,
   "زياد": 4,
-  "فراس": 8,
+  "فراس": 14,
   "رودجرز": 4,
   "علي النهايي": 4,
   "علي الخلود": 4,
@@ -2492,30 +2492,29 @@
   "عمر السومة": 4,
   "اللايك الجديد": 4,
   "#بيانكم_مرفوض_اقيلوا_بوسيتش": 12,
-  "#يوم_الجمعه": 10,
+  "#الاهلي_نيوم": 10,
   "#جرايم_الحوثي": 8,
   "#النصر_الهلال": 7,
   "محمد": 6,
-  "بن نافع": 6,
-  "الاجراءات اللازمه": 6,
-  "اليوم الفضيل": 6,
   "للهلال": 6,
-  "غير الاقاله": 4,
-  "بيان ضعيف": 4,
-  "جماهير الاهلي": 4,
+  "بن نافع": 6,
+  "اسر الماسورين": 6,
   "الهلال اليوم": 4,
-  "بيان الاقاله": 4,
-  "الهلال الليله": 4,
-  "نايف مسعود": 4,
-  "علي النبي": 4,
-  "النصر اليوم": 4
+  "ابو بكر سيدي": 4,
+  "النصر اليوم": 4,
+  "صالح ابو الشامات": 4,
+  "الاجراءات اللازمه": 4,
+  "شهداء الوطن": 4,
+  "اليوم الفضيل": 4,
+  "جماهير الاهلي": 4,
+  "الهلال الليله": 4
  },
  "news": {
   "date": "01 Jan 2027",
   "domestic": [
    {
-    "headline": "Attacks Bring War Home to the Saudi Capital, Stirring Fear and Resolve - The New York Times",
-    "summary": "Attacks Bring War Home to the Saudi Capital, Stirring Fear and Resolve The New York Times",
+    "headline": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve - The New York Times",
+    "summary": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve The New York Times",
     "source": "The New York Times",
     "date": "01 Jan 2027",
     "tag": "security",
@@ -2532,12 +2531,12 @@
     "rank": 2
    },
    {
-    "headline": "Saudi Arabia’s 938 app adds photo reports for roads outside cities - https://houseofsaud.com/",
-    "summary": "Saudi Arabia’s 938 app adds photo reports for roads outside cities https://houseofsaud.com/",
-    "source": "https://houseofsaud.com/",
+    "headline": "Saudi Arabia wants missile warning satellites. How much time could it gain? - Defence24.com",
+    "summary": "Saudi Arabia wants missile warning satellites. How much time could it gain? Defence24.com",
+    "source": "Defence24.com",
     "date": "01 Jan 2027",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN0RFQ09xSkliU3FsTEhmOE1nSUVYWkFXSmE0Z3lkZ2k0WDBaR2l3YXRQVXFmQldKMXAzbkFoSmQxQ0FQaXdwc1dqVm1mcm5KY0Jyam4tQWp3TkRLSHduNC1BTzJickZaTmVxRV9MRE41dkdLa3B6Zm1VTkQ1c1Z2bWxn?oc=5",
+    "tag": "security",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTlE4RFRISTJKeG9jVlY0OUVtalNRN3RpVHh3ZXFOcFBPTzBnQThBWEFvZ0tIeW1UOGpQR0JJM1BlUFdKUjlYR2s3NzVCNEFBekFaSmVTX0hVS044Ny0wSTFQT21wbE5FTmh0WVF1eTY5WkR5Z2Fpc1ZsVG9KWmtyS28yVEM2TzljbU9VY3IzTVJOWWhVUURxZ1c0U1V1VTNZekN0Ni1wRmxLZGVheTNV?oc=5",
     "rank": 3
    },
    {
@@ -2550,21 +2549,21 @@
     "rank": 4
    },
    {
+    "headline": "Saudi Arabia’s 938 app adds photo reports for roads outside cities - https://houseofsaud.com/",
+    "summary": "Saudi Arabia’s 938 app adds photo reports for roads outside cities https://houseofsaud.com/",
+    "source": "https://houseofsaud.com/",
+    "date": "01 Jan 2027",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN0RFQ09xSkliU3FsTEhmOE1nSUVYWkFXSmE0Z3lkZ2k0WDBaR2l3YXRQVXFmQldKMXAzbkFoSmQxQ0FQaXdwc1dqVm1mcm5KY0Jyam4tQWp3TkRLSHduNC1BTzJickZaTmVxRV9MRE41dkdLa3B6Zm1VTkQ1c1Z2bWxn?oc=5",
+    "rank": 5
+   },
+   {
     "headline": "Tel Aviv flight drops thousands of feet after pilot stabbed in alleged terror attack - ABC News - Breaking News, Latest News and Videos",
     "summary": "Tel Aviv flight drops thousands of feet after pilot stabbed in alleged terror attack ABC News - Breaking News, Latest News and Videos",
     "source": "ABC News - Breaking News",
     "date": "01 Jan 2027",
     "tag": "security",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZkdKU25NUFppS1h1OVBib2FDRTRrbmRGUk90MU9TM01zVzZUeEFrOTZ2RGFleGxJd2JQakhYTExYRGZYSUpTUXlVWkJlTExBVUJVSjlycVpGWThMaWNBYWFGajg5QlgyRVFRWjRKMmQ3RVJvTTJ1Y3lVeVByMjlTZzMtR0RSN1RiclpVTDR0d2hzajFPOVlEOEd6SjI2U3BSa3EwcWJlMnHSAa4BQVVfeXFMUF9sbEVqZ2c0MW9lMkRJaTBOa0UtdVFMR3pyNWJoNVE1SDJVWDlYM0xDbTFNMWFHdlNldXJVVHV5OUxWU1lRcXd1RFdpVmVkUjl4dFJ6WHQ2Ynl2SjRDSVhfNG5WSks0am5XMUZFNlJWUGJnbUFDNlRlYWQteG5xLWpEdWt5MWpNS0VTX3JHc3hlOFAtQkZaS2VtX2NnRjVnZlJjNDRWOXlOamR6a2RB?oc=5",
-    "rank": 5
-   },
-   {
-    "headline": "Iran to host regional summit, with Egypt, Saudi Arabia among expected attendees - Middle East Eye",
-    "summary": "Iran to host regional summit, with Egypt, Saudi Arabia among expected attendees Middle East Eye",
-    "source": "Middle East Eye",
-    "date": "31 Dec 2026",
-    "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ1YyMnF0ZEIzVFFZOXBGSVByTjZIWVY4TW1mOHJuRTNPY2NidmhqSUdpdVdUZGhSN1BBMnZnNVMzWW1OZk9BSV9mM212VUlGMEpEZWxYUFhFVW9rai1RMXJaNTJlWWFza0tIa0dHZ09vSmU3Qk5uOFZEdFpQYlVCc2szR0R4Yzg4WTJ5VlRwM0ptYVhlazgtYVdzeUZfdTJZN1BHRDNmTndFdWF3Vm5qVWVPWGRibzJPdWNrQldRcXBQRDBF?oc=5",
     "rank": 6
    },
    {
@@ -2577,13 +2576,22 @@
     "rank": 7
    },
    {
+    "headline": "Iran to host regional summit, with Egypt, Saudi Arabia among expected attendees - Middle East Eye",
+    "summary": "Iran to host regional summit, with Egypt, Saudi Arabia among expected attendees Middle East Eye",
+    "source": "Middle East Eye",
+    "date": "31 Dec 2026",
+    "tag": "security",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ1YyMnF0ZEIzVFFZOXBGSVByTjZIWVY4TW1mOHJuRTNPY2NidmhqSUdpdVdUZGhSN1BBMnZnNVMzWW1OZk9BSV9mM212VUlGMEpEZWxYUFhFVW9rai1RMXJaNTJlWWFza0tIa0dHZ09vSmU3Qk5uOFZEdFpQYlVCc2szR0R4Yzg4WTJ5VlRwM0ptYVhlazgtYVdzeUZfdTJZN1BHRDNmTndFdWF3Vm5qVWVPWGRibzJPdWNrQldRcXBQRDBF?oc=5",
+    "rank": 8
+   },
+   {
     "headline": "Lucid Recalls 5,149 Air Sedans in Saudi Arabia Over Passenger Airbag - eletric-vehicles.com",
     "summary": "Lucid Recalls 5,149 Air Sedans in Saudi Arabia Over Passenger Airbag eletric-vehicles.com",
     "source": "eletric-vehicles.com",
     "date": "31 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWktsTGFKMXJyblFQNU5HeVNaZ3RyYmpoMHRleXZlUlhlbDdubGI2RmFOTWVFeTFTTW4wcnNIT1Jma1c3SERQcnAyQVpKZW9ZWTVkWG9LczA2STI5ZjcyMWRmLURQbFVrTlNTdGJVdkMyLXcxdmQ0dUtwckxjNGRhc3ByTktNa2dpdUota3NQSTZ1MFpQZGhlal9JakpNbm1LSWFXaE53?oc=5",
-    "rank": 8
+    "rank": 9
    },
    {
     "headline": "Yahya Saree: Four Strategic Targets in Saudi Arabia Hit - www.taghribnews.com",
@@ -2592,15 +2600,6 @@
     "date": "01 Jan 2027",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbi1DamFhdnpYTG0yb0lValVnQ1RnblBaN2l1STJfMy12NEFRQ3k4RXl6UjgxeVk5WnJIajBYc056YzN3V1NRdl8zQmxvVTRlSE1IckR0TTVKT3UxSmJyandHU24xb1hnc29sNzNpYWh2TWtuLWVDak9OdDVtQXlJRmhRSjVYODNxU2M1Z25lYk51YW1HbzBiMDQ3eUttUQ?oc=5",
-    "rank": 9
-   },
-   {
-    "headline": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says - CNBC",
-    "summary": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says CNBC",
-    "source": "CNBC",
-    "date": "31 Dec 2026",
-    "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5",
     "rank": 10
    },
    {
@@ -2649,22 +2648,13 @@
     "rank": 15
    },
    {
-    "headline": "ألف باء جسر الدبلوماسية الاقتصادية للمملكة العربية السعودية - صحيفة مال",
-    "summary": "ألف باء جسر الدبلوماسية الاقتصادية للمملكة العربية السعودية صحيفة مال",
-    "source": "صحيفة مال",
-    "date": "31 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxNeFcxYU9wM3AwNGFobF91Rm9sVFdzLVBPN2tRVlB0RUdkVDNhUVBNQWVsc2xJZHRDdVBNYm03dGJ3S0tSRlhMdHAxdWpIOVBpbUh3bmM3cDhscHNrZ0UweXVRQ1EzSjFpaUY0TWVacnVPaUctZS1MV2NZTmIycENqZW1PdVZURndRcmdWbjM1NTBmdUlSbmVCcUZGQnNQOEJTcmtuOW16VGhNREp2R3RjckNOZF9JSkdCNFRyQkVWVDdzMkZXWVBnT3gxX1Y4Ry1IQUFlNDhaSjlvVTJQWWZYc2N2d1dHTlNPUXRrTE1OcW1uSHlIYnBxcElzTE1RUXhKUWVhdVhZTUlDSkVBWkJSX0pROHo2TjBLMktPeXBJVFFuVllSeGI1NVVKdFJhdXlHaXdLUGQtT3dJTWRuRTRRUFVRSGE1SWpmLWR3eFdUNDV4bHNHVEZ6TWk0NU5ObTNlUW84clFrZ1R1T0xXdkptOWVwSU1uazRDQ3VjbVBOclA0OUVWSDJDcEpJQm5OcjZXTW5ueEprMTBaY1hvU25PeDVQLUVFRXo0M0Z1LXg2b3ZFS2pSaHE5Slp6TTJyUmFPckJHRHJKZzFraEtRcHRYZzdzd0pvanZYTEdaY29uaVhnQ1gzd0YyT2hQQQ?oc=5",
-    "rank": 16
-   },
-   {
     "headline": "الحوثيون يعلنون مهاجمة منشآت طاقة ومطار في السعودية - Reuters",
     "summary": "الحوثيون يعلنون مهاجمة منشآت طاقة ومطار في السعودية Reuters",
     "source": "Reuters",
     "date": "29 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xb3ZvaGowVjhDeHRuNnl4ZDRYNDVQckx6RW00a1dFSTJTZGdJRC0zUlRQNVVRZDRoQXV2T0NmRzRlMUw4aERnTlM4WGNTZnE4dFM3R05neU9KQkFsLTlEZlNBeWp3QTEwR29rM3lhQTBaSzRzNkkyOUYxdw?oc=5",
-    "rank": 17
+    "rank": 16
    },
    {
     "headline": "96% من مهنيي المملكة يستخدمون الذكاء الاصطناعي - صحيفة الوطن",
@@ -2673,7 +2663,7 @@
     "date": "31 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQZW8tWjBQdkxVUERHeEl0cjBZb093REtSckRUY2RVQ1ZkYUpHYl82ZVJxdHJONTQtdnp0Zl94b3RyX0Rta05FalJVNF9ueTIwSFQ4ZW9ZSVFLR0FTQV9GdHdMc01wWlFmSzRoWW9sZW5VdGFrd0tUalVfUWpZTHhPTTZxVFRwMG9TNkdOQkVNbEM4NGxHcUVmTU5zclU5Zm1sYl9ldW5uQzN5MnItb0g2QW9qTllSUG5TZmRZNUF2UFV6OFdncE1xajdLVDRocDlTLVZNMWRCeU5CU2NiTnZybk9LeVZxdlhQQzc2WnMtWWdjMHlNZk5sUTYtRW9iY3drdWtkTDk4UTZTZzZnbkNxM0R2X1hqSEtwUEJ1T25ZUnpGVUNKNW5LdlFqVW0tdlBUQlJIVU56TjBxUk5KRXJwdUdqVWtNNEFqaUpkNXNGU0dsZlMwS3BkemE2b2F5Qm9LZ2lhS2NXZUc2ZEtWM0lB?oc=5",
-    "rank": 18
+    "rank": 17
    },
    {
     "headline": "المملكة تحتفل بمرور 300 عام على تأسيس الدولة السعودية حتى نهاية 2027 - صحيفة سبق الإلكترونية",
@@ -2682,7 +2672,7 @@
     "date": "30 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9sbDFzY1pKd3dBakNZTElkVE1CXzQ5dGZWazlUWmM1LTFITEVHNFlLUXRyc1h0TEtveTFuX2RVUzhzSEtQRDU4?oc=5",
-    "rank": 19
+    "rank": 18
    },
    {
     "headline": "السعودية تحتفل بمرور 300 عام على التأسيس - العربية",
@@ -2691,6 +2681,15 @@
     "date": "30 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxQbkR1dVVET1N0NkpjM3NyVkZEN0ZFd19oZk81dFRuY1BKOUZ2eklDYmFkd1Y0dGZaTEhia2Zhdy16RzhuM2tUTHNSVERTM1RmOXNWSk9lcHNQNU9GSVB2bGFIY0luek9leE14Z0w1d2F1N3JITFJMY0gwRHN5eUdLdFBSWVBfY2V4bDdXNTJJUWFRWXo1STRMaDNpU3hPdVRxZHBFUG5RcHZUa3p5WEllaFlXb1c2Rzg0T3BGY3V2cWtiTWRuZ05TYXcxNGRXOXpuRWlWeUQxamxPbll6eVhiazczdVRLZHVUa1ZHRzY2cFJyTG5fdExuNUgxOFNOYWpuQ1ZEQWZqa2tOakw1QjJrcDhjZnNXMVBETTJCS09reEd0LU11VGpwVmhoZ1gydVpiU1NHZmdVQnZFVVpnQlZnYlZvVW1uQVFJWlNpMWdXenpuWlNfNndqS0JmQ0lGNHU5N1JKQW9iYXpDSVdnajV6WDRieklhd2lSTlZGcEV0WDZpVklfMUJJbVhETzlzblB1OFNIZmlidnFadTkwMFU5eDQ0dUZLRGxOamczWmNHQWtac29rdkdPbXlzdkh0V1dDV3dKQTdtWjF6UzlRUVZJcHQzSFBBcWVZNkxzSlc2Mktkb05QVTM0YmVseHAzM3JnZ1RERlpHNkNySTBTdXV3TTBJZERuZzJWT3dzWjhadURnY1VqRVNJNElYLWVVRUVNa013U0FGVFhmRW_SAbAEQVVfeXFMT3U4N0t6X3BfSVpkcWczalptX25fUkt0VG9OeHUzdUxNcWNrQmxXakw3SWozb0JJVm53WWI4bUNvWUF2UXN6MDRHUnh6VUhTWTJxRGY3MFE5M3p6UjJOajJzN1pUbWJyb1FfT1dySlpHbzVRT3VZazNjd3hFRkFKcjFrakFKcGk1ZEtsMHd1cUl5eDR4bTREN0FwN3JocTdzTFRKZjh0enVVQkZfU0ktYTRTVmh4dEhYTEN6NHc1Q3ZaanJWS2ZJZlFfUFRHdXJGNVNUSHFSaDIxY09SaE5YamE5d0NKV0Y4Sk84d2xkSXp4cnduNGFGUVpra0RBaTRTTGFBenl1bUJpTHlqTFN1Y3ZGdFJWazdaQnd6RU9HUlJNNnNpaTQyUXpCMDlKVDVrS3RWT0dWX3dNNTBGOEtNandFVG5VX2VpVGU3UnpUYlptMnYyaEt6N3lIQW42bE9jc05STjFCcXhQZHVGajFPbmZvQ3hONzljRjQzWFU2dldnZURjQnZDOThfWEhpSnpxZmxMZWsxSm9obDdvM202VFMwQkxScUI4MVV0eHVpaG4yOENmeXFfcFhCeHVZRlZQUGQ5YU1GcDdDaGtNN2IzSVBPSHBLVEtFVUFkZGxna2VQdmNYUnhfUzNYRzNjbnVURGltMDBnbTJKN1NMYTRwdTdHeDJnc3R4VUpHOV9XSGJHNnVuc2lDR25nWG1rZ3BXRGVwNms2V1FyODBJMmlGZDk?oc=5",
+    "rank": 19
+   },
+   {
+    "headline": "التحالف يعلن سقوط مقذوف في جازان، والحوثيون يعلنون مقتل 12 في الضالع - BBC",
+    "summary": "التحالف يعلن سقوط مقذوف في جازان، والحوثيون يعلنون مقتل 12 في الضالع BBC",
+    "source": "BBC",
+    "date": "30 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkQ1RJeS1OUmVacVo3d2JVY1JGT0lpcy1HbDR3cXNFb0dVN0RKZjB4Qk45ckE0eEoxX3RZRlg5OTNKc1k4U2J5MWxqZUM2UlJNeVpJMTV4aFUxSzNoUHfSAWNBVV95cUxPUW5FR2ZrQW9ybnQ4d0pPZTFhZ1ZHbUJnR29wcGFwQjM5djI4OWwxZkpSeF9Gb0dxVmhNTENocUF0WklOQm9jU1BOVUVuM0Zob2VBSGpKRDA4ajVlbGMxUzRfRjA?oc=5",
     "rank": 20
    }
   ],
@@ -2705,22 +2704,13 @@
     "rank": 21
    },
    {
-    "headline": "Saudi Arabia's 2027 Borrowing Plan Puts Funding Needs At $67.5B - Forbes Middle East",
-    "summary": "Saudi Arabia's 2027 Borrowing Plan Puts Funding Needs At $67.5B Forbes Middle East",
+    "headline": "Saudi Arabia Puts 2027 Funding Needs At $67.5B, With $14.4B Already Secured - Forbes Middle East",
+    "summary": "Saudi Arabia Puts 2027 Funding Needs At $67.5B, With $14.4B Already Secured Forbes Middle East",
     "source": "Forbes Middle East",
     "date": "01 Jan 2027",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOczFzWXA3N3ZySzM1dGxDU2xUME05MU9Gc0lxNUFvdmlfY0JZSFVWSEdNd0JFYlo3WU9Fam03eDV5QnE0QjRDRmxlckk5NXVRUEdRajI0R3ZyOXJFdjZNWFZfbWJKbkpOZ2FNX0lVRHdSd292X0pXZVlqZkR0dGppWGRVanBvUmtReF85NGJ2UXZsUnZ5dXhhblV3Q2Qtem1TVHFaSExadFczRzZqTExkc2ZmQi1LQnBBcXVIbg?oc=5",
     "rank": 22
-   },
-   {
-    "headline": "Security Alert: U.S. Mission to Saudi Arabia – December 29, 2026 - U.S. Embassy & Consulates in Saudi Arabia (.gov)",
-    "summary": "Security Alert: U.S. Mission to Saudi Arabia – December 29, 2026 U.S. Embassy & Consulates in Saudi Arabia (.gov)",
-    "source": "U.S. Embassy & Consulate",
-    "date": "29 Dec 2026",
-    "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR0xsX0FoOVNtaVFXWFdzc1IxZWRIMTVUdTdBZW55RVl0ZElIOFFpcTdXcGw1OW1PYjM4bFpBWlVUdmR0Y0FIcXQ1R2tVUmpMUWtha3JBajEzN09KemxHSGtyN19EVkZydFF0bnhERzBGTWZRTnZqMjIwWnNoLWFwR1ZwZl9DS09kRVZSWGxn?oc=5",
-    "rank": 23
    },
    {
     "headline": "F1 Could Modify Its Calendar Due to the War in the Middle East - roundtable.io",
@@ -2729,7 +2719,7 @@
     "date": "31 Dec 2026",
     "tag": "security",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2E2bXpzMmhSWlZsVF92ZXVLal9tVmhteFVQOVlYNmJ5Zm1TbVFsMmE1YzRfbHZjZldISUp1dHF2Qnc5Z1E1RGpNcFpUd3FMX2M4LVFBbG10R2NEZzYycHRlSEFhN3NuRnFybUdRZFc5TC1hTTNLN1hNTHZYTE9qOHlvVkh5Q0NDa3NFUnVfMDRJTlZpdzhvcWZtZERvYXpy?oc=5",
-    "rank": 24
+    "rank": 23
    },
    {
     "headline": "Coalition accuses Houthis of planting mines in Red Sea - アラブニュース",
@@ -2738,16 +2728,16 @@
     "date": "01 Jan 2027",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd2xsSzFGbGNMSTUxWEc0SkRRbDM1d1JFSkRRUHJYOEZGRzFqbzdOOUFvSlplSUQ5TGVaeW80RGJzaU9OYkxwN09vem9mMUktQ3VxcEtodnlERk9uVE5fQjMxUTROZy1pY2E1VklhMUdjM0RpQ3psdHJmX29RbWJDTnUwQTFiRFNUQS04Z2h2bnVrYkZiNlRhb05XR0tHVkR4dzVjNA?oc=5",
-    "rank": 25
+    "rank": 24
    },
    {
-    "headline": "Iran to host 6-nation meeting of foreign ministers on regional security - Anadolu Ajansı",
-    "summary": "Iran to host 6-nation meeting of foreign ministers on regional security Anadolu Ajansı",
+    "headline": "US embassies in Kuwait, Bahrain, Saudi Arabia warn of heightened threats from Iran, Houthis - Anadolu Ajansı",
+    "summary": "US embassies in Kuwait, Bahrain, Saudi Arabia warn of heightened threats from Iran, Houthis Anadolu Ajansı",
     "source": "Anadolu Ajansı",
-    "date": "01 Jan 2027",
+    "date": "29 Dec 2026",
     "tag": "security",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTldpT3N1bkJ3UHlrMS1adHBOSWVYWUphOXA4dkxyTHA4Y3BybjVsbWFaSEJ1QlRIdzl1Zi1BZkxqQ0h4Rmd3M052VXc4VFlvN3BpMml4dWhhZFgzUDJFSmRXQmhzenlUMXNnaTRCYVFaRmhOX3h6OF9fWV8xX19lUVpsMGg3S2ZyWFk5WlR3MmE0SlZ0N1N6aHpwcU1yTUJELWlldHI3SU5lQWlVOXRYZUZUT3FOcFk?oc=5",
-    "rank": 26
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMlpPb1lsTUI3WGlhTFd6MGdsc01qMHJlQnhpR1RVazI4U1UzS2dBODJMN1QySnEtbnB0Y0JfWjZSVllZcXRBZnVYZDVlZjRDbU1tUkhxVnRVVEpvQi1fUERWcUpSaE5kZ3ZBRkJPd1JBbDdaa3BxUURleTdNd2FsbFRxZmJsX0dfbUtMenVvVDFyNVRoTmE3ZG16RnVIMDdJSUhUUXFQZ0szNG8tcVpwYXlPZkhRZ2lSTHM0U2NhYnlWZmNkVnJaRw?oc=5",
+    "rank": 25
    },
    {
     "headline": "Juventas CAR T-Cell Leukemia Therapy Garners Approval in Saudi Arabia - GenomeWeb",
@@ -2756,7 +2746,7 @@
     "date": "30 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0R1X0NnWTNoblNaQWhGOVAtUUhpS1R3bUdDTm1DclJ6R3pFZ2ptRTZWZ2lEWjFjSC1yUVlUamtlTjZ5T1FaN0hheFJzc2tCMjlNVWhoTzVQU1hGRVZTcFkwRmV4a2xLU3dMWGRETzgyX3hUaEwxMlEySEczWDBaXzR5bzVza3hmWURWdU5ySEIwWU9aU3ZTQUhqZ04taHRWay1V?oc=5",
-    "rank": 27
+    "rank": 26
    },
    {
     "headline": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station - The Guardian",
@@ -2765,6 +2755,15 @@
     "date": "31 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5",
+    "rank": 27
+   },
+   {
+    "headline": "Saudi Arabia briefly warns Riyadh as Houthis threaten commercial tower | Middle East News - Yeni Safak English",
+    "summary": "Saudi Arabia briefly warns Riyadh as Houthis threaten commercial tower | Middle East News Yeni Safak English",
+    "source": "Yeni Safak English",
+    "date": "31 Dec 2026",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcURnd2tPYTk0WHpfc2RiZ3BJalFmYnNMM081d1l2QzZfZE5vQ05UZnhkTnd5WnRsRmgwNE9TbDUzNE84S1RneE8xUFZlWEgwT0h3TEpOYm9DZGs0NEs3YW1CN3dQV244SkpJbDhuMVZ0Z296b1Juak5FRkx0R3dHX1JXbTJNRFdyYWFDVVJXQ3B4S2F1aV92aE1pZ2ltX3RuUl9iS21Sdk82ZWNHS0E?oc=5",
     "rank": 28
    },
    {
@@ -2804,21 +2803,21 @@
     "rank": 32
    },
    {
-    "headline": "السعودية تحدد احتياجاتها التمويلية بـ67.5 مليار دولار في 2027 - الشرق الأوسط",
-    "summary": "السعودية تحدد احتياجاتها التمويلية بـ67.5 مليار دولار في 2027 الشرق الأوسط",
-    "source": "الشرق الأوسط",
-    "date": "01 Jan 2027",
-    "tag": "economy",
-    "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxOc2ZQNlJIOTFOOVhBSGtlVFV4RGloUThRZk1PbmdJN2JGcTdYTEZQbHN5NjhJNmZPUmwyR1hyVGxtVGNlUVV0em5waWdxclhOcF9QZVBjcE5HcmZyX3ZVbVFXcnlJS0xzSlFRVEdPeEV3T1NsRnlNT01rdkNXU0dqYnJLV0RVSGVFTXVyTHlvQlY4OTRzZWpYZzJRaHR4YXVVdXJSRWZtaklSZzlTSzRPSzJkWXlSbmhCdXJQZWk1VFAzdFBpVFp3M21LaXVhRTVvbjVVN3kxd3piTGtJbU1WaXM0QkFwUk05OVRuX2pSUDU4dERtYmFaUVRidnJsaklHV3Q2VTVGMWkteXBheU9hbU5nLVZ5dE5TUmI3NXJVSnN2Y25kMFJMRm83UHZPM3ZWREJzX1ZvUTZOVFp0Z3hKOUxra1lyTlI1eExEMXd1ZlBHSXhLd29mbm41SXM1NnUwdENhcDFFXzVTaGd6MkJsWnhJNUhldDNvOUN5dEFNUV8wdG1NTkdjY0tXem1MYVN1UnU0LU1NMzhraXpRWVhEbk0xaWpHVC1qeG5rRzl5QTJLUUZDUlBhMzJJRy1CZG1ibGRIakpMbDJ1LWVVcHhsQzZoQVhHTHlDUXhHcGNlazlxNlljTU9vUW8wUHh1a194Znl3eUt0WllPdi1raXc?oc=5",
-    "rank": 33
-   },
-   {
     "headline": "«السعودية للشحن» لـ«الشرق الأوسط»: الذكاء الاصطناعي يرفع كفاءتنا... ونعد لمضاعفة الأسطول - الشرق الأوسط",
     "summary": "«السعودية للشحن» لـ«الشرق الأوسط»: الذكاء الاصطناعي يرفع كفاءتنا... ونعد لمضاعفة الأسطول الشرق الأوسط",
     "source": "الشرق الأوسط",
     "date": "30 Dec 2026",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMivwVBVV95cUxORTBja3hneUJCRUxFWkJVODNqUXdUaWhHdkpsYUgtWVg3OTFIVHVoc29raGVlV2pSb3RwNjNvbkN0MlhQOVh2V1ptVTR3dzJkZFRlOU81OGR6SFhPeDVTTVhjVWVHTG10VUFQd280NUZndkdLTkFxN2NwUUx1TUVpajBrc0ZEVTdjbzNvWFNZTFFXVVNPUlVZcG1ERWNFaTVodEpmSG1Wc25LWVRiVlVTTnpLVlNkMDI4VDFveDAydkh0ekxwRkJCVVN1eGZFZmVXRjJ3NGVobGJLVlI1ZzU4anVMaGNfa0wySG04NW02QlpNamIycE9Md1pNcVVsUERBU3RQQ3A4X0ZBUTRxck01N1B2OXFvN0Y1ckJSSEJhSUVCT1VvZGtWZnRjV1lYbUMtYU5SNW5DODFTNEkxamN3bEw3bTZlYWFZaFdQQUxQQWFJa0tFeWNzcmtzOXlYblNVQU5Lb1NkQWkxODVtSUl1WUR4X25iQjhlZ1NJWnJzaHFZNlZiMlpTQllsOGpvcENWV0dGbkZuSzVyTTlfSGdUQ2ZkeTF3OTVGYmdrdWN4ZDdBeEMxWXE5TW81eVBoMDdGTVhMaVZHUll3X21CN0I5b3JjVWtaWnU1T0VJb1MzSmo1bk94Y2pONVdrbTNPVHVQeWtqN19QYTVTQkRwMHVidDFTenkxbkVxRkdJdGlXX3hXWGI3OTBNTDFUc0t1QWp5OTB4cG5vcy1qOUt6SFBKbFBuQlNVRHFEVEhPNFlHZlA3dXVadlNqTF92OElLdWZfazJBNkdwSUFsMVJWNXA4NkRCRlprWVFBd3YyWWRNRnJXV0tPanpET3NhanJDSWpOQUItU1JJU2FfX2k1U2dsUjJtbnphaWNNRWp5blRTTU5JakI1S1ZpQ1NaeDZObDBpSklyN3lMclV0V3YyYjhF?oc=5",
+    "rank": 33
+   },
+   {
+    "headline": "السعودية تحدد احتياجاتها التمويلية بـ67.5 مليار دولار في 2027 - الشرق الأوسط",
+    "summary": "السعودية تحدد احتياجاتها التمويلية بـ67.5 مليار دولار في 2027 الشرق الأوسط",
+    "source": "الشرق الأوسط",
+    "date": "01 Jan 2027",
+    "tag": "economy",
+    "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxOc2ZQNlJIOTFOOVhBSGtlVFV4RGloUThRZk1PbmdJN2JGcTdYTEZQbHN5NjhJNmZPUmwyR1hyVGxtVGNlUVV0em5waWdxclhOcF9QZVBjcE5HcmZyX3ZVbVFXcnlJS0xzSlFRVEdPeEV3T1NsRnlNT01rdkNXU0dqYnJLV0RVSGVFTXVyTHlvQlY4OTRzZWpYZzJRaHR4YXVVdXJSRWZtaklSZzlTSzRPSzJkWXlSbmhCdXJQZWk1VFAzdFBpVFp3M21LaXVhRTVvbjVVN3kxd3piTGtJbU1WaXM0QkFwUk05OVRuX2pSUDU4dERtYmFaUVRidnJsaklHV3Q2VTVGMWkteXBheU9hbU5nLVZ5dE5TUmI3NXJVSnN2Y25kMFJMRm83UHZPM3ZWREJzX1ZvUTZOVFp0Z3hKOUxra1lyTlI1eExEMXd1ZlBHSXhLd29mbm41SXM1NnUwdENhcDFFXzVTaGd6MkJsWnhJNUhldDNvOUN5dEFNUV8wdG1NTkdjY0tXem1MYVN1UnU0LU1NMzhraXpRWVhEbk0xaWpHVC1qeG5rRzl5QTJLUUZDUlBhMzJJRy1CZG1ibGRIakpMbDJ1LWVVcHhsQzZoQVhHTHlDUXhHcGNlazlxNlljTU9vUW8wUHh1a194Znl3eUt0WllPdi1raXc?oc=5",
     "rank": 34
    },
    {
@@ -2831,21 +2830,21 @@
     "rank": 35
    },
    {
+    "headline": "تركيا: نقل منظومة «إس - 400» بحراً والوصول لوجهتها يستغرق شهراً - الشرق الأوسط",
+    "summary": "تركيا: نقل منظومة «إس - 400» بحراً والوصول لوجهتها يستغرق شهراً الشرق الأوسط",
+    "source": "الشرق الأوسط",
+    "date": "01 Jan 2027",
+    "tag": "politics",
+    "url": "https://news.google.com/rss/articles/CBMimwRBVV95cUxQM3c2cVN3YlpmVlpHSTFRQkphMXlyVjNiQS1uaDBsOUxwOThiYUQxdzhqV01qSmN5Q1VWN28wOWFfVXhTMUQwNWt1c3hYRFRieG80NTRCTGY5OV9MNEwydmltTDUtRjJxQl9hWThLUmEyLXRPNjNrS3ZLeDV5eVR5OE1xdl9ONDZTNHRhbkowNHE5QUgtbmhZbF9mVjcxdzdNc285MWE3V25WOFA3WDZYV3p3a29yQWZjRTV5a29TSF9BWVpUTTN4YnZJQ20zZ3JYY0dOTzczc05vU0lEVk4zZmxhbW56QUsyWENaY3d4cGd3NFZHRVh3cTBKMEFabVg2dkhZQ2JMRUltTG1ubXM5R0FQZ215NHo4ODkxN1lIYzY2WjdmQmVuTVBNaHlaaldYU2wyMHdjZk1fR2VXNFh4cE9pUnc2X1pCT3RRcndXU3hfaEJTc0thNU1SM1hKS2RUdkR6NDJnTmlZZXlFYm9aLVRGX3c0QmU5cGhkdVFRbTR5anM2dVFocWd4S1pSamJhTWp4QjBxdFcxYlp1VDFDTnI3bm1EOEJLWk9jU0hHUkY5X2s5YmR6bS1XWTZVcURtRldYWkFMVXJhNXEwcXdPSVJreUphSW5ybnV0RC1jT1dWYl9vYzByNk9EQjdJcVdxVGg3ektEb3pITGpEM2E5R3J3Q3RWX1djN09QbHJ3NkNMZF95Y21vbmF3bw?oc=5",
+    "rank": 36
+   },
+   {
     "headline": "حكام الديربي... ماذا تقول أرقام 6 عقود؟ - الشرق الأوسط",
     "summary": "حكام الديربي... ماذا تقول أرقام 6 عقود؟ الشرق الأوسط",
     "source": "الشرق الأوسط",
     "date": "01 Jan 2027",
     "tag": "politics",
     "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxOZHBUX1VOcDR5N3dkQW9WVDR3RzVqeEQ0SnhkTE9vREo2b0RQbS1DQWFYSk1kb1pNTG9JemZiODdETlBfQkxzR2tsMjdjZjlLaGpFWWlwNURmZDNfSkxqODVVeUlkaktqNWM1U1dNelhDVDI3YWNVbGRGM19jYnRJSGhhRlVBX092bXhKbm50X0FRMjZKYm0wMmVJX2RKVkh6Z2VEdUVvbVBDa2tQdFNCQmZhdW1ucDR5b2NiajZoeGxSZ1FId0Z1b2J0Z3ViV3kxdGUtTTR0VGdOc3hHZTZjVWRfNzdFdWlhd1pWNFI5eWpESE1pZkhnbEZ5QUQteGhteGpDSnRjVEhkUFpFYnhZMlFCbkVyM3VudTBNdmxxRl9EaVZQR2dZUlFoQXE2VzVZeTl4eGxiLUt4TnBvYzNvblBZSXZKWjh5NV9TdWdxZ2JhX0M2MXlXR3R2MmZrclJHMzkwMnVWdkxaSXVHdFFsQjJ3cW5tbzVZd3dYU2lta0oyQ3Y3Z0xBZVdBeENjbzM0SW8tazBqSXJLVWFldk1aeTZzZklQN1V5LWlxSHBFOWZrakZGaE5NMU1hWF9OajhibDBQS0ZB?oc=5",
-    "rank": 36
-   },
-   {
-    "headline": "السعودية ومصر تبحثان التنسيق إزاء التطورات الإقليمية - الشرق الأوسط",
-    "summary": "السعودية ومصر تبحثان التنسيق إزاء التطورات الإقليمية الشرق الأوسط",
-    "source": "الشرق الأوسط",
-    "date": "31 Dec 2026",
-    "tag": "politics",
-    "url": "https://news.google.com/rss/articles/CBMimwRBVV95cUxNRE9ndWtoNUR6d25ySWN5Slczak1UUkp5bE8tSHp0U2lSMmNPdDc3WlBERWZjWmRUNU9XdlR3R0xsUEtacVdhY21VZjIxREFjSm03R0hyU0lwampvVGZid1NvVkgxLXRkYlBJRWYyUU1rSmtZbE9SdDZVOHprclpVUTFSVjQ4T29HdTd4a3FzcXZfNGgtYmRFMU44a0E0MkRtcWkwT2laMVZTRlItcnNJaGczcldnUGFhM3lXUjBOM1BKNVFuTmRuRE9wNmc1bmI2OG9JRDloVTM5bThHZzFCbG1zZGFHVFJibmZfWEJkbVJiNmFEUHNnVHhWNWU2Tmd5X0pVUHF1LXFMUHJvYk5KUHdjb0k3ZTZxdS12N3RqOTlNalEydU1IZm5EMGtzQWt3Y1BtSDEybmpDMUFESGMwNEp6cy1hM1V5ZzFnc0V1cENaaFVKQUhXT25jMGlaR080a19obUdTRUwyanpBZ1dnU0ZQUXJXOGQ3RUh1bnJxSy1hY0dJQ1VEcnozSmpiMEMwcU9RaXdTS05ia001Wmc4SHBPNXltaEJ5bXNwUkhTcHFMUDktV3IteHVuVl9ERk9uUVBrTHBLVmxxUzdSdjhUdE94bUFfTHBpamdNTzlRUmpoc09QaWg0VG5QS1p4aUxtOUxWQWw5OEVjbVA0cWplZlh4N2t2OEJDXzNOemh0bkR3QUN3TVFyRDlxYw?oc=5",
     "rank": 37
    },
    {
@@ -2929,21 +2928,6 @@
   "source": "rss",
   "items": [
    {
-    "text": "الاتحاد ضد التعاون",
-    "count": 20000,
-    "started": "2026-12-31T18:50:00+03:00",
-    "lang": "ar",
-    "cat": "Football",
-    "news": {
-     "title": "رياضي / مدرب الاتحاد يؤكد جاهزية فريقه لمواجهة التعاون في الدوري السعودي",
-     "url": "https://www.spa.gov.sa/fa/N2768499",
-     "source": "وكالة الأنباء السعودية"
-    },
-    "source": "google",
-    "peak": 20000,
-    "rank": 1
-   },
-   {
     "text": "عيد رأس السنة",
     "count": 20000,
     "started": "2027-01-01T00:10:00+03:00",
@@ -2956,7 +2940,7 @@
     },
     "source": "google",
     "peak": 20000,
-    "rank": 2
+    "rank": 1
    },
    {
     "text": "نيوم ضد الأهلي",
@@ -2971,6 +2955,21 @@
     },
     "source": "google",
     "peak": 20000,
+    "rank": 2
+   },
+   {
+    "text": "الأهلي ضد السويس بتروجيت",
+    "count": 10000,
+    "started": "2027-01-01T17:10:00+03:00",
+    "lang": "ar",
+    "cat": "Football",
+    "news": {
+     "title": "مباشر مباراة الأهلي ضد منتخب السويس بتروجت في كأس مصر",
+     "url": "https://www.365scores.com/ar/news/magazine/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%B6%D8%AF-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3-%D8%A8%D8%AA/",
+     "source": "365Scores"
+    },
+    "source": "google",
+    "peak": 10000,
     "rank": 3
    },
    {
@@ -3034,6 +3033,36 @@
     "rank": 7
    },
    {
+    "text": "الاهلي السعودي",
+    "count": 5000,
+    "started": "2027-01-01T17:50:00+03:00",
+    "lang": "ar",
+    "cat": "Football",
+    "news": {
+     "title": "الأهلي يوبخ مدربه بوسيتش ويتوعد باتخاذ إجراءات بحقه",
+     "url": "https://www.alarabiya.net/sport/2027/01/01/%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A-%D9%8A%D9%88%D8%A8%D8%AE-%D9%85%D8%AF%D8%B1%D8%A8%D9%87-%D8%A8%D9%88%D8%B3%D9%8A%D8%AA%D8%B4-%D9%88%D9%8A%D8%AA%D9%88%D8%B9%D8%AF-%D8%A8%D8%A7%D8%AA%D8%AE%D8%A7%D8%B0-%D8%A7%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A8%D8%AD%D9%82%D9%87",
+     "source": "العربية"
+    },
+    "source": "google",
+    "peak": 5000,
+    "rank": 8
+   },
+   {
+    "text": "مباريات اليوم",
+    "count": 5000,
+    "started": "2027-01-01T18:10:00+03:00",
+    "lang": "ar",
+    "cat": "General",
+    "news": {
+     "title": "جدول مباريات اليوم الجمعة 1 يناير 2027 .. القنوات الناقلة والمعلقين",
+     "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-1-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-2027-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt9be19c26a72d5103",
+     "source": "Kooora"
+    },
+    "source": "google",
+    "peak": 5000,
+    "rank": 9
+   },
+   {
     "text": "قبول",
     "count": 2000,
     "started": "2026-12-31T20:40:00+03:00",
@@ -3046,7 +3075,7 @@
     },
     "source": "google",
     "peak": 2000,
-    "rank": 8
+    "rank": 10
    },
    {
     "text": "الدوري السعودي",
@@ -3061,7 +3090,7 @@
     },
     "source": "google",
     "peak": 2000,
-    "rank": 9
+    "rank": 11
    },
    {
     "text": "ارامكو",
@@ -3076,7 +3105,7 @@
     },
     "source": "google",
     "peak": 2000,
-    "rank": 10
+    "rank": 12
    },
    {
     "text": "سعر الدولار مقابل الجنيه المصري اليوم",
@@ -3091,7 +3120,7 @@
     },
     "source": "google",
     "peak": 2000,
-    "rank": 11
+    "rank": 13
    },
    {
     "text": "الحرس الوطني",
@@ -3106,7 +3135,7 @@
     },
     "source": "google",
     "peak": 2000,
-    "rank": 12
+    "rank": 14
    },
    {
     "text": "عاصفة رعدية",
@@ -3121,7 +3150,7 @@
     },
     "source": "google",
     "peak": 2000,
-    "rank": 13
+    "rank": 15
    },
    {
     "text": "عبد الرزاق حمد الله",
@@ -3136,7 +3165,7 @@
     },
     "source": "google",
     "peak": 2000,
-    "rank": 14
+    "rank": 16
    },
    {
     "text": "غبار",
@@ -3151,7 +3180,7 @@
     },
     "source": "google",
     "peak": 2000,
-    "rank": 15
+    "rank": 17
    },
    {
     "text": "sydney sixers vs melbourne renegades standings",
@@ -3166,36 +3195,6 @@
     },
     "source": "google",
     "peak": 2000,
-    "rank": 16
-   },
-   {
-    "text": "الأهلي ضد السويس بتروجيت",
-    "count": 2000,
-    "started": "2027-01-01T17:10:00+03:00",
-    "lang": "ar",
-    "cat": "Football",
-    "news": {
-     "title": "بدأت في الكأس واستمرت في القمة.. هل يفك أحمد عبد الرؤوف عقدة الأهلي؟",
-     "url": "https://www.yallakora.com/egypt-cup/3066/news/580515/%D8%A8%D8%AF%D8%A3%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D8%A3%D8%B3-%D9%88%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D9%85%D8%A9-%D9%87%D9%84-%D9%8A%D9%81%D9%83-%D8%A3%D8%AD%D9%85%D8%AF-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B1%D8%A4%D9%88%D9%81-%D8%B9%D9%82%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-",
-     "source": "يلاكورة"
-    },
-    "source": "google",
-    "peak": 2000,
-    "rank": 17
-   },
-   {
-    "text": "houthis attack saudi arabia",
-    "count": 1000,
-    "started": "2026-12-31T19:00:00+03:00",
-    "lang": "en",
-    "cat": "General",
-    "news": {
-     "title": "Coalition: Air Defense Intercepts and Destroys Ballistic Missile Launched by the Terrorist Houthi Militia toward Riyadh Region",
-     "url": "https://www.spa.gov.sa/en/N2768803",
-     "source": "وكالة الأنباء السعودية"
-    },
-    "source": "google",
-    "peak": 1000,
     "rank": 18
    },
    {
@@ -3259,6 +3258,21 @@
     "rank": 22
    },
    {
+    "text": "al ahly vs suez petrojet",
+    "count": 1000,
+    "started": "2027-01-01T17:30:00+03:00",
+    "lang": "en",
+    "cat": "Football",
+    "news": {
+     "title": "Suez Petrojet lineup: Dodo, Badr Moussa and Chika lead attack against Al Ahly",
+     "url": "https://jadwallive.com/en/news/24006",
+     "source": "jadwallive.com"
+    },
+    "source": "google",
+    "peak": 1000,
+    "rank": 23
+   },
+   {
     "text": "مباراة اليوم",
     "count": 1000,
     "started": "2027-01-01T17:50:00+03:00",
@@ -3271,7 +3285,7 @@
     },
     "source": "google",
     "peak": 1000,
-    "rank": 23
+    "rank": 24
    },
    {
     "text": "starry",
@@ -3286,7 +3300,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 24
+    "rank": 25
    },
    {
     "text": "دعاء السنة الجديدة",
@@ -3301,7 +3315,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 25
+    "rank": 26
    },
    {
     "text": "التاريخ",
@@ -3316,7 +3330,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 26
+    "rank": 27
    },
    {
     "text": "سبق",
@@ -3331,7 +3345,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 27
+    "rank": 28
    },
    {
     "text": "وزارة التعليم",
@@ -3346,7 +3360,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 28
+    "rank": 29
    },
    {
     "text": "happy new year 2027 wishes greetings",
@@ -3361,7 +3375,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 29
+    "rank": 30
    },
    {
     "text": "bbl",
@@ -3376,7 +3390,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 30
+    "rank": 31
    },
    {
     "text": "إدوارد ميندي",
@@ -3391,7 +3405,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 31
+    "rank": 32
    },
    {
     "text": "طاقة",
@@ -3406,7 +3420,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 32
+    "rank": 33
    },
    {
     "text": "بنيامين نتنياهو",
@@ -3421,7 +3435,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 33
+    "rank": 34
    },
    {
     "text": "نهر النيل",
@@ -3436,7 +3450,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 34
+    "rank": 35
    },
    {
     "text": "abha vs al fateh",
@@ -3451,7 +3465,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 35
+    "rank": 36
    },
    {
     "text": "قصف",
@@ -3466,7 +3480,7 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 36
+    "rank": 37
    },
    {
     "text": "ناصر بن حمد آل خليفة",
@@ -3481,51 +3495,36 @@
     },
     "source": "google",
     "peak": 500,
-    "rank": 37
-   },
-   {
-    "text": "al ahly vs suez petrojet",
-    "count": 500,
-    "started": "2027-01-01T17:30:00+03:00",
-    "lang": "en",
-    "cat": "Football",
-    "news": {
-     "title": "Tarek Magdy to referee Al Ahly vs Suez Petrojet in Egypt Cup",
-     "url": "https://jadwallive.com/en/news/23735",
-     "source": "jadwallive.com"
-    },
-    "source": "google",
-    "peak": 500,
     "rank": 38
    },
    {
-    "text": "egypt cup",
-    "count": 200,
-    "started": "2026-12-31T18:30:00+03:00",
+    "text": "al-nassr vs al-hilal",
+    "count": 500,
+    "started": "2027-01-01T18:40:00+03:00",
     "lang": "en",
-    "cat": "General",
+    "cat": "Football",
     "news": {
-     "title": "Motamed Gamal apologises to Zamalek fans after Egypt Cup exit",
-     "url": "https://jadwallive.com/en/news/23676",
-     "source": "jadwallive.com"
+     "title": "Al-Nassr Hosts Al-Hilal in Crucial Saudi Pro League Clash in Race for Top Spot",
+     "url": "https://www.spa.gov.sa/en/N2769305",
+     "source": "وكالة الأنباء السعودية"
     },
     "source": "google",
-    "peak": 200,
+    "peak": 500,
     "rank": 39
    },
    {
-    "text": "العربية",
-    "count": 200,
-    "started": "2026-12-31T18:40:00+03:00",
+    "text": "سعر الذهب اليوم عيار 21",
+    "count": 500,
+    "started": "2027-01-01T18:50:00+03:00",
     "lang": "ar",
     "cat": "General",
     "news": {
-     "title": "ارتفاع طلبات إعانة البطالة الأسبوعية في أميركا",
-     "url": "https://www.alarabiya.net/aswaq/economy/2026/12/31/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%B7%D9%84%D8%A8%D8%A7%D8%AA-%D8%A7%D8%B9%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D8%A8%D8%B7%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%A8%D9%88%D8%B9%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%85%D9%8A%D8%B1%D9%83%D8%A7",
-     "source": "العربية"
+     "title": "سعر الذهب يرتفع 5 جنيهات أول أيام 2027.. وعيار 21 يسجل هذا الرقم",
+     "url": "https://www.youm7.com/story/2027/1/1/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D8%B1%D8%AA%D9%81%D8%B9-5-%D8%AC%D9%86%D9%8A%D9%87%D8%A7%D8%AA-%D8%A3%D9%88%D9%84-%D8%A3%D9%8A%D8%A7%D9%85-2027-%D9%88%D8%B9%D9%8A%D8%A7%D8%B1-21/7676206",
+     "source": "اليوم السابع"
     },
     "source": "google",
-    "peak": 200,
+    "peak": 500,
     "rank": 40
    }
   ]
@@ -3919,54 +3918,6 @@
   }
  },
  "google_history": {
-  "وقود": {
-   "first_seen": "2026-12-31T19:00:31.193435+03:00",
-   "text": "وقود",
-   "count": 200,
-   "started": "2026-12-31T18:50:00+03:00",
-   "lang": "ar",
-   "cat": "General",
-   "news": {
-    "title": "كيف سيتم تعديل أسعار البنزين والديزل ابتداءً من الساعة 0:00 في 1 يناير 2027؟",
-    "url": "https://www.vietnam.vn/ar/gia-xang-dau-tu-0h-ngay-1-1-2027-dieu-chinh-ra-sao",
-    "source": "Vietnam.vn"
-   },
-   "source": "google",
-   "last_seen": "2026-12-31T20:00:28.469064+03:00",
-   "peak": 200
-  },
-  "العربية": {
-   "first_seen": "2026-12-31T19:00:31.193435+03:00",
-   "text": "العربية",
-   "count": 200,
-   "started": "2026-12-31T18:40:00+03:00",
-   "lang": "ar",
-   "cat": "General",
-   "news": {
-    "title": "ارتفاع طلبات إعانة البطالة الأسبوعية في أميركا",
-    "url": "https://www.alarabiya.net/aswaq/economy/2026/12/31/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%B7%D9%84%D8%A8%D8%A7%D8%AA-%D8%A7%D8%B9%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D8%A8%D8%B7%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%A8%D9%88%D8%B9%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%85%D9%8A%D8%B1%D9%83%D8%A7",
-    "source": "العربية"
-   },
-   "source": "google",
-   "last_seen": "2026-12-31T20:00:28.469064+03:00",
-   "peak": 200
-  },
-  "egypt cup": {
-   "first_seen": "2026-12-31T19:00:31.193435+03:00",
-   "text": "egypt cup",
-   "count": 200,
-   "started": "2026-12-31T18:30:00+03:00",
-   "lang": "en",
-   "cat": "General",
-   "news": {
-    "title": "Motamed Gamal apologises to Zamalek fans after Egypt Cup exit",
-    "url": "https://jadwallive.com/en/news/23676",
-    "source": "jadwallive.com"
-   },
-   "source": "google",
-   "last_seen": "2026-12-31T20:00:28.469064+03:00",
-   "peak": 200
-  },
   "al-ittihad vs al-taawoun": {
    "first_seen": "2026-12-31T20:00:28.469064+03:00",
    "text": "al-ittihad vs al-taawoun",
@@ -3998,54 +3949,6 @@
    "source": "google",
    "last_seen": "2026-12-31T22:00:35.480372+03:00",
    "peak": 100
-  },
-  "houthis attack saudi arabia": {
-   "first_seen": "2026-12-31T20:00:28.469064+03:00",
-   "text": "houthis attack saudi arabia",
-   "count": 1000,
-   "started": "2026-12-31T19:00:00+03:00",
-   "lang": "en",
-   "cat": "General",
-   "news": {
-    "title": "Coalition: Air Defense Intercepts and Destroys Ballistic Missile Launched by the Terrorist Houthi Militia toward Riyadh Region",
-    "url": "https://www.spa.gov.sa/en/N2768803",
-    "source": "وكالة الأنباء السعودية"
-   },
-   "source": "google",
-   "last_seen": "2026-12-31T21:50:48.728341+03:00",
-   "peak": 1000
-  },
-  "2026": {
-   "first_seen": "2026-12-31T20:00:28.469064+03:00",
-   "text": "2026",
-   "count": 200,
-   "started": "2026-12-31T19:00:00+03:00",
-   "lang": "other",
-   "cat": "General",
-   "news": {
-    "title": "Nobody asked for this AI future",
-    "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-    "source": "Silver Bulletin"
-   },
-   "source": "google",
-   "last_seen": "2026-12-31T21:00:29.407269+03:00",
-   "peak": 200
-  },
-  "الاتحاد ضد التعاون": {
-   "first_seen": "2026-12-31T20:00:28.469064+03:00",
-   "text": "الاتحاد ضد التعاون",
-   "count": 20000,
-   "started": "2026-12-31T18:50:00+03:00",
-   "lang": "ar",
-   "cat": "Football",
-   "news": {
-    "title": "رياضي / مدرب الاتحاد يؤكد جاهزية فريقه لمواجهة التعاون في الدوري السعودي",
-    "url": "https://www.spa.gov.sa/fa/N2768499",
-    "source": "وكالة الأنباء السعودية"
-   },
-   "source": "google",
-   "last_seen": "2026-12-31T21:00:29.407269+03:00",
-   "peak": 20000
   },
   "al kholood vs al-hazem f.c. standings": {
    "first_seen": "2026-12-31T21:00:29.407269+03:00",
@@ -4111,22 +4014,6 @@
    "last_seen": "2026-12-31T22:00:35.480372+03:00",
    "peak": 100
   },
-  "إبراهيما ديابي": {
-   "first_seen": "2026-12-31T21:00:29.407269+03:00",
-   "text": "إبراهيما ديابي",
-   "count": 100,
-   "started": "2026-12-31T19:00:00+03:00",
-   "lang": "ar",
-   "cat": "General",
-   "news": {
-    "title": "بالإعارة.. ديابي أولى صفقات أبها الشتوية",
-    "url": "https://arriyadiyah.com/908182/%D8%A8%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D8%B1%D8%A9..-%D8%AF%D9%8A%D8%A7%D8%A8%D9%8A-%D8%A3%D9%88%D9%84%D9%89-%D8%B5%D9%81%D9%82%D8%A7%D8%AA-%D8%A3%D8%A8%D9%87%D8%A7-%D8%A7%D9%84%D8%B4%D8%AA%D9%88%D9%8A%D8%A9",
-    "source": "صحيفة الرياضية"
-   },
-   "source": "google",
-   "last_seen": "2026-12-31T21:50:48.728341+03:00",
-   "peak": 100
-  },
   "رجوة الحسين": {
    "first_seen": "2026-12-31T21:50:48.728341+03:00",
    "text": "رجوة الحسين",
@@ -4141,22 +4028,6 @@
    },
    "source": "google",
    "last_seen": "2026-12-31T23:00:30.878738+03:00",
-   "peak": 200
-  },
-  "جدول مباريات الدوري السعودي": {
-   "first_seen": "2026-12-31T21:50:48.728341+03:00",
-   "text": "جدول مباريات الدوري السعودي",
-   "count": 200,
-   "started": "2026-12-31T19:00:00+03:00",
-   "lang": "ar",
-   "cat": "Football",
-   "news": {
-    "title": "جدول مباريات اليوم الخميس 31 ديسمبر 2026 .. القنوات الناقلة والمعلقين",
-    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-31-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt008f2a525b1c2996",
-    "source": "Kooora"
-   },
-   "source": "google",
-   "last_seen": "2026-12-31T22:00:35.480372+03:00",
    "peak": 200
   },
   "hornets vs spurs": {
@@ -5370,50 +5241,50 @@
   "al ahly vs suez petrojet": {
    "first_seen": "2027-01-01T18:00:28.284893+03:00",
    "text": "al ahly vs suez petrojet",
-   "count": 500,
+   "count": 1000,
    "started": "2027-01-01T17:30:00+03:00",
    "lang": "en",
    "cat": "Football",
    "news": {
-    "title": "Tarek Magdy to referee Al Ahly vs Suez Petrojet in Egypt Cup",
-    "url": "https://jadwallive.com/en/news/23735",
+    "title": "Suez Petrojet lineup: Dodo, Badr Moussa and Chika lead attack against Al Ahly",
+    "url": "https://jadwallive.com/en/news/24006",
     "source": "jadwallive.com"
    },
    "source": "google",
-   "last_seen": "2027-01-01T18:00:28.284893+03:00",
-   "peak": 500
+   "last_seen": "2027-01-01T19:00:27.496511+03:00",
+   "peak": 1000
   },
   "الأهلي ضد السويس بتروجيت": {
    "first_seen": "2027-01-01T18:00:28.284893+03:00",
    "text": "الأهلي ضد السويس بتروجيت",
-   "count": 2000,
+   "count": 10000,
    "started": "2027-01-01T17:10:00+03:00",
    "lang": "ar",
    "cat": "Football",
    "news": {
-    "title": "بدأت في الكأس واستمرت في القمة.. هل يفك أحمد عبد الرؤوف عقدة الأهلي؟",
-    "url": "https://www.yallakora.com/egypt-cup/3066/news/580515/%D8%A8%D8%AF%D8%A3%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D8%A3%D8%B3-%D9%88%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D9%85%D8%A9-%D9%87%D9%84-%D9%8A%D9%81%D9%83-%D8%A3%D8%AD%D9%85%D8%AF-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B1%D8%A4%D9%88%D9%81-%D8%B9%D9%82%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-",
-    "source": "يلاكورة"
+    "title": "مباشر مباراة الأهلي ضد منتخب السويس بتروجت في كأس مصر",
+    "url": "https://www.365scores.com/ar/news/magazine/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%B6%D8%AF-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3-%D8%A8%D8%AA/",
+    "source": "365Scores"
    },
    "source": "google",
-   "last_seen": "2027-01-01T18:00:28.284893+03:00",
-   "peak": 2000
+   "last_seen": "2027-01-01T19:00:27.496511+03:00",
+   "peak": 10000
   },
   "বাংলাদেশ আওয়ামী লীগ": {
    "first_seen": "2027-01-01T18:00:28.284893+03:00",
    "text": "বাংলাদেশ আওয়ামী লীগ",
-   "count": 100,
+   "count": 200,
    "started": "2027-01-01T17:10:00+03:00",
    "lang": "other",
    "cat": "General",
    "news": {
-    "title": "এবার আওয়ামী লীগকে ‘রাজাকারের দল’ বললেন জামায়াত আমির",
-    "url": "https://www.bvnews24.com/politics/news/227309",
-    "source": "bvnews24"
+    "title": "আওয়ামী লীগকে স্থায়ীভাবে নিষিদ্ধের দাবি নেজামে ইসলাম পার্টির",
+    "url": "https://dailyinqilab.com/politics/news/980971",
+    "source": "দৈনিক ইনকিলাব"
    },
    "source": "google",
-   "last_seen": "2027-01-01T18:00:28.284893+03:00",
-   "peak": 100
+   "last_seen": "2027-01-01T19:00:27.496511+03:00",
+   "peak": 200
   },
   "saim ayub": {
    "first_seen": "2027-01-01T18:00:28.284893+03:00",
@@ -5442,7 +5313,119 @@
    "source": "google",
    "last_seen": "2027-01-01T18:00:28.284893+03:00",
    "peak": 100
+  },
+  "سعر الذهب اليوم عيار 21": {
+   "first_seen": "2027-01-01T19:00:27.496511+03:00",
+   "text": "سعر الذهب اليوم عيار 21",
+   "count": 500,
+   "started": "2027-01-01T18:50:00+03:00",
+   "lang": "ar",
+   "cat": "General",
+   "news": {
+    "title": "سعر الذهب يرتفع 5 جنيهات أول أيام 2027.. وعيار 21 يسجل هذا الرقم",
+    "url": "https://www.youm7.com/story/2027/1/1/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D8%B1%D8%AA%D9%81%D8%B9-5-%D8%AC%D9%86%D9%8A%D9%87%D8%A7%D8%AA-%D8%A3%D9%88%D9%84-%D8%A3%D9%8A%D8%A7%D9%85-2027-%D9%88%D8%B9%D9%8A%D8%A7%D8%B1-21/7676206",
+    "source": "اليوم السابع"
+   },
+   "source": "google",
+   "last_seen": "2027-01-01T19:00:27.496511+03:00",
+   "peak": 500
+  },
+  "al-nassr vs al-hilal": {
+   "first_seen": "2027-01-01T19:00:27.496511+03:00",
+   "text": "al-nassr vs al-hilal",
+   "count": 500,
+   "started": "2027-01-01T18:40:00+03:00",
+   "lang": "en",
+   "cat": "Football",
+   "news": {
+    "title": "Al-Nassr Hosts Al-Hilal in Crucial Saudi Pro League Clash in Race for Top Spot",
+    "url": "https://www.spa.gov.sa/en/N2769305",
+    "source": "وكالة الأنباء السعودية"
+   },
+   "source": "google",
+   "last_seen": "2027-01-01T19:00:27.496511+03:00",
+   "peak": 500
+  },
+  "صحيفة سبق الإلكترونية": {
+   "first_seen": "2027-01-01T19:00:27.496511+03:00",
+   "text": "صحيفة سبق الإلكترونية",
+   "count": 200,
+   "started": "2027-01-01T18:40:00+03:00",
+   "lang": "ar",
+   "cat": "General",
+   "news": {
+    "title": "«يا خالة» تحسم 3 أيام من راتب موظف صحي بتبوك",
+    "url": "https://sabq.org/article/-_IouQa",
+    "source": "صحيفة سبق الإلكترونية"
+   },
+   "source": "google",
+   "last_seen": "2027-01-01T19:00:27.496511+03:00",
+   "peak": 200
+  },
+  "bristol city vs west ham": {
+   "first_seen": "2027-01-01T19:00:27.496511+03:00",
+   "text": "bristol city vs west ham",
+   "count": 200,
+   "started": "2027-01-01T18:20:00+03:00",
+   "lang": "en",
+   "cat": "Football",
+   "news": {
+    "title": "Championship: Boro score fourth against Preston; West Ham lead Bristol City; West Brom 0-0 Stoke",
+    "url": "https://www.bbc.com/sport/football/live/cqvg2ye4ydx4t",
+    "source": "BBC"
+   },
+   "source": "google",
+   "last_seen": "2027-01-01T19:00:27.496511+03:00",
+   "peak": 200
+  },
+  "مباريات اليوم": {
+   "first_seen": "2027-01-01T19:00:27.496511+03:00",
+   "text": "مباريات اليوم",
+   "count": 5000,
+   "started": "2027-01-01T18:10:00+03:00",
+   "lang": "ar",
+   "cat": "General",
+   "news": {
+    "title": "جدول مباريات اليوم الجمعة 1 يناير 2027 .. القنوات الناقلة والمعلقين",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-1-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-2027-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt9be19c26a72d5103",
+    "source": "Kooora"
+   },
+   "source": "google",
+   "last_seen": "2027-01-01T19:00:27.496511+03:00",
+   "peak": 5000
+  },
+  "وزير المالية": {
+   "first_seen": "2027-01-01T19:00:27.496511+03:00",
+   "text": "وزير المالية",
+   "count": 200,
+   "started": "2027-01-01T18:10:00+03:00",
+   "lang": "ar",
+   "cat": "Politics / Diplomacy",
+   "news": {
+    "title": "وزير المالية السعودي يعتمد خطة الاقتراض لعام 2027 بقيمة 67.5 مليار دولار",
+    "url": "https://www.alarabiya.net/aswaq/saudi-economy/2027/01/01/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%8A%D8%B9%D8%AA%D9%85%D8%AF-%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%B6-%D9%84%D8%B9%D8%A7%D9%85-2027-%D8%A8%D9%82%D9%8A%D9%85%D8%A9-675-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1",
+    "source": "العربية"
+   },
+   "source": "google",
+   "last_seen": "2027-01-01T19:00:27.496511+03:00",
+   "peak": 200
+  },
+  "الاهلي السعودي": {
+   "first_seen": "2027-01-01T19:00:27.496511+03:00",
+   "text": "الاهلي السعودي",
+   "count": 5000,
+   "started": "2027-01-01T17:50:00+03:00",
+   "lang": "ar",
+   "cat": "Football",
+   "news": {
+    "title": "الأهلي يوبخ مدربه بوسيتش ويتوعد باتخاذ إجراءات بحقه",
+    "url": "https://www.alarabiya.net/sport/2027/01/01/%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A-%D9%8A%D9%88%D8%A8%D8%AE-%D9%85%D8%AF%D8%B1%D8%A8%D9%87-%D8%A8%D9%88%D8%B3%D9%8A%D8%AA%D8%B4-%D9%88%D9%8A%D8%AA%D9%88%D8%B9%D8%AF-%D8%A8%D8%A7%D8%AA%D8%AE%D8%A7%D8%B0-%D8%A7%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A8%D8%AD%D9%82%D9%87",
+    "source": "العربية"
+   },
+   "source": "google",
+   "last_seen": "2027-01-01T19:00:27.496511+03:00",
+   "peak": 5000
   }
  },
- "lastUpdatedISO": "2027-01-01T18:00:28.284893+03:00"
+ "lastUpdatedISO": "2027-01-01T19:00:27.496511+03:00"
 }
